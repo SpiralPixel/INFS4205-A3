@@ -4,7 +4,7 @@ from typing import Callable
 
 from .retrieval import RetrievalIndex
 from .schemas import CoachState
-from .tools import analyse_screenshot_or_case, finalise_answer, plan_answer, retrieve_evidence, verify_answer
+from .tools import analyse_screenshot_or_case, finalise_answer, generate_answer, retrieve_evidence, verify_answer
 
 
 def run_agent(state: CoachState, index: RetrievalIndex | None = None) -> CoachState:
@@ -23,8 +23,8 @@ def run_agent(state: CoachState, index: RetrievalIndex | None = None) -> CoachSt
 
         return wrapped
 
-    def plan_node(raw_state: dict) -> dict:
-        return plan_answer(CoachState.model_validate(raw_state)).model_dump()
+    def answer_node(raw_state: dict) -> dict:
+        return generate_answer(CoachState.model_validate(raw_state)).model_dump()
 
     def verify_node(raw_state: dict) -> dict:
         current = CoachState.model_validate(raw_state)
@@ -38,14 +38,14 @@ def run_agent(state: CoachState, index: RetrievalIndex | None = None) -> CoachSt
     graph = StateGraph(dict)
     graph.add_node("analyse_screenshot", node(analyse_screenshot_or_case))
     graph.add_node("retrieve_evidence", node(retrieve_evidence))
-    graph.add_node("plan_answer", plan_node)
+    graph.add_node("generate_answer", answer_node)
     graph.add_node("verify_answer", verify_node)
     graph.add_node("finalise_answer", final_node)
 
     graph.set_entry_point("analyse_screenshot")
     graph.add_edge("analyse_screenshot", "retrieve_evidence")
-    graph.add_edge("retrieve_evidence", "plan_answer")
-    graph.add_edge("plan_answer", "verify_answer")
+    graph.add_edge("retrieve_evidence", "generate_answer")
+    graph.add_edge("generate_answer", "verify_answer")
     graph.add_edge("verify_answer", "finalise_answer")
     graph.add_edge("finalise_answer", END)
 
@@ -57,8 +57,7 @@ def run_agent(state: CoachState, index: RetrievalIndex | None = None) -> CoachSt
 def _run_fallback(state: CoachState, index: RetrievalIndex) -> CoachState:
     state = analyse_screenshot_or_case(state, index)
     state = retrieve_evidence(state, index)
-    state = plan_answer(state)
+    state = generate_answer(state)
     if state.variant != "no_verifier":
         state = verify_answer(state)
     return finalise_answer(state)
-
