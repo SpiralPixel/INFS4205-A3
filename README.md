@@ -32,6 +32,7 @@ src/macro_coach/
   tools.py               Agent tool functions.
   schemas.py             Typed state and data models.
   cli.py                 Command-line demo entry point.
+app.py                   Flask web app entry point.
 ```
 
 ## Setup
@@ -40,12 +41,6 @@ src/macro_coach/
 cd league-macro-coach-agent
 python -m venv .venv
 .venv\Scripts\Activate.ps1
-pip install -e .
-```
-
-Or install from `requirements.txt`:
-
-```powershell
 pip install -r requirements.txt
 ```
 
@@ -61,6 +56,18 @@ MACRO_COACH_GEMINI_MODEL=gemini-3.1-flash-lite-preview
 ```
 
 ## Run A Demo Query
+
+Flask website:
+
+```powershell
+python app.py
+```
+
+Then open:
+
+```text
+http://localhost:5001
+```
 
 Interactive chat mode:
 
@@ -78,19 +85,7 @@ Useful chat commands:
 exit
 ```
 
-After installing with `pip install -e .`:
-
-```powershell
-python -m macro_coach.cli --question "I'm Lux support, dragon is up soon, low HP, and alone near river. Should I ward or reset?"
-```
-
 With a screenshot case:
-
-```powershell
-python -m macro_coach.cli --question "What should I do here?" --case-id case_001
-```
-
-Before installing, use the script wrapper:
 
 ```powershell
 python scripts/run_cli.py --question "What should I do here?" --case-id case_001
