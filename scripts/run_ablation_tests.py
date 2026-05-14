@@ -96,6 +96,54 @@ def score_row(row: dict, result: CoachState, latency_seconds: float, retrieval_k
     }
 
 
+def error_row(row: dict, variant: str, exc: Exception) -> dict:
+    return {
+        "id": row["id"],
+        "family": row["family"],
+        "variant": variant,
+        "expected_action": row["expected_action"],
+        "action_accuracy": False,
+        "recall_at_k": 0.0,
+        "top_1_retrieval_accuracy": False,
+        "image_evidence_used": False,
+        "latency_seconds": None,
+        "human_explanation_rating": None,
+        "verifier_notes": None,
+        "top_1_evidence_id": None,
+        "top_evidence_ids": [],
+        "answer": "",
+        "error": f"{type(exc).__name__}: {exc}",
+    }
+
+
+def run_with_retries(state: CoachState, index: RetrievalIndex, max_retries: int, retry_delay: float) -> CoachState:
+    last_error: Exception | None = None
+    for attempt in range(max_retries + 1):
+        try:
+            return run_agent(state, index)
+        except Exception as exc:
+            last_error = exc
+            if attempt >= max_retries:
+                break
+            wait_seconds = retry_delay * (2**attempt)
+            print(
+                f"Retrying after {type(exc).__name__}: {exc} "
+                f"(attempt {attempt + 1}/{max_retries}, waiting {wait_seconds:.1f}s)"
+            )
+            time.sleep(wait_seconds)
+    raise last_error or RuntimeError("Ablation run failed for an unknown reason.")
+
+
+def load_existing_results(path: Path) -> list[dict]:
+    if not path.exists():
+        return []
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def result_key(row: dict) -> tuple[str, str]:
+    return (row["variant"], row["id"])
+
+
 def top_1_is_correct(top_1, expected_evidence: set[str], expected_action: str) -> bool:
     if top_1 is None:
         return False
@@ -153,16 +201,39 @@ def ensure_json_file(path: Path, default_payload) -> None:
 
 def summarise(rows: list[dict]) -> list[dict]:
     grouped: dict[tuple[str, str], list[dict]] = defaultdict(list)
+    failures: dict[tuple[str, str], int] = defaultdict(int)
     for row in rows:
-        grouped[(row["variant"], row["family"])].append(row)
+        key = (row["variant"], row["family"])
+        if row.get("error"):
+            failures[key] += 1
+        else:
+            grouped[key].append(row)
 
     summary = []
-    for (variant, family), group in sorted(grouped.items()):
+    keys = sorted(set(grouped) | set(failures))
+    for variant, family in keys:
+        group = grouped.get((variant, family), [])
+        if not group:
+            summary.append(
+                {
+                    "variant": variant,
+                    "family": family,
+                    "n": 0,
+                    "failed": failures[(variant, family)],
+                    "recall_at_k": None,
+                    "top_1_retrieval_accuracy": None,
+                    "action_accuracy": None,
+                    "mean_human_explanation_rating": None,
+                    "mean_latency_seconds": None,
+                }
+            )
+            continue
         summary.append(
             {
                 "variant": variant,
                 "family": family,
                 "n": len(group),
+                "failed": failures[(variant, family)],
                 "recall_at_k": round(mean(row["recall_at_k"] for row in group), 3),
                 "top_1_retrieval_accuracy": round(mean(row["top_1_retrieval_accuracy"] for row in group), 3),
                 "action_accuracy": round(mean(row["action_accuracy"] for row in group), 3),
@@ -269,6 +340,10 @@ def main() -> None:
     parser.add_argument("--dry-run", action="store_true", help="Load examples and print counts without calling the model.")
     parser.add_argument("--ratings-file", type=Path, default=None, help="Optional JSON file containing human explanation ratings.")
     parser.add_argument("--rate", action="store_true", help="Interactively rate explanations from an existing results file.")
+    parser.add_argument("--resume", action="store_true", help="Reuse existing successful rows in the output file.")
+    parser.add_argument("--max-retries", type=int, default=3, help="Retries per example after transient model/API failures.")
+    parser.add_argument("--retry-delay", type=float, default=10.0, help="Initial retry delay in seconds; doubles after each retry.")
+    parser.add_argument("--keep-failed", action="store_true", help="Record failed rows instead of raising after retries are exhausted.")
     args = parser.parse_args()
 
     if args.rate:
@@ -295,11 +370,23 @@ def main() -> None:
         print(json.dumps({"variants": args.variants, "example_counts": dict(sorted(counts.items()))}, indent=2))
         return
 
+    args.output_dir.mkdir(parents=True, exist_ok=True)
+    details_path = args.output_dir / "ablation_results.json"
+    summary_path = args.output_dir / "ablation_summary.json"
+    csv_path = args.output_dir / "ablation_summary.csv"
+    rating_template_path = args.output_dir / "human_rating_template.csv"
+
     index = RetrievalIndex()
     rows: list[dict] = []
+    if args.resume:
+        rows = [row for row in load_existing_results(details_path) if not row.get("error")]
+    completed = {result_key(row) for row in rows}
 
     for variant in args.variants:
         for example in examples:
+            if (variant, example["id"]) in completed:
+                print(f"Skipping completed row: {variant} {example['id']}")
+                continue
             memory = UserMemory.model_validate(example.get("memory", {}))
             state = CoachState(
                 question=example["query"],
@@ -308,19 +395,20 @@ def main() -> None:
                 memory=memory,
             )
             start = time.perf_counter()
-            result = run_agent(state, index)
-            rows.append(score_row(example, result, time.perf_counter() - start, args.retrieval_k))
+            try:
+                result = run_with_retries(state, index, args.max_retries, args.retry_delay)
+                rows.append(score_row(example, result, time.perf_counter() - start, args.retrieval_k))
+            except Exception as exc:
+                if not args.keep_failed:
+                    raise
+                rows.append(error_row(example, variant, exc))
+
+            details_path.write_text(json.dumps(rows, indent=2), encoding="utf-8")
 
     ratings_path = args.ratings_file or args.output_dir / "human_ratings.json"
     apply_human_ratings(rows, load_human_ratings(ratings_path))
 
     summary = summarise(rows)
-    args.output_dir.mkdir(parents=True, exist_ok=True)
-    details_path = args.output_dir / "ablation_results.json"
-    summary_path = args.output_dir / "ablation_summary.json"
-    csv_path = args.output_dir / "ablation_summary.csv"
-    rating_template_path = args.output_dir / "human_rating_template.csv"
-
     details_path.write_text(json.dumps(rows, indent=2), encoding="utf-8")
     summary_path.write_text(json.dumps(summary, indent=2), encoding="utf-8")
     write_csv(csv_path, summary)
