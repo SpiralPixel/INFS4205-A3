@@ -14,9 +14,6 @@ from .schemas import CoachState, ScreenshotFacts
 def analyse_screenshot_or_case(state: CoachState, index: RetrievalIndex) -> CoachState:
     """Extract screenshot facts from an uploaded image for the final agent."""
 
-    if state.variant != "final":
-        return state
-
     if state.image_path:
         state.screenshot_facts = _analyse_uploaded_screenshot(state.image_path)
     return state
