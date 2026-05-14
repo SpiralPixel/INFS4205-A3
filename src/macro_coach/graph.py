@@ -28,7 +28,7 @@ def run_agent(state: CoachState, index: RetrievalIndex | None = None) -> CoachSt
 
     def verify_node(raw_state: dict) -> dict:
         current = CoachState.model_validate(raw_state)
-        if current.variant == "no_verifier":
+        if current.variant != "final":
             return current.model_dump()
         return verify_answer(current).model_dump()
 
@@ -58,6 +58,6 @@ def _run_fallback(state: CoachState, index: RetrievalIndex) -> CoachState:
     state = analyse_screenshot_or_case(state, index)
     state = retrieve_evidence(state, index)
     state = generate_answer(state)
-    if state.variant != "no_verifier":
+    if state.variant == "final":
         state = verify_answer(state)
     return finalise_answer(state)

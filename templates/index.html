@@ -391,9 +391,9 @@
           <label for="variantSelect">Variant</label>
           <select id="variantSelect">
             <option value="final">Final agent</option>
+            <option value="hybrid">Caption + image embeddings</option>
             <option value="caption_only">Caption only</option>
             <option value="plain">Plain LLM</option>
-            <option value="no_verifier">No verifier</option>
           </select>
         </div>
         <button class="send-btn" id="sendBtn">
@@ -441,9 +441,10 @@ async function checkStatus() {
     const r = await fetch("/api/status");
     const d = await r.json();
     statusPill.className = d.ok ? "status-pill connected" : "status-pill error";
+    const imageIndex = d.image_index ? ` - ${d.image_index}` : "";
     statusText.textContent = d.ok
-      ? `Gemini ready - ${d.model} - ${d.case_count} cases`
-      : `Gemini key missing - ${d.case_count} cases`;
+      ? `Gemini ready - ${d.model} - ${d.case_count} cases${imageIndex}`
+      : `Gemini key missing - ${d.case_count} cases${imageIndex}`;
   } catch {
     statusPill.className = "status-pill error";
     statusText.textContent = "Server not reachable";

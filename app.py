@@ -48,6 +48,7 @@ def status():
                 "ok": bool(GEMINI_API_KEY),
                 "model": GEMINI_MODEL,
                 "case_count": len(index.cases),
+                "image_index": index.image_index_status(),
             }
         )
     except Exception as exc:

@@ -94,18 +94,19 @@ python scripts/run_cli.py --question "What should I do here?" --case-id case_001
 ## Run Evaluation
 
 ```powershell
+python scripts/build_image_index.py
+python scripts/run_eval.py --variant plain
 python scripts/run_eval.py --variant final
 python scripts/run_eval.py --variant caption_only
-python scripts/run_eval.py --variant no_verifier
+python scripts/run_eval.py --variant hybrid
 ```
 
 ## Suggested Ablations
 
 - `plain`: Gemini answer without retrieved macro notes/cases.
 - `caption_only`: retrieve macro notes and screenshot cases using captions/tags only.
-- `hybrid`: caption retrieval plus image-embedding score when screenshots are available.
-- `no_verifier`: Gemini answer without the Gemini grounding verifier.
-- `final`: retrieval, memory, state extraction, Gemini answer generation, and Gemini verifier.
+- `hybrid`: caption/tag retrieval plus OpenCLIP screenshot image-embedding scores.
+- `final`: hybrid retrieval, memory, state extraction, Gemini answer generation, and Gemini verifier.
 
 ## Next Data Tasks
 
