@@ -1,0 +1,67 @@
+[
+  {
+    "id": "follow_up_001",
+    "family": "conversational_follow_up",
+    "query": "The next wave is pushing toward my mid turret and there is no immediate objective fight. What should I do, given that pattern?",
+    "expected_action": "catch_wave_then_recall",
+    "memory": {
+      "recent_queries": [
+        "I keep roaming away from safe mid waves and falling behind in gold.",
+        "Last game I also overstayed after collecting farm instead of resetting."
+      ]
+    },
+    "expected_evidence": ["note_mid_catch_wave", "note_mid_recall_timing"]
+  },
+  {
+    "id": "follow_up_002",
+    "family": "conversational_follow_up",
+    "query": "I just handled mid wave and have enough gold for an important component. What is the safest macro choice now?",
+    "expected_action": "recall",
+    "memory": {
+      "recent_queries": [
+        "I tend to stay on the map with unspent gold after winning lane trades.",
+        "Remind me to convert tempo into items before the next fight."
+      ]
+    },
+    "expected_evidence": ["note_mid_recall_timing"]
+  },
+  {
+    "id": "follow_up_003",
+    "family": "conversational_follow_up",
+    "query": "The enemy mid has already moved toward river, my wave is near my tower, and I do not know where the jungler is. Should I follow?",
+    "expected_action": "stay_mid",
+    "memory": {
+      "recent_queries": [
+        "I often follow roams late through dark river and lose both the fight and the wave.",
+        "I want safer advice when enemy jungle position is unknown."
+      ]
+    },
+    "expected_evidence": ["note_mid_stay_mid", "note_mid_catch_wave"]
+  },
+  {
+    "id": "follow_up_004",
+    "family": "conversational_follow_up",
+    "query": "The enemy mid is low and close enough to threaten, but they are near turret and I do not know where their jungler is. What should I do?",
+    "expected_action": "look_for_pick",
+    "memory": {
+      "recent_queries": [
+        "I play Katarina and sometimes force dives when the enemy is low.",
+        "I need reminders to take controlled punish windows rather than blind all-ins."
+      ]
+    },
+    "expected_evidence": ["note_mid_look_for_pick"]
+  },
+  {
+    "id": "follow_up_005",
+    "family": "conversational_follow_up",
+    "query": "Dragon is spawning soon, mid wave is handled, and my jungler is moving toward river. What macro action should I prioritise?",
+    "expected_action": "move_objective",
+    "memory": {
+      "recent_queries": [
+        "I often arrive late to dragon because I clear mid without thinking about the next timer.",
+        "I want to reset and move earlier when objective setup matters."
+      ]
+    },
+    "expected_evidence": ["note_objective_setup"]
+  }
+]
