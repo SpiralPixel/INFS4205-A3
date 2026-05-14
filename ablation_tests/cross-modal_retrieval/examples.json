@@ -13,7 +13,7 @@
     "query": "Use similar examples and macro notes to determine the safest macro action.",
     "expected_action": "look_for_pick",
     "image_path": "ablation_tests/cross-modal_retrieval/Example_002.png",
-    "expected_evidence": ["note_mid_look_for_pick", "case_002", "case_008", "case_013", "case_017"]
+    "expected_evidence": ["note_mid_look_for_pick", "case_002", "case_008", "case_013"]
   },
   {
     "id": "cross_modal_003",
@@ -21,7 +21,7 @@
     "query": "Use similar examples and macro notes to determine the safest macro action.",
     "expected_action": "catch_wave",
     "image_path": "ablation_tests/cross-modal_retrieval/Example_003.png",
-    "expected_evidence": ["note_mid_catch_wave", "case_001", "case_009", "case_018", "case_019"]
+    "expected_evidence": ["note_mid_catch_wave", "case_001", "case_009", "case_018"]
   },
   {
     "id": "cross_modal_004",
@@ -29,7 +29,7 @@
     "query": "Use similar examples and macro notes to determine the safest macro action.",
     "expected_action": "move_objective",
     "image_path": "ablation_tests/cross-modal_retrieval/Example_004.png",
-    "expected_evidence": ["note_objective_setup", "case_020"]
+    "expected_evidence": ["note_objective_setup", "case_010", "case_020"]
   },
   {
     "id": "cross_modal_005",

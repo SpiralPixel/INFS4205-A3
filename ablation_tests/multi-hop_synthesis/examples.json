@@ -13,7 +13,7 @@
     "query": "The wave is even. My abilities are up. Zed's abilities are not. Both of our summoner spells are up. Zed is slightly lower health than me. Should I look for a pick, catch the wave, stay mid and play safe?",
     "expected_action": "look_for_pick",
     "image_path": "ablation_tests/multi-hop_synthesis/Example_002.png",
-    "expected_evidence": ["note_mid_look_for_pick", "case_002", "case_008", "case_013", "case_017"]
+    "expected_evidence": ["note_mid_look_for_pick", "case_002", "case_008", "case_013"]
   },
   {
     "id": "multi_hop_003",
@@ -21,7 +21,7 @@
     "query": "I have died once from a gank. Zed is in lane in the fog of war, and last I saw him he was slightly above half health. I am healthy. The wave is under my tower. Should I look for a pick, catch the wave, or just stay mid and play safe?",
     "expected_action": "catch_wave",
     "image_path": "ablation_tests/multi-hop_synthesis/Example_003.png",
-    "expected_evidence": ["note_mid_catch_wave", "case_001", "case_009", "case_018", "case_019"]
+    "expected_evidence": ["note_mid_catch_wave", "case_001", "case_009", "case_018"]
   },
   {
     "id": "multi_hop_004",
@@ -29,7 +29,7 @@
     "query": "The wave is even and has not arrived yet. The enemy jungler is on dragon, and my jungler is looking to contest. Enemy Zed is slightly above half and so am I. I am near the river. Should I move to the objective, stay mid, or look for a pick?",
     "expected_action": "move_objective",
     "image_path": "ablation_tests/multi-hop_synthesis/Example_004.png",
-    "expected_evidence": ["note_objective_setup", "case_020"]
+    "expected_evidence": ["note_objective_setup", "case_010", "case_020"]
   },
   {
     "id": "multi_hop_005",

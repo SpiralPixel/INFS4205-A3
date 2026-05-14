@@ -3,14 +3,14 @@
     "id": "follow_up_001",
     "family": "conversational_follow_up",
     "query": "The next wave is pushing toward my mid turret and there is no immediate objective fight. What should I do, given that pattern?",
-    "expected_action": "crash_wave",
+    "expected_action": "catch_wave",
     "memory": {
       "recent_queries": [
         "I keep roaming away from safe mid waves and falling behind in gold.",
         "Last game I also overstayed after collecting farm instead of resetting."
       ]
     },
-    "expected_evidence": ["note_mid_catch_wave", "note_mid_recall_timing", "case_006"]
+    "expected_evidence": ["note_mid_catch_wave", "case_009", "case_018", "case_019"]
   },
   {
     "id": "follow_up_002",
@@ -23,7 +23,7 @@
         "Remind me to convert tempo into items before the next fight."
       ]
     },
-    "expected_evidence": ["note_mid_recall_timing", "case_003", "case_012", "case_016"]
+    "expected_evidence": ["note_mid_recall_timing", "case_012", "case_016"]
   },
   {
     "id": "follow_up_003",
@@ -36,7 +36,7 @@
         "I want safer advice when enemy jungle position is unknown."
       ]
     },
-    "expected_evidence": ["note_mid_stay_mid", "note_mid_catch_wave", "case_014"]
+    "expected_evidence": ["note_mid_stay_mid", "note_mid_catch_wave", "case_004"]
   },
   {
     "id": "follow_up_004",
@@ -49,7 +49,7 @@
         "I need reminders to take controlled punish windows rather than blind all-ins."
       ]
     },
-    "expected_evidence": ["note_mid_look_for_pick", "case_002", "case_008", "case_013", "case_017"]
+    "expected_evidence": ["note_mid_look_for_pick", "case_008", "case_013"]
   },
   {
     "id": "follow_up_005",
@@ -62,6 +62,6 @@
         "I want to reset and move earlier when objective setup matters."
       ]
     },
-    "expected_evidence": ["note_objective_setup", "case_020"]
+    "expected_evidence": ["note_objective_setup", "case_010", "case_020"]
   }
 ]
