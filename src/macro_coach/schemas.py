@@ -41,11 +41,7 @@ class ScreenshotFacts(BaseModel):
 
 
 class UserMemory(BaseModel):
-    preferred_style: str | None = None
-    main_roles: list[str] = Field(default_factory=list)
-    champion_pool: list[str] = Field(default_factory=list)
-    common_mistakes: list[str] = Field(default_factory=list)
-    coaching_preference: str = "short actionable advice"
+    recent_queries: list[str] = Field(default_factory=list)
 
 
 class CoachState(BaseModel):

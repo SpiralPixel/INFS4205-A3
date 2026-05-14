@@ -12,7 +12,7 @@ Does hybrid visual-text retrieval plus agentic verification improve League macro
 
 - **Image-derived evidence:** gameplay screenshots represented by captions, labels, optional OCR, and later image embeddings.
 - **Text evidence:** curated macro notes about objective setup, recall timing, warding, wave state, and role-specific macro principles.
-- **Structured state:** role, champion, location, objective timing, health state, nearby allies/enemies, confidence scores, and user preferences.
+- **Structured state:** role, champion, location, objective timing, health state, nearby allies/enemies, confidence scores, and recent query memory.
 
 ## Project Layout
 
@@ -81,7 +81,6 @@ Useful chat commands:
 /case case_001
 /case none
 /memory
-/memory {"preferred_style":"low-risk","common_mistakes":["overstaying after wave crashes"]}
 exit
 ```
 

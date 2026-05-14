@@ -18,7 +18,7 @@ def main() -> None:
     parser.add_argument(
         "--variant",
         default="final",
-        choices=["plain", "caption_only", "hybrid", "no_verifier", "final"],
+        choices=["plain", "caption_only", "hybrid", "final"],
         help="System variant to run.",
     )
     parser.add_argument("--memory-json", default=None, help="Optional JSON user memory.")
@@ -55,7 +55,7 @@ def run_chat_loop(
     case_id: str | None = None,
 ) -> None:
     console.print("\nLeague Macro Coach ready. Type 'exit' to quit.")
-    console.print("Commands: /case case_001, /case none, /memory, /memory {\"preferred_style\":\"low-risk\"}\n")
+    console.print("Commands: /case case_001, /case none, /memory\n")
 
     active_case_id = case_id
 
@@ -85,17 +85,7 @@ def run_chat_loop(
             continue
 
         if user.startswith("/memory"):
-            parts = user.split(maxsplit=1)
-            if len(parts) == 1:
-                console.print(memory.model_dump_json(indent=2) + "\n")
-            else:
-                try:
-                    updated = memory.model_dump()
-                    updated.update(json.loads(parts[1]))
-                    memory = UserMemory.model_validate(updated)
-                    console.print("Memory updated.\n")
-                except json.JSONDecodeError as exc:
-                    console.print(f"Invalid JSON: {exc}\n")
+            console.print(memory.model_dump_json(indent=2) + "\n")
             continue
 
         state = CoachState(
@@ -105,6 +95,8 @@ def run_chat_loop(
             memory=memory,
         )
         result = run_agent(state, index)
+        memory.recent_queries.append(user)
+        memory.recent_queries = memory.recent_queries[-6:]
         console.print(f"\nAgent: {result.final_answer}\n")
 
 

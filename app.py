@@ -107,6 +107,8 @@ def generate():
                 memory=memory,
             )
             result = run_agent(state, index)
+            print("\n[DEBUG] CoachState")
+            print(result.model_dump_json(indent=2))
             answer = result.final_answer or "No response generated."
             for token in _chunk_text(answer):
                 yield f"data: {json.dumps({'token': token, 'done': False})}\n\n"

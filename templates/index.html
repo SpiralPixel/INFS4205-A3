@@ -194,41 +194,32 @@
     font-weight: 600;
   }
 
-  .presets {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-  }
-  .preset-chip {
-    padding: 6px 13px;
-    border-radius: 20px;
-    border: 1px solid var(--border);
-    background: #fff;
-    font-size: .8rem;
-    color: var(--text2);
-    cursor: pointer;
-    transition: all .2s;
-    font-family: var(--font);
-  }
-  .preset-chip:hover {
-    border-color: var(--accent);
-    color: var(--accent);
-    background: #f0f6ff;
-  }
-
-  .field-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 10px;
-  }
-  @media (max-width: 700px) {
-    .field-grid { grid-template-columns: 1fr; }
-  }
   .controls-row {
     display: flex;
     align-items: end;
     justify-content: space-between;
     gap: 12px;
+  }
+  .utility-row {
+    display: flex;
+    justify-content: flex-end;
+  }
+  .clear-btn {
+    padding: 8px 14px;
+    border-radius: 980px;
+    border: 1px solid var(--border);
+    background: #fff;
+    color: var(--text2);
+    font-size: .82rem;
+    font-weight: 600;
+    font-family: var(--font);
+    cursor: pointer;
+    transition: all .2s;
+  }
+  .clear-btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    background: #f0f6ff;
   }
   .variant-wrap { flex: 1; }
   .send-btn {
@@ -338,7 +329,7 @@
 <body>
 <header>
   <h1><span>League</span> Macro Coach</h1>
-  <p>Upload a mid-lane screenshot or ask from text alone. The agent combines visual state, macro notes, screenshot cases, and your preferences to recommend the next decision.</p>
+  <p>Upload a mid-lane screenshot or ask from text alone. The agent combines visual state, macro notes, screenshot cases, and recent prompts to recommend the next decision.</p>
   <div class="status-pill" id="statusPill">
     <span class="status-dot"></span>
     <span id="statusText">Checking Gemini...</span>
@@ -366,25 +357,12 @@
   <section class="card">
     <div class="card-title">Instruction</div>
     <div class="card-body prompt-area">
-      <div class="presets">
-        <button class="preset-chip" data-p="What should I do in this lane state?">Next action</button>
-        <button class="preset-chip" data-p="Should I catch the wave, crash it, recall, or look for a pick?">Compare</button>
-        <button class="preset-chip" data-p="What evidence from the screenshot and notes supports this recommendation?">Evidence</button>
-        <button class="preset-chip" data-p="What is the main macro mistake to avoid here?">Mistake</button>
+      <div class="utility-row">
+        <button class="clear-btn" id="clearBtn">Clear memory & console</button>
       </div>
       <div>
         <label for="promptInput">Question</label>
         <textarea id="promptInput" placeholder="e.g. What should Katarina do next from this mid-lane state?"></textarea>
-      </div>
-      <div class="field-grid">
-        <div>
-          <label for="styleInput">Preferred style</label>
-          <input id="styleInput" placeholder="e.g. low-risk tempo">
-        </div>
-        <div>
-          <label for="mistakesInput">Common mistakes</label>
-          <input id="mistakesInput" placeholder="e.g. overstaying, forcing dives">
-        </div>
       </div>
       <div class="controls-row">
         <div class="variant-wrap">
@@ -424,10 +402,9 @@ const previewWrap = $("#previewWrap");
 const previewImg = $("#previewImg");
 const removeBtn = $("#removeBtn");
 const promptInput = $("#promptInput");
-const styleInput = $("#styleInput");
-const mistakesInput = $("#mistakesInput");
 const variantSelect = $("#variantSelect");
 const sendBtn = $("#sendBtn");
+const clearBtn = $("#clearBtn");
 const spinner = $("#spinner");
 const responseBody = $("#responseBody");
 const statusPill = $("#statusPill");
@@ -435,6 +412,7 @@ const statusText = $("#statusText");
 
 let imageBase64 = null;
 let turnCount = 0;
+let recentQueries = [];
 
 async function checkStatus() {
   try {
@@ -485,24 +463,23 @@ removeBtn.addEventListener("click", () => {
   fileInput.value = "";
 });
 
-document.querySelectorAll(".preset-chip").forEach(chip => {
-  chip.addEventListener("click", () => {
-    promptInput.value = chip.dataset.p;
-    promptInput.focus();
-  });
-});
-
 sendBtn.addEventListener("click", generate);
+clearBtn.addEventListener("click", clearMemoryAndConsole);
 promptInput.addEventListener("keydown", e => {
   if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) generate();
 });
 
 function memoryPayload() {
   return {
-    preferred_style: styleInput.value.trim() || null,
-    common_mistakes: mistakesInput.value.split(",").map(x => x.trim()).filter(Boolean),
-    coaching_preference: "short actionable advice"
+    recent_queries: recentQueries.slice(-4)
   };
+}
+
+function clearMemoryAndConsole() {
+  recentQueries = [];
+  turnCount = 0;
+  responseBody.innerHTML = '<span class="placeholder">Agent response will appear here...</span>';
+  promptInput.focus();
 }
 
 async function generate() {
@@ -564,6 +541,8 @@ async function generate() {
   }
 
   output.classList.remove("cursor-blink");
+  recentQueries.push(prompt);
+  recentQueries = recentQueries.slice(-6);
   sendBtn.disabled = false;
   spinner.style.display = "none";
 }
@@ -585,8 +564,7 @@ function appendConsoleTurn(prompt, details) {
   meta.className = "console-meta";
   meta.appendChild(tag(details.hasImage ? "image: included" : "image: none"));
   meta.appendChild(tag(`variant: ${details.variant}`));
-  meta.appendChild(tag(`style: ${details.memory.preferred_style || "none"}`));
-  meta.appendChild(tag(`mistakes: ${details.memory.common_mistakes.length ? details.memory.common_mistakes.join(", ") : "none"}`));
+  meta.appendChild(tag(`memory queries: ${details.memory.recent_queries.length}`));
   turn.appendChild(meta);
 
   const agentLine = document.createElement("div");

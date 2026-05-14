@@ -105,10 +105,8 @@ def retrieve_evidence(state: CoachState, index: RetrievalIndex) -> CoachState:
     query_parts = [state.question]
     if facts.caption:
         query_parts.append(f"Screenshot: {facts.caption}")
-    if state.memory.preferred_style:
-        query_parts.append(f"User preference: {state.memory.preferred_style}")
-    if state.memory.common_mistakes:
-        query_parts.append(f"Common mistakes: {', '.join(state.memory.common_mistakes)}")
+    if state.memory.recent_queries:
+        query_parts.append("Recent user queries: " + " | ".join(state.memory.recent_queries[-4:]))
 
     query = "\n".join(query_parts)
     include_cases = state.variant in {"caption_only", "hybrid", "final", "no_verifier"}
@@ -165,7 +163,7 @@ def finalise_answer(state: CoachState) -> CoachState:
 def _answer_system_prompt() -> str:
     return (
         "You are a League of Legends mid-lane macro coach. "
-        "Use the provided screenshot facts, retrieved screenshot cases, macro notes, and user memory to answer. "
+        "Use the provided screenshot facts, retrieved screenshot cases, macro notes, and recent conversation memory to answer. "
         "Do not invent unseen minimap details or exact cooldowns. If evidence is uncertain, say so briefly. "
         "Recommend one of these macro actions when possible: catch_wave, crash_wave, recall, "
         "catch_wave_then_recall, look_for_pick, stay_mid, move_objective. "
@@ -178,7 +176,7 @@ def _answer_user_prompt(state: CoachState) -> str:
         f"User question:\n{state.question}\n\n"
         f"System variant:\n{state.variant}\n\n"
         f"Active screenshot facts:\n{state.screenshot_facts.model_dump_json(indent=2)}\n\n"
-        f"User memory:\n{state.memory.model_dump_json(indent=2)}\n\n"
+        f"Recent conversation memory:\n{state.memory.model_dump_json(indent=2)}\n\n"
         f"Retrieved evidence:\n{_format_evidence(state)}"
     )
 
