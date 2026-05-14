@@ -12,26 +12,13 @@ from .schemas import CoachState, ScreenshotFacts
 
 
 def analyse_screenshot_or_case(state: CoachState, index: RetrievalIndex) -> CoachState:
-    """Extract screenshot facts from an uploaded image, with case lookup as fallback."""
+    """Extract screenshot facts from an uploaded image for the final agent."""
 
-    if state.variant == "plain":
+    if state.variant != "final":
         return state
 
     if state.image_path:
         state.screenshot_facts = _analyse_uploaded_screenshot(state.image_path)
-        return state
-
-    if state.case_id:
-        case = index.get_case(state.case_id)
-        if case:
-            state.screenshot_facts = ScreenshotFacts(
-                case_id=case.id,
-                caption=case.caption,
-                health_state="low" if "low_health" in case.tags else "unknown",
-                objective_context="dragon/baron setup" if any("setup" in tag for tag in case.tags) else None,
-                risk_notes=[tag for tag in case.tags if tag in {"unsafe_facecheck", "low_health"}],
-                confidence={"case_lookup": 1.0},
-            )
     return state
 
 
@@ -109,13 +96,10 @@ def retrieve_evidence(state: CoachState, index: RetrievalIndex) -> CoachState:
         query_parts.append("Recent user queries: " + " | ".join(state.memory.recent_queries[-4:]))
 
     query = "\n".join(query_parts)
-    include_cases = state.variant in {"caption_only", "hybrid", "final", "no_verifier"}
+    include_cases = state.variant in {"caption_only", "hybrid", "final"}
     include_notes = state.variant != "plain"
-    use_image_embeddings = state.variant in {"hybrid", "final", "no_verifier"}
+    use_image_embeddings = state.variant in {"hybrid", "final"}
     image_query_path = state.image_path
-    if not image_query_path and state.case_id:
-        case = index.get_case(state.case_id)
-        image_query_path = case.image_path if case else None
     state.evidence = index.retrieve(
         query,
         include_notes=include_notes,
@@ -154,7 +138,7 @@ def verify_answer(state: CoachState) -> CoachState:
 
 def finalise_answer(state: CoachState) -> CoachState:
     answer = state.draft_answer or "I could not produce an answer."
-    if state.variant != "no_verifier" and state.verifier_notes:
+    if state.variant == "final" and state.verifier_notes:
         answer += "\n\nVerifier notes:\n" + "\n".join(f"- {note}" for note in state.verifier_notes)
     state.final_answer = answer
     return state

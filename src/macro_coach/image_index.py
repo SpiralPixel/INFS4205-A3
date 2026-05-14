@@ -13,7 +13,7 @@ from .schemas import ScreenshotCase
 
 @dataclass
 class ImageSearchResult:
-    case_id: str
+    evidence_id: str
     filename: str
     score: float
 
@@ -59,8 +59,8 @@ class OpenCLIPImageIndex:
             query_vector = self._embed_text(query)
 
         scored = [
-            ImageSearchResult(case_id=case_id, filename=filename, score=cosine_similarity(query_vector, vector))
-            for case_id, filename, vector in zip(self._ids, self._filenames, self._embeddings)
+            ImageSearchResult(evidence_id=evidence_id, filename=filename, score=cosine_similarity(query_vector, vector))
+            for evidence_id, filename, vector in zip(self._ids, self._filenames, self._embeddings)
         ]
         return sorted(scored, key=lambda item: item.score, reverse=True)[:k]
 

@@ -14,7 +14,7 @@ from .schemas import CoachState, UserMemory
 def main() -> None:
     parser = argparse.ArgumentParser(description="Run the League macro coach agent.")
     parser.add_argument("--question", default=None, help="User question to answer. Omit to start interactive mode.")
-    parser.add_argument("--case-id", default=None, help="Optional labelled screenshot case id.")
+    parser.add_argument("--image-path", default=None, help="Optional uploaded/local screenshot path.")
     parser.add_argument(
         "--variant",
         default="final",
@@ -33,12 +33,12 @@ def main() -> None:
     index = RetrievalIndex()
 
     if not args.question:
-        run_chat_loop(console=console, index=index, variant=args.variant, memory=memory, case_id=args.case_id)
+        run_chat_loop(console=console, index=index, variant=args.variant, memory=memory, image_path=args.image_path)
         return
 
     state = CoachState(
         question=args.question,
-        case_id=args.case_id,
+        image_path=args.image_path,
         variant=args.variant,
         memory=memory,
     )
@@ -52,17 +52,17 @@ def run_chat_loop(
     index: RetrievalIndex,
     variant: str,
     memory: UserMemory,
-    case_id: str | None = None,
+    image_path: str | None = None,
 ) -> None:
     console.print("\nLeague Macro Coach ready. Type 'exit' to quit.")
-    console.print("Commands: /case case_001, /case none, /memory\n")
+    console.print("Commands: /image path/to/screenshot.png, /image none, /memory\n")
 
-    active_case_id = case_id
+    active_image_path = image_path
 
     while True:
         prompt = "You"
-        if active_case_id:
-            prompt += f" [{active_case_id}]"
+        if active_image_path:
+            prompt += " [image]"
         user = input(f"{prompt}: ").strip()
 
         if user.lower() in {"exit", "quit"}:
@@ -70,18 +70,14 @@ def run_chat_loop(
         if not user:
             continue
 
-        if user.startswith("/case"):
+        if user.startswith("/image"):
             parts = user.split(maxsplit=1)
             if len(parts) == 1 or parts[1].lower() in {"none", "clear", "off"}:
-                active_case_id = None
-                console.print("Active case cleared.\n")
+                active_image_path = None
+                console.print("Active image cleared.\n")
             else:
-                requested_case = parts[1].strip()
-                if index.get_case(requested_case):
-                    active_case_id = requested_case
-                    console.print(f"Active case set to {active_case_id}.\n")
-                else:
-                    console.print(f"Unknown case id: {requested_case}\n")
+                active_image_path = parts[1].strip()
+                console.print(f"Active image set to {active_image_path}.\n")
             continue
 
         if user.startswith("/memory"):
@@ -90,7 +86,7 @@ def run_chat_loop(
 
         state = CoachState(
             question=user,
-            case_id=active_case_id,
+            image_path=active_image_path,
             variant=variant,
             memory=memory,
         )

@@ -30,7 +30,6 @@ class RetrievedEvidence(BaseModel):
 
 
 class ScreenshotFacts(BaseModel):
-    case_id: str | None = None
     caption: str | None = None
     location: str | None = None
     player_role: str | None = None
@@ -47,7 +46,6 @@ class UserMemory(BaseModel):
 class CoachState(BaseModel):
     question: str
     variant: str = "final"
-    case_id: str | None = None
     image_path: str | None = None
     memory: UserMemory = Field(default_factory=UserMemory)
     screenshot_facts: ScreenshotFacts = Field(default_factory=ScreenshotFacts)

@@ -55,37 +55,16 @@ def status():
         return jsonify({"ok": False, "model": None, "case_count": len(index.cases), "error": str(exc)})
 
 
-@app.route("/api/cases")
-def cases():
-    payload = []
-    for case in index.cases:
-        payload.append(
-            {
-                "id": case.id,
-                "caption": case.caption,
-                "tags": case.tags,
-                "recommended_action": case.recommended_action,
-                "rationale": case.rationale,
-                "image_url": f"/screenshots/{Path(case.image_path).name}",
-            }
-        )
-    return jsonify({"cases": payload})
-
-
 @app.route("/api/generate", methods=["POST"])
 def generate():
     data = request.get_json(force=True)
     prompt = str(data.get("prompt", "")).strip()
-    case_id = data.get("case_id") or None
     image_payload = data.get("image") or None
     variant = data.get("variant") or "final"
     memory_payload = data.get("memory") or {}
 
     if not prompt:
         return jsonify({"error": "Prompt is required."}), 400
-
-    if case_id and not index.get_case(case_id):
-        return jsonify({"error": f"Unknown case id: {case_id}"}), 400
 
     try:
         memory = UserMemory.model_validate(memory_payload)
@@ -101,7 +80,6 @@ def generate():
         try:
             state = CoachState(
                 question=prompt,
-                case_id=case_id,
                 image_path=str(image_path) if image_path else None,
                 variant=variant,
                 memory=memory,

@@ -53,7 +53,7 @@ def main() -> None:
     parser.add_argument(
         "--variant",
         default="final",
-        choices=["plain", "caption_only", "hybrid", "no_verifier", "final"],
+        choices=["plain", "caption_only", "hybrid", "final"],
     )
     args = parser.parse_args()
 
@@ -66,7 +66,7 @@ def main() -> None:
         memory = UserMemory.model_validate(row.get("memory", {}))
         state = CoachState(
             question=row["question"],
-            case_id=row.get("case_id"),
+            image_path=row.get("image_path"),
             variant=args.variant,
             memory=memory,
         )

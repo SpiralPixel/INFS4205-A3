@@ -56,9 +56,6 @@ class RetrievalIndex:
         }
         self._image_index: OpenCLIPImageIndex | None = None
 
-    def get_case(self, case_id: str) -> ScreenshotCase | None:
-        return next((case for case in self.cases if case.id == case_id), None)
-
     def retrieve(
         self,
         query: str,
@@ -132,7 +129,7 @@ class RetrievalIndex:
         index = self._get_image_index()
         if not index.available:
             return {}
-        return {result.case_id: result.score for result in index.search(query, image_path=image_query_path, k=top_k)}
+        return {result.evidence_id: result.score for result in index.search(query, image_path=image_query_path, k=top_k)}
 
     def _get_image_index(self) -> OpenCLIPImageIndex:
         if self._image_index is None:

@@ -78,16 +78,16 @@ python scripts/run_cli.py
 Useful chat commands:
 
 ```text
-/case case_001
-/case none
+/image data/screenshots/Case_001.png
+/image none
 /memory
 exit
 ```
 
-With a screenshot case:
+With a screenshot:
 
 ```powershell
-python scripts/run_cli.py --question "What should I do here?" --case-id case_001
+python scripts/run_cli.py --question "What should I do here?" --image-path data/screenshots/Case_001.png
 ```
 
 ## Run Evaluation
