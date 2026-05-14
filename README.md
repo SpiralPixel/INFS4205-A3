@@ -6,7 +6,7 @@ The project investigates whether a **screenshot-aware, retrieval-augmented Leagu
 
 ## Research Question
 
-Does hybrid visual-text retrieval plus agentic verification improve League macro coaching compared with caption-only retrieval and plain VLM reasoning?
+Does caption+image_embeddings visual-text retrieval plus agentic verification improve League macro coaching compared with caption-only retrieval and plain VLM reasoning?
 
 ## Modalities
 
@@ -28,7 +28,7 @@ scripts/
 src/macro_coach/
   graph.py               LangGraph workflow.
   llm.py                 Gemini LLM setup.
-  retrieval.py           Text/case retrieval and hybrid scoring.
+  retrieval.py           Text/case retrieval and caption+image_embeddings scoring.
   tools.py               Agent tool functions.
   schemas.py             Typed state and data models.
   cli.py                 Command-line demo entry point.
@@ -97,15 +97,15 @@ python scripts/build_image_index.py
 python scripts/run_eval.py --variant plain
 python scripts/run_eval.py --variant final
 python scripts/run_eval.py --variant caption_only
-python scripts/run_eval.py --variant hybrid
+python scripts/run_eval.py --variant caption+image_embeddings
 ```
 
 ## Suggested Ablations
 
 - `plain`: Gemini answer without retrieved macro notes/cases.
 - `caption_only`: retrieve macro notes and screenshot cases using captions/tags only.
-- `hybrid`: caption/tag retrieval plus OpenCLIP screenshot image-embedding scores.
-- `final`: hybrid retrieval, memory, state extraction, Gemini answer generation, and Gemini verifier.
+- `caption+image_embeddings`: caption/tag retrieval plus OpenCLIP screenshot image-embedding scores.
+- `final`: caption+image_embeddings retrieval, memory, state extraction, Gemini answer generation, and Gemini verifier.
 
 ## Next Data Tasks
 

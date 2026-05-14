@@ -100,7 +100,7 @@ class RetrievalIndex:
                             "recommended_action": case.recommended_action,
                             "caption_score": round(caption_score, 4),
                             "image_score": round(image_score, 4) if image_score is not None else None,
-                            "retrieval_mode": "hybrid_caption_image" if use_image_embeddings else "caption_only",
+                            "retrieval_mode": "caption+image_embeddings" if use_image_embeddings else "caption_only",
                         },
                     )
                 )

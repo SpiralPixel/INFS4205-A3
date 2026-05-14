@@ -18,7 +18,7 @@ def main() -> None:
     parser.add_argument(
         "--variant",
         default="final",
-        choices=["plain", "caption_only", "hybrid", "final"],
+        choices=["plain", "caption_only", "caption+image_embeddings", "final"],
         help="System variant to run.",
     )
     parser.add_argument("--memory-json", default=None, help="Optional JSON user memory.")

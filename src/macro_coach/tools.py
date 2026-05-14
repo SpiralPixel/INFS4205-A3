@@ -96,9 +96,9 @@ def retrieve_evidence(state: CoachState, index: RetrievalIndex) -> CoachState:
         query_parts.append("Recent user queries: " + " | ".join(state.memory.recent_queries[-4:]))
 
     query = "\n".join(query_parts)
-    include_cases = state.variant in {"caption_only", "hybrid", "final"}
+    include_cases = state.variant in {"caption_only", "caption+image_embeddings", "final"}
     include_notes = state.variant != "plain"
-    use_image_embeddings = state.variant in {"hybrid", "final"}
+    use_image_embeddings = state.variant in {"caption+image_embeddings", "final"}
     image_query_path = state.image_path
     state.evidence = index.retrieve(
         query,

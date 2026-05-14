@@ -43,7 +43,7 @@ def score_row(row: dict, result: CoachState) -> dict:
 def _tool_call_count(variant: str) -> int:
     if variant == "plain":
         return 1
-    if variant in {"caption_only", "hybrid"}:
+    if variant in {"caption_only", "caption+image_embeddings"}:
         return 3
     return 4
 
@@ -53,7 +53,7 @@ def main() -> None:
     parser.add_argument(
         "--variant",
         default="final",
-        choices=["plain", "caption_only", "hybrid", "final"],
+        choices=["plain", "caption_only", "caption+image_embeddings", "final"],
     )
     args = parser.parse_args()
 

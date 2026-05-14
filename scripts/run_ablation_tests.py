@@ -19,7 +19,7 @@ from macro_coach.retrieval import RetrievalIndex
 from macro_coach.schemas import CoachState, UserMemory
 
 
-VARIANTS = ("plain", "caption_only", "hybrid", "final")
+VARIANTS = ("plain", "caption_only", "caption+image_embeddings", "final")
 DEFAULT_RETRIEVAL_K = 5
 ACTION_ALIASES = {
     "catch_wave": ("catch wave", "collect the wave", "farm the wave"),
