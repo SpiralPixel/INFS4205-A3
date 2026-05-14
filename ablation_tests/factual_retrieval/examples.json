@@ -4,34 +4,34 @@
     "family": "factual_retrieval",
     "query": "What should a mid laner usually do when a minion wave is pushing toward their own turret and no urgent objective fight is starting?",
     "expected_action": "catch_wave",
-    "expected_evidence": ["note_mid_catch_wave"]
+    "expected_evidence": ["note_mid_catch_wave", "case_001", "case_009", "case_018", "case_019"]
   },
   {
     "id": "factual_002",
     "family": "factual_retrieval",
     "query": "After killing the enemy mid laner, should I roam immediately or first push the wave fully into the enemy turret?",
     "expected_action": "crash_wave",
-    "expected_evidence": ["note_mid_crash_wave"]
+    "expected_evidence": ["note_mid_crash_wave", "case_004", "case_005", "case_007", "case_010", "case_011", "case_015"]
   },
   {
     "id": "factual_003",
     "family": "factual_retrieval",
     "query": "When is it correct for an assassin mid like Katarina or Zed to look for a controlled pick instead of just farming?",
     "expected_action": "look_for_pick",
-    "expected_evidence": ["note_mid_look_for_pick"]
+    "expected_evidence": ["note_mid_look_for_pick", "case_002", "case_008", "case_013", "case_017"]
   },
   {
     "id": "factual_004",
     "family": "factual_retrieval",
     "query": "Why is recalling after catching or crashing a wave often better than staying in lane with a lot of unspent gold?",
     "expected_action": "recall",
-    "expected_evidence": ["note_mid_recall_timing"]
+    "expected_evidence": ["note_mid_recall_timing", "case_003", "case_012", "case_016"]
   },
   {
     "id": "factual_005",
     "family": "factual_retrieval",
     "query": "What should I usually do before a neutral objective if dragon is spawning soon and my team needs river control?",
     "expected_action": "move_objective",
-    "expected_evidence": ["note_objective_setup"]
+    "expected_evidence": ["note_objective_setup", "case_020"]
   }
 ]

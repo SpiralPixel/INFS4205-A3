@@ -25,13 +25,6 @@ ACTION_ALIASES = {
     "catch_wave": ("catch wave", "collect the wave", "farm the wave"),
     "crash_wave": ("crash wave", "push the wave", "shove the wave"),
     "recall": ("recall", "reset", "base"),
-    "catch_wave_then_recall": (
-        "catch wave then recall",
-        "catch the wave then recall",
-        "catch wave and recall",
-        "catch the wave and reset",
-        "catch_wave_then_recall",
-    ),
     "look_for_pick": ("look for pick", "controlled pick", "pick window", "punish"),
     "stay_mid": ("stay mid", "stay in mid", "hold mid", "do not follow"),
     "move_objective": ("move objective", "move to objective", "move toward river", "objective setup"),

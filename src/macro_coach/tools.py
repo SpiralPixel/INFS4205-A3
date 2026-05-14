@@ -150,7 +150,7 @@ def _answer_system_prompt() -> str:
         "Use the provided screenshot facts, retrieved screenshot cases, macro notes, and recent conversation memory to answer. "
         "Do not invent unseen minimap details or exact cooldowns. If evidence is uncertain, say so briefly. "
         "Recommend one of these macro actions when possible: catch_wave, crash_wave, recall, "
-        "catch_wave_then_recall, look_for_pick, stay_mid, move_objective. "
+        "look_for_pick, stay_mid, move_objective. "
         "Format the answer as: Recommended action, Why, Next 30-60 seconds, Evidence used."
     )
 
