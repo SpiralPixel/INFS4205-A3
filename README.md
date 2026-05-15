@@ -1,6 +1,6 @@
 # League Macro Coach Agent
 
-A personalised multimodal agent scaffold for INFS4205 A3.
+A personalised multimodal agent for INFS4205 A3.
 
 ## Setup
 
