@@ -2,7 +2,7 @@
   {
     "id": "multi_hop_001",
     "family": "multi_hop_synthesis",
-    "query": "The wave is even. I have slightly more health than Zed. Enemy jungler is missing. My spells are on cooldown. The dragon is spawning in 3 minutes. Should I stay mid and play safe, look for a pick, catch the wave, or move to an objective?",
+    "query": "The wave is even. I have slightly more health than Enemy Zed. Enemy jungler is missing. My spells are on cooldown. The dragon is spawning in 3 minutes. Should I stay mid and play safe, look for a pick, catch the wave, or move to an objective?",
     "expected_action": "stay_mid",
     "image_path": "ablation_tests/multi-hop_synthesis/Example_001.png",
     "expected_evidence": ["note_mid_stay_mid", "case_014"]
@@ -10,7 +10,7 @@
   {
     "id": "multi_hop_002",
     "family": "multi_hop_synthesis",
-    "query": "The wave is even. My abilities are up. Lux missed her last spell. My teammate Heimerdinger is teleporting in. Lux has no flash and I have mine. Lux is below half and I'm healthy. Should I look for a pick, catch the wave, stay mid and play safe?",
+    "query": "The wave is even. My abilities are up. Enemy Lux missed her last spell. My teammate Heimerdinger is teleporting in. Lux has no flash and I have mine. Lux is below half and I'm healthy. Should I look for a pick, catch the wave, stay mid and play safe?",
     "expected_action": "look_for_pick",
     "image_path": "ablation_tests/multi-hop_synthesis/Example_002.png",
     "expected_evidence": ["note_mid_look_for_pick", "case_002", "case_008", "case_013"]
@@ -26,7 +26,7 @@
   {
     "id": "multi_hop_004",
     "family": "multi_hop_synthesis",
-    "query": "The wave is pushed. The enemy jungler and 2 other enemies are dead. My jungler and adc are on the dragon. I am healthy. Should I move to the objective, stay mid, or look for a pick?",
+    "query": "The wave is pushed. The enemy jungler and 2 other enemies are dead. My jungler and adc are on the dragon. My teammate Heimerdinger is nearby. I am healthy. Should I move to the objective, stay mid, or look for a pick?",
     "expected_action": "move_objective",
     "image_path": "ablation_tests/multi-hop_synthesis/Example_004.png",
     "expected_evidence": ["note_objective_setup", "case_010", "case_020"]
@@ -34,7 +34,7 @@
   {
     "id": "multi_hop_005",
     "family": "multi_hop_synthesis",
-    "query": "The wave is closer to my turret. Zed went to top side river a few seconds ago and is missing. The jungler is also missing. Should I crash the wave or just stay mid and play safe?",
+    "query": "The wave is closer to my turret. Enemy Zed went to top side river a few seconds ago and is missing. The jungler is also missing. Should I crash the wave or just stay mid and play safe?",
     "expected_action": "stay_mid",
     "image_path": "ablation_tests/multi-hop_synthesis/Example_005.png",
     "expected_evidence": ["note_mid_stay_mid", "case_014"]

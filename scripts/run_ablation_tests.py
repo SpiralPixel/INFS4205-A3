@@ -20,7 +20,7 @@ from macro_coach.schemas import CoachState, UserMemory
 
 
 VARIANTS = ("plain", "caption_only", "caption+image_embeddings", "final")
-DEFAULT_RETRIEVAL_K = 5
+DEFAULT_RETRIEVAL_K = 3
 ACTION_ALIASES = {
     "catch_wave": ("catch wave", "collect the wave", "farm the wave"),
     "crash_wave": ("crash wave", "push the wave", "shove the wave"),
