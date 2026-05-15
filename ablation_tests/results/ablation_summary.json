@@ -1,157 +1,157 @@
 [
   {
-    "variant": "caption_only",
+    "variant": "caption+image_embeddings",
     "family": "conversational_follow_up",
     "n": 5,
     "failed": 0,
-    "recall_at_k": 0.8,
-    "top_1_retrieval_accuracy": 0.8,
-    "action_accuracy": 1,
-    "mean_human_explanation_rating": null,
-    "mean_latency_seconds": 1.945
-  },
-  {
-    "variant": "caption_only",
-    "family": "cross_modal_retrieval",
-    "n": 5,
-    "failed": 0,
-    "recall_at_k": 0.0,
-    "top_1_retrieval_accuracy": 0,
-    "action_accuracy": 0,
-    "mean_human_explanation_rating": null,
-    "mean_latency_seconds": 1.568
-  },
-  {
-    "variant": "caption_only",
-    "family": "factual_retrieval",
-    "n": 5,
-    "failed": 0,
-    "recall_at_k": 1.0,
+    "recall_at_k": 0.5,
     "top_1_retrieval_accuracy": 1,
     "action_accuracy": 1,
     "mean_human_explanation_rating": null,
-    "mean_latency_seconds": 29.305
+    "mean_latency_seconds": 3.724
   },
   {
-    "variant": "caption_only",
-    "family": "multi_hop_synthesis",
+    "variant": "caption+image_embeddings",
+    "family": "cross_modal_retrieval",
     "n": 5,
     "failed": 0,
-    "recall_at_k": 0.2,
+    "recall_at_k": 0.067,
     "top_1_retrieval_accuracy": 0.2,
-    "action_accuracy": 0.8,
-    "mean_human_explanation_rating": null,
-    "mean_latency_seconds": 1.923
-  },
-  {
-    "variant": "final",
-    "family": "conversational_follow_up",
-    "n": 5,
-    "failed": 0,
-    "recall_at_k": 0.9,
-    "top_1_retrieval_accuracy": 1,
-    "action_accuracy": 1,
-    "mean_human_explanation_rating": null,
-    "mean_latency_seconds": 14.715
-  },
-  {
-    "variant": "final",
-    "family": "cross_modal_retrieval",
-    "n": 5,
-    "failed": 0,
-    "recall_at_k": 0.0,
-    "top_1_retrieval_accuracy": 0,
     "action_accuracy": 0.2,
     "mean_human_explanation_rating": null,
-    "mean_latency_seconds": 14.332
-  },
-  {
-    "variant": "final",
-    "family": "factual_retrieval",
-    "n": 5,
-    "failed": 0,
-    "recall_at_k": 1.0,
-    "top_1_retrieval_accuracy": 1,
-    "action_accuracy": 1,
-    "mean_human_explanation_rating": null,
-    "mean_latency_seconds": 6.259
-  },
-  {
-    "variant": "final",
-    "family": "multi_hop_synthesis",
-    "n": 5,
-    "failed": 0,
-    "recall_at_k": 0.0,
-    "top_1_retrieval_accuracy": 0,
-    "action_accuracy": 0.2,
-    "mean_human_explanation_rating": null,
-    "mean_latency_seconds": 16.323
-  },
-  {
-    "variant": "caption+image_embeddings",
-    "family": "conversational_follow_up",
-    "n": 5,
-    "failed": 0,
-    "recall_at_k": 0.9,
-    "top_1_retrieval_accuracy": 1,
-    "action_accuracy": 1,
-    "mean_human_explanation_rating": null,
-    "mean_latency_seconds": 3.602
-  },
-  {
-    "variant": "caption+image_embeddings",
-    "family": "cross_modal_retrieval",
-    "n": 5,
-    "failed": 0,
-    "recall_at_k": 0.0,
-    "top_1_retrieval_accuracy": 0,
-    "action_accuracy": 0,
-    "mean_human_explanation_rating": null,
-    "mean_latency_seconds": 2.184
+    "mean_latency_seconds": 6.626
   },
   {
     "variant": "caption+image_embeddings",
     "family": "factual_retrieval",
     "n": 5,
     "failed": 0,
-    "recall_at_k": 1.0,
+    "recall_at_k": 0.267,
     "top_1_retrieval_accuracy": 1,
     "action_accuracy": 1,
     "mean_human_explanation_rating": null,
-    "mean_latency_seconds": 2.42
+    "mean_latency_seconds": 2.234
   },
   {
     "variant": "caption+image_embeddings",
     "family": "multi_hop_synthesis",
     "n": 5,
     "failed": 0,
-    "recall_at_k": 0.0,
-    "top_1_retrieval_accuracy": 0,
-    "action_accuracy": 0.6,
-    "mean_human_explanation_rating": null,
-    "mean_latency_seconds": 9.303
-  },
-  {
-    "variant": "plain",
-    "family": "conversational_follow_up",
-    "n": 5,
-    "failed": 0,
-    "recall_at_k": 0.0,
-    "top_1_retrieval_accuracy": 0,
-    "action_accuracy": 0.8,
-    "mean_human_explanation_rating": null,
-    "mean_latency_seconds": 65.13
-  },
-  {
-    "variant": "plain",
-    "family": "cross_modal_retrieval",
-    "n": 5,
-    "failed": 0,
-    "recall_at_k": 0.0,
+    "recall_at_k": 0.117,
     "top_1_retrieval_accuracy": 0,
     "action_accuracy": 0.4,
     "mean_human_explanation_rating": null,
-    "mean_latency_seconds": 57.63
+    "mean_latency_seconds": 10.364
+  },
+  {
+    "variant": "caption_only",
+    "family": "conversational_follow_up",
+    "n": 5,
+    "failed": 0,
+    "recall_at_k": 0.5,
+    "top_1_retrieval_accuracy": 0.8,
+    "action_accuracy": 1,
+    "mean_human_explanation_rating": null,
+    "mean_latency_seconds": 5.656
+  },
+  {
+    "variant": "caption_only",
+    "family": "cross_modal_retrieval",
+    "n": 5,
+    "failed": 0,
+    "recall_at_k": 0.067,
+    "top_1_retrieval_accuracy": 0.2,
+    "action_accuracy": 0.2,
+    "mean_human_explanation_rating": null,
+    "mean_latency_seconds": 5.968
+  },
+  {
+    "variant": "caption_only",
+    "family": "factual_retrieval",
+    "n": 5,
+    "failed": 0,
+    "recall_at_k": 0.267,
+    "top_1_retrieval_accuracy": 1,
+    "action_accuracy": 1,
+    "mean_human_explanation_rating": null,
+    "mean_latency_seconds": 10.77
+  },
+  {
+    "variant": "caption_only",
+    "family": "multi_hop_synthesis",
+    "n": 5,
+    "failed": 0,
+    "recall_at_k": 0.067,
+    "top_1_retrieval_accuracy": 0,
+    "action_accuracy": 0.4,
+    "mean_human_explanation_rating": null,
+    "mean_latency_seconds": 10.942
+  },
+  {
+    "variant": "final",
+    "family": "conversational_follow_up",
+    "n": 5,
+    "failed": 0,
+    "recall_at_k": 0.5,
+    "top_1_retrieval_accuracy": 1,
+    "action_accuracy": 1,
+    "mean_human_explanation_rating": null,
+    "mean_latency_seconds": 5.223
+  },
+  {
+    "variant": "final",
+    "family": "cross_modal_retrieval",
+    "n": 5,
+    "failed": 0,
+    "recall_at_k": 0.067,
+    "top_1_retrieval_accuracy": 0.2,
+    "action_accuracy": 0.2,
+    "mean_human_explanation_rating": null,
+    "mean_latency_seconds": 9.036
+  },
+  {
+    "variant": "final",
+    "family": "factual_retrieval",
+    "n": 5,
+    "failed": 0,
+    "recall_at_k": 0.267,
+    "top_1_retrieval_accuracy": 1,
+    "action_accuracy": 1,
+    "mean_human_explanation_rating": null,
+    "mean_latency_seconds": 12.064
+  },
+  {
+    "variant": "final",
+    "family": "multi_hop_synthesis",
+    "n": 5,
+    "failed": 0,
+    "recall_at_k": 0.117,
+    "top_1_retrieval_accuracy": 0,
+    "action_accuracy": 0.6,
+    "mean_human_explanation_rating": null,
+    "mean_latency_seconds": 12.76
+  },
+  {
+    "variant": "plain",
+    "family": "conversational_follow_up",
+    "n": 5,
+    "failed": 0,
+    "recall_at_k": 0.0,
+    "top_1_retrieval_accuracy": 0,
+    "action_accuracy": 0.8,
+    "mean_human_explanation_rating": null,
+    "mean_latency_seconds": 2.919
+  },
+  {
+    "variant": "plain",
+    "family": "cross_modal_retrieval",
+    "n": 5,
+    "failed": 0,
+    "recall_at_k": 0.0,
+    "top_1_retrieval_accuracy": 0,
+    "action_accuracy": 0,
+    "mean_human_explanation_rating": null,
+    "mean_latency_seconds": 6.252
   },
   {
     "variant": "plain",
@@ -160,9 +160,9 @@
     "failed": 0,
     "recall_at_k": 0.0,
     "top_1_retrieval_accuracy": 0,
-    "action_accuracy": 1,
+    "action_accuracy": 0.8,
     "mean_human_explanation_rating": null,
-    "mean_latency_seconds": 12.748
+    "mean_latency_seconds": 2.691
   },
   {
     "variant": "plain",
@@ -173,6 +173,6 @@
     "top_1_retrieval_accuracy": 0,
     "action_accuracy": 0.6,
     "mean_human_explanation_rating": null,
-    "mean_latency_seconds": 2.016
+    "mean_latency_seconds": 5.884
   }
 ]

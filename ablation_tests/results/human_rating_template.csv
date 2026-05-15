@@ -1,749 +1,776 @@
 variant,family,id,expected_action,human_explanation_rating,answer
-plain,conversational_follow_up,follow_up_001,crash_wave,,"Recommended action: crash_wave
+plain,conversational_follow_up,follow_up_001,catch_wave,,"Recommended action: catch_wave
 
-Why: Based on your recent history of roaming away from safe farm and overstaying after collecting it, you need to prioritize gold consistency and tempo. Catching the wave under your turret secures the gold you have been missing, and immediately recalling afterward prevents the ""overstay"" trap that has been hurting your performance.
+Why: Based on your recent history of roaming away from safe farm and falling behind in gold, you need to prioritize stabilizing your economy. Catching the wave under your turret ensures you don't lose gold and experience to the tower, which is the most reliable way to maintain parity with your lane opponent.
 
-Next 30-60 seconds: 
-1. Move to your mid turret to last-hit the incoming wave. 
-2. Do not look for a roam or a trade immediately after clearing; walk back to a safe distance or into the fog of war to recall. 
-3. Spend your gold on core items to ensure you are stronger for the next objective spawn.
+Next 30-60 seconds: Clear the incoming wave efficiently without using high-value cooldowns if possible. Once the wave is cleared, assess the map state: if your jungler is nearby or an objective is spawning soon, look to establish vision in the river or prepare for a roam. If nothing is happening, reset to spend your gold to avoid the ""overstaying"" trap you mentioned in your recent games.
 
-Evidence used: Recent conversation memory regarding your tendency to roam away from safe waves and your habit of overstaying after farming."
-plain,conversational_follow_up,follow_up_002,recall,,"Recommended action: recall
+Evidence used: Your recent conversation memory regarding falling behind in gold due to roaming and the tendency to overstay after farming."
+plain,conversational_follow_up,follow_up_002,recall,,"Recommended action: Recall
 
-Why: You have successfully cleared the mid wave and possess enough gold for an important component. Staying on the map with unspent gold creates a ""gold deficit"" where you are effectively weaker than your opponent despite your lane performance. Recalling now allows you to convert your tempo into a power spike, ensuring you are at full strength for the next objective or skirmish.
+Why: You have successfully cleared the mid wave, creating a window of safety. Based on your recent conversation memory, you have a tendency to stay on the map with unspent gold; converting this tempo into items now is essential to maintain your lead and ensure you are at peak power for the next objective or skirmish.
 
-Next 30-60 seconds: Immediately path to your fountain to purchase your item. Once bought, head back to the mid lane to catch the incoming wave or look for a roam opportunity if your lane opponent has also recalled or is missing. Avoid lingering in the lane with low resources, as this invites unnecessary risk.
+Next 30-60 seconds: Immediately path toward your fountain to spend your gold. Once purchased, look at the minimap to identify which lane needs pressure or if an objective (Dragon/Herald/Grub) is spawning, then path toward that area to exert your new item advantage.
 
-Evidence used: Recent conversation memory regarding the need to convert tempo into items and the tendency to stay on the map with unspent gold."
-plain,conversational_follow_up,follow_up_003,stay_mid,,"Recommended action: catch_wave
+Evidence used: Your stated goal of converting tempo into items and your admission of a habit of staying on the map with unspent gold. (Note: As no screenshot was provided, this recommendation assumes you are not currently under immediate threat of a dive or a contested objective)."
+plain,conversational_follow_up,follow_up_003,stay_mid,,"Recommended action: **crash_wave**
 
-Why: Following a roam into the river when the enemy jungler’s position is unknown is high-risk and often leads to being collapsed upon. By staying to catch the wave near your tower, you guarantee gold and experience while denying the enemy mid-laner the opportunity to catch you in an unwarded area.
+**Why:** Since the enemy jungler’s position is unknown and you are currently behind in tempo (the enemy mid has already moved), following blindly into the river is high-risk and likely to result in you being collapsed upon. By crashing the wave into the enemy tower, you force the enemy mid to either lose gold and experience or return to lane, effectively neutralizing their roam without putting yourself in danger.
 
-Next 30-60 seconds: Clear the incoming wave quickly to prevent it from crashing into your tower. Once the wave is cleared, place a ward in the river or pixel brush to gain vision for future roams, then look to ping missing on your lane to alert your teammates of the enemy's movement. Do not chase into the river blindly.
+**Next 30-60 seconds:**
+1. Immediately shove the wave into the enemy tower to deny the enemy mid-laner farm.
+2. Place a deep ward in the river or enemy jungle if safe to do so to track the jungler.
+3. Ping ""Missing"" and ""Danger"" on the lanes the enemy mid is heading toward to alert your teammates.
+4. If the enemy mid commits to the roam, look to take a turret plate or rotate to the opposite side of the map if a cross-map play (like invading the enemy's other jungle camp) is available.
 
-Evidence used: Your recent conversation history indicates a pattern of losing fights and waves by following roams into dark river areas. Given the unknown jungler position and the wave's proximity to your tower, prioritizing the guaranteed resources and safety is the optimal macro decision."
-plain,conversational_follow_up,follow_up_004,look_for_pick,,"Recommended action: crash_wave
+**Evidence used:** Your recent history of losing fights and waves by following roams into dark river, combined with the unknown jungler position, makes ""following"" the statistically incorrect play. Crashing the wave is the safest way to punish the roam attempt."
+plain,conversational_follow_up,follow_up_004,look_for_pick,,"Recommended action: **crash_wave**
 
-Why: Since the enemy mid is near their turret and you lack information on the enemy jungler's location, a dive is too high-risk and violates your goal of taking controlled punish windows. By crashing the wave, you force the low-health enemy to choose between losing gold/XP to the turret or staying in a vulnerable position while potentially missing CS. This creates a ""controlled punish"" window where you gain a tempo advantage without overextending.
+**Why:** Since you are playing Katarina and have a history of forcing risky dives, you must prioritize controlled play. Diving a low-health enemy under their turret without vision of the enemy jungler is a high-variance play that often leads to a ""1-for-1"" trade or a shutdown death. By crashing the wave, you force the enemy to stay and farm under turret (denying them a clean recall) or lose gold and experience to the tower, while simultaneously gaining a window to reset safely.
 
-Next 30-60 seconds: Clear the current wave quickly to push it into the enemy turret. Once the wave crashes, immediately retreat toward your own side of the lane or move into the river to gain vision/scout for the enemy jungler. Do not linger under their turret.
+**Next 30-60 seconds:** 
+1. Quickly clear the current minion wave to push it into the enemy turret.
+2. Once the wave hits the turret, immediately path toward your own jungle or a side lane to gain vision or look for a roam.
+3. Recall to spend your gold and refresh your health/resources, ensuring you return to lane with an item advantage rather than risking a blind dive.
 
-Evidence used: Your recent conversation memory emphasizes a need to avoid blind all-ins and prioritize controlled punish windows. The lack of jungler information makes a dive unsafe, and the enemy's proximity to their turret provides natural protection for them, making a crash the most efficient way to exert pressure."
+**Evidence used:** Your recent conversation memory regarding the need for ""controlled punish windows rather than blind all-ins"" and the lack of information regarding the enemy jungler's location."
 plain,conversational_follow_up,follow_up_005,move_objective,,"Recommended action: move_objective
 
-Why: Since your mid wave is already handled and your jungler is pathing toward the river, you have the tempo advantage. Moving now allows you to establish vision control and secure a favorable position before the enemy team arrives, preventing the ""late arrival"" issue you mentioned in our previous conversation.
+Why: Since your mid wave is already handled, you have successfully created a ""tempo window."" Staying mid to farm unnecessary minions would result in arriving late to the dragon pit, which is a recurring issue for you. By moving now, you establish vision control and priority in the river before the enemy team can set up.
 
-Next 30-60 seconds: Move immediately toward the dragon pit via the river or jungle path. Place a ward in the pixel brush or the enemy's jungle entrance to spot rotations. Once vision is established, hover near your jungler to assist with the objective setup or collapse on any enemies attempting to contest.
+Next 30-60 seconds: Path directly toward the dragon pit through the river or jungle brush. Use your trinket to clear enemy vision or place deep wards to spot the enemy jungler. Position yourself to support your jungler in securing the objective or zoning the enemy team away from the pit. Do not return to mid lane until the objective is secured or the fight has concluded.
 
-Evidence used: Your stated goal of arriving earlier to dragon, the fact that the mid wave is handled, and your jungler's current movement toward the river."
-plain,cross_modal_retrieval,cross_modal_001,stay_mid,,"Due to the lack of specific screenshot data, minimap information, or current game state (such as wave position, objective timers, or health status), I cannot provide a definitive macro recommendation.
+Evidence used: Based on your stated goal to stop arriving late to dragon timers and the fact that your mid wave is already handled, moving to the objective is the optimal macro play to ensure you are present for the setup phase."
+plain,cross_modal_retrieval,cross_modal_001,stay_mid,,"Recommended action: crash_wave
 
-To receive an accurate recommendation, please provide a screenshot of your current game state or describe the following:
-1. **Wave State:** Is the wave pushing toward you, away from you, or frozen?
-2. **Objective Status:** Are Dragon or Baron/Grub timers active?
-3. **Vision/Map:** Do you have vision of the enemy jungler or mid-laner?
-4. **Health/Mana:** Are you healthy enough to contest or do you need to reset?
+Why: At level 2, Zed is looking to establish lane priority to set up a level 3 all-in. By using your abilities to crash the wave into his tower, you force him to focus on last-hitting under turret rather than harassing you. This also creates a bounce-back effect, allowing you to safely farm the next wave closer to your own tower, mitigating the risk of an early gank or a level 3 kill threat.
 
-**General Macro Rule:**
-*   **If the wave is crashing into your tower:** Prioritize **catch_wave**.
-*   **If you have a lead and vision:** Look to **crash_wave** and roam or **move_objective**.
-*   **If you are low on resources or the map is dark:** Prioritize **recall**.
+Next 30-60 seconds: Prioritize clearing the wave quickly to reset the lane state. Once the wave hits his tower, back off to a safe distance to avoid Zed’s shuriken poke. Keep an eye on the river entrances, as the junglers will likely be finishing their first clear and looking for early ganks. Do not overextend for trades; prioritize health preservation until you reach level 3.
 
-Please provide the screenshot or specific details for a tailored analysis."
-plain,cross_modal_retrieval,cross_modal_002,look_for_pick,,"Due to the lack of specific screenshot data, minimap information, or current game state (such as wave position, objective timers, or health status), I cannot provide a definitive macro recommendation.
+Evidence used: The current neutral wave state, Zed’s aggressive positioning, and the high risk of a level 3 all-in."
+plain,cross_modal_retrieval,cross_modal_002,look_for_pick,,"Recommended action: crash_wave
 
-To receive an accurate recommendation, please provide a screenshot of your current game state or describe the following:
-1. **Wave State:** Is the wave pushing toward you, away from you, or frozen?
-2. **Objective Status:** Are Dragon or Baron/Grub timers active?
-3. **Vision/Map:** Do you have vision of the enemy jungler or mid-laner?
-4. **Health/Mana:** Are you healthy enough to contest or do you need to reset?
+Why: You are currently extended past the center of the lane with an unknown enemy jungler and a visible Lux in the river. Staying to contest or trade further increases your risk of being collapsed upon. By quickly clearing the current wave, you force the minions into the enemy tower, which resets the lane state and grants you a safe window to retreat or roam without losing gold/XP.
 
-**General Macro Rule:**
-*   **If the wave is crashing into your tower:** Prioritize **catch_wave**.
-*   **If you have a lead and vision:** Look to **crash_wave** and roam or **move_objective**.
-*   **If you are low on resources or the map is dark:** Prioritize **recall**.
+Next 30-60 seconds: Use your abilities to clear the wave immediately. Once the minions hit the enemy tower, back off toward your own side of the lane or move toward your jungle/river to place a ward. Do not linger in the river to fight Lux, as you lack information on the enemy jungler's position.
 
-Please provide the screenshot or specific details for a tailored analysis."
-plain,cross_modal_retrieval,cross_modal_003,catch_wave,,"Due to the lack of specific screenshot data, minimap information, or current game state (such as wave position, objective timers, or health status), I cannot provide a definitive macro recommendation.
+Evidence used: The screenshot shows Katarina extended past the center of the lane at level 4. The risk notes confirm the enemy jungler is missing and Lux is positioned in the river, creating a high-risk environment for an extended trade or prolonged lane presence."
+plain,cross_modal_retrieval,cross_modal_003,catch_wave,,"Recommended action: recall
 
-To receive an accurate recommendation, please provide a screenshot of your current game state or describe the following:
-1. **Wave State:** Is the wave pushing toward you, away from you, or frozen?
-2. **Objective Status:** Are Dragon or Baron/Grub timers active?
-3. **Vision/Map:** Do you have vision of the enemy jungler or mid-laner?
-4. **Health/Mana:** Are you healthy enough to contest or do you need to reset?
+Why: You have successfully pushed the wave into the enemy turret, which resets the lane state in your favor. Because the enemy jungler's location is unknown and you are currently overextended, staying to poke or linger near the enemy turret creates an unnecessary risk of being ganked. Recalling now allows you to spend your gold and return to lane with an item advantage without losing significant farm.
 
-**General Macro Rule:**
-*   **If the wave is crashing into your tower:** Prioritize **catch_wave**.
-*   **If you have a lead and vision:** Look to **crash_wave** and roam or **move_objective**.
-*   **If you are low on resources or the map is dark:** Prioritize **recall**.
+Next 30-60 seconds: Immediately path toward your own jungle or turret to recall safely. Once back at base, purchase your core items and path directly back to the mid lane to catch the incoming wave as it meets in the center.
 
-Please provide the screenshot or specific details for a tailored analysis."
-plain,cross_modal_retrieval,cross_modal_004,move_objective,,"Due to the lack of specific screenshot data, minimap information, or current game state (such as wave position, objective timers, or health status), I cannot provide a definitive macro recommendation.
+Evidence used: The screenshot confirms you are pushing the wave into the enemy turret at 04:42. The risk notes highlight that the enemy jungler is missing and you are overextended, making a recall the safest way to capitalize on the wave crash without risking a death."
+plain,cross_modal_retrieval,cross_modal_004,move_objective,,"Recommended action: recall
 
-To receive an accurate recommendation, please provide a screenshot of your current game state or describe the following:
-1. **Wave State:** Is the wave pushing toward you, away from you, or frozen?
-2. **Objective Status:** Are Dragon or Baron/Grub timers active?
-3. **Vision/Map:** Do you have vision of the enemy jungler or mid-laner?
-4. **Health/Mana:** Are you healthy enough to contest or do you need to reset?
+Why: You are currently overextended against a Heimerdinger who controls the lane with his turrets. Given the significant gold deficit (approx. 8.5k), you cannot win a direct trade or all-in. Staying in the center of the lane without vision in the river or jungle makes you a prime target for a collapse. Recalling allows you to spend your gold to mitigate the deficit and reset your positioning safely.
 
-**General Macro Rule:**
-*   **If the wave is crashing into your tower:** Prioritize **catch_wave**.
-*   **If you have a lead and vision:** Look to **crash_wave** and roam or **move_objective**.
-*   **If you are low on resources or the map is dark:** Prioritize **recall**.
+Next 30-60 seconds: Back to base immediately to purchase items. After resetting, path toward a side lane or your own jungle to farm safely rather than returning to the mid-lane ""turret zone"" where you are at a disadvantage. Avoid walking through unwarded river areas.
 
-Please provide the screenshot or specific details for a tailored analysis."
-plain,cross_modal_retrieval,cross_modal_005,stay_mid,,"Due to the lack of specific screenshot data, minimap information, or current game state (such as wave position, objective timers, or health status), I cannot provide a definitive macro recommendation.
+Evidence used: The 8.5k gold deficit, the presence of Heimerdinger’s turrets (zone control), and the fog of war covering potential rotation paths."
+plain,cross_modal_retrieval,cross_modal_005,stay_mid,,"Recommended action: crash_wave
 
-To receive an accurate recommendation, please provide a screenshot of your current game state or describe the following:
-1. **Wave State:** Is the wave pushing toward you, away from you, or frozen?
-2. **Objective Status:** Are Dragon or Baron/Grub timers active?
-3. **Vision/Map:** Do you have vision of the enemy jungler or mid-laner?
-4. **Health/Mana:** Are you healthy enough to contest or do you need to reset?
+Why: You are currently overextended near the enemy turret without vision in the river. Since Zed is missing, staying to linger or look for a play is high-risk. Crashing the wave forces the minions into the turret, denying Zed gold/XP if he is roaming and allowing you to reset safely before he can collapse on you.
 
-**General Macro Rule:**
-*   **If the wave is crashing into your tower:** Prioritize **catch_wave**.
-*   **If you have a lead and vision:** Look to **crash_wave** and roam or **move_objective**.
-*   **If you are low on resources or the map is dark:** Prioritize **recall**.
+Next 30-60 seconds: Immediately clear the remaining minions to hit the turret. Once the wave is under the tower, path directly back toward your own side of the map (avoiding river bushes) to recall. After buying, look to stabilize mid or hover toward a side lane if Zed shows elsewhere.
 
-Please provide the screenshot or specific details for a tailored analysis."
+Evidence used: The screenshot shows Katarina pushing into the enemy turret while Zed is missing from lane. The risk notes confirm a lack of vision and an overextended position, making a quick crash and reset the safest play to avoid an ambush."
 plain,factual_retrieval,factual_001,catch_wave,,"Recommended action: catch_wave
 
-Why: When a wave is pushing toward your turret and no immediate objective is contested, your priority is to secure the gold and experience safely under or near your tower. This prevents the minions from dying to your turret (which denies you gold) and sets up the wave to bounce back or stabilize, preventing the enemy from gaining a tempo advantage.
+Why: When a wave is pushing toward your turret, it is the highest priority to prevent the minions from crashing into your tower. This ensures you do not lose gold and experience to the turret, maintains your level parity with the opponent, and prevents the enemy from gaining a tempo advantage through a slow push.
 
-Next 30-60 seconds: Move to the wave immediately to last-hit the minions. Once the wave is cleared, assess the map state: if you have enough gold for a meaningful item component, look to recall; otherwise, look to establish vision in the river or hover toward a side lane if your team needs assistance.
+Next 30-60 seconds: Move to the wave immediately to last-hit minions just outside your turret range. Once the wave is cleared or stabilized, assess the map state: if you have priority, look to ward the river or roam to a side lane; if you are behind, stay safe and prepare for the next wave.
 
 Evidence used: General macro principles regarding wave management and resource optimization in the mid-lane."
-plain,factual_retrieval,factual_002,crash_wave,,"Recommended action: crash_wave
+plain,factual_retrieval,factual_002,crash_wave,,"Recommended action: **crash_wave**
 
-Why: Pushing the wave into the enemy turret forces the enemy mid laner to lose gold and experience to their own tower while they are dead. This creates a ""tempo"" advantage, ensuring that when you roam, you do not lose your own turret plates or minion farm. Roaming immediately without crashing the wave allows the enemy to freeze or slow-push the wave back, neutralizing the advantage you gained from the kill.
+**Why:** Pushing the wave into the enemy turret forces the enemy mid-laner to lose gold and experience to their own tower while they are dead. It also creates a ""tempo"" window where you are free to roam or recall without missing minions in your own lane. If you roam immediately, the wave will likely freeze or push toward the enemy, causing you to lose resources and potentially allowing the enemy mid-laner to recover their lead upon respawning.
 
-Next 30-60 seconds: Quickly clear the current minion wave to ensure it hits the enemy turret. Once the wave is crashed, look at the state of the side lanes and the jungler's position. If a gank or objective play is viable, move immediately after the wave is under their tower. If no clear play exists, recall to spend your gold and return to lane with an item advantage.
+**Next 30-60 seconds:** 
+1. Quickly clear the current minion wave to ensure it crashes into the enemy tower.
+2. Assess the map: If your jungler is invading or a side lane is overextended, move to assist immediately after the crash.
+3. If no immediate play is available, recall to spend your gold advantage, then return to lane to maintain your lead.
 
-Evidence used: General mid-lane macro principles regarding wave management and tempo. Specific minimap state is unknown, so this advice assumes a standard laning phase scenario."
-plain,factual_retrieval,factual_003,look_for_pick,,"Recommended action: look_for_pick
+**Evidence used:** General mid-lane macro principles regarding wave management and tempo. (Note: No specific screenshot was provided, so this advice assumes a standard laning phase scenario)."
+plain,factual_retrieval,factual_003,look_for_pick,,"Recommended action: **look_for_pick**
 
-Why: As an assassin, your primary win condition is creating a numbers advantage or deleting a high-priority target (ADC/Support) before a major objective spawns. You should prioritize looking for a pick when your lane is pushed (neutralizing the enemy mid's pressure), your ultimate is available, and you have vision control in the river or enemy jungle. Farming is for consistency, but picks are for snowballing and breaking the game open.
+**Why:**
+As an assassin (Katarina/Zed), your primary win condition is creating a gold/tempo lead through kills, as your wave-clear and objective-taking speed are generally inferior to control mages. You should look for a pick when:
+1. **Wave State:** You have successfully crashed a wave into the enemy tower, creating a ""roaming window"" where you lose minimal minions while moving.
+2. **Vision/Information:** You have spotted an overextended side-lane carry or a squishy support rotating through the jungle without backup.
+3. **Cooldown Advantage:** You have your core kill-threat cooldowns (e.g., Zed R, Katarina R/Ignite) available, while the target’s defensive summoners (Flash/Exhaust) are down.
+4. **Objective Proximity:** An objective (Dragon/Grub/Herald) is spawning in 45–60 seconds; securing a kill creates a 5v4 power play to contest it.
 
-Next 30-60 seconds: 
-1. Clear the current mid wave quickly to gain priority.
-2. Move into the fog of war toward a side lane or the enemy jungle path where an isolated target is likely to be.
-3. If no pick presents itself within 15-20 seconds, immediately rotate back to mid or a side lane to catch the next wave to avoid falling behind in gold/XP.
+**Next 30-60 seconds:**
+1. **Clear/Crash:** Quickly shove the current mid wave to force the enemy mid-laner to stay or lose gold.
+2. **Pathing:** Move through your own jungle (avoiding river warded bushes) toward the lane with the most overextended target.
+3. **Execution:** Wait for the target to commit to a trade or use a mobility spell before engaging.
+4. **Reset/Objective:** Immediately after the pick, either shove the side lane to force a tower plate or rotate directly to the upcoming neutral objective to leverage the numbers advantage.
 
-Evidence used: General macro principles for assassin archetypes (Katarina/Zed) regarding power spikes and objective setup. No specific minimap data was provided, so this advice assumes standard mid-game state where lane priority has been established."
-plain,factual_retrieval,factual_004,recall,,"Recommended action: crash_wave
+**Evidence used:**
+General macro principles for assassin archetypes. No specific screenshot was provided, so this advice assumes a standard mid-game state where you have successfully cleared your wave."
+plain,factual_retrieval,factual_004,recall,,"Recommended action: recall
 
-Why: Staying in lane with significant unspent gold creates a ""combat disadvantage."" Even if you are mechanically skilled, your opponent will have higher stats (AP, AD, or defensive components) if they have backed and spent their gold. Recalling allows you to convert your gold lead into item power, ensuring you can win trades, survive ganks, or clear waves faster. Staying in lane risks dying to an opponent who has just returned with a power spike, which would negate any tempo advantage you gained from the wave.
+Why: Recalling after crashing a wave allows you to convert your gold advantage into combat stats (items) without losing minions to your own tower. Staying in lane with significant unspent gold puts you at a ""combat deficit"" compared to an opponent who has backed; if a skirmish breaks out, you will be weaker, and if you stay too long, you risk being caught out of position or losing tempo when you eventually are forced to back.
 
-Next 30-60 seconds: 
-1. Clear the current wave quickly to create a ""slow push"" or ""crash"" into the enemy tower. 
-2. Immediately path toward your fountain to spend gold. 
-3. Purchase your core components and path back to mid-lane, ideally timing your return to catch the next incoming wave or to assist your jungler if a skirmish breaks out near the river.
+Next 30-60 seconds: Immediately path toward your fountain to spend your gold. Once purchased, look at the map to determine if you should return to mid to catch the incoming wave, or if your team is setting up for an objective (Dragon/Herald/Grub) where your new items can provide a power spike advantage.
 
-Evidence used: General macro principles regarding ""item parity"" and ""tempo."" No specific minimap data was provided, so this advice assumes a standard laning phase scenario where you have successfully cleared a wave and have enough gold for a meaningful item purchase."
+Evidence used: General macro principles regarding ""tempo"" and ""item power spikes."" No specific screenshot evidence was provided to contradict this standard play."
 plain,factual_retrieval,factual_005,move_objective,,"Recommended action: crash_wave
 
-Why: To secure river control before a neutral objective, you must prioritize tempo. By crashing your wave into the enemy tower, you force your lane opponent to choose between losing gold/experience to the tower or arriving late to the objective. This creates a ""window of priority"" where you are free to move into the river first to establish vision and positioning.
+Why: To secure river control, you must ensure your lane opponent is occupied or forced to respond to a minion wave hitting their tower. By crashing the wave, you create a ""tempo window"" where you are free to move into the river before your opponent without losing gold or experience to your own tower.
 
 Next 30-60 seconds: 
-1. Quickly clear the current minion wave to push it into the enemy tower.
-2. Immediately path toward the dragon pit through the river or jungle, avoiding unwarded brushes.
-3. Place vision in the river or enemy jungle entrances to spot rotations.
-4. Group with your team to secure the objective or set up a trap if the enemy team is out of position.
+1. Shove the current wave into the enemy tower as quickly as possible.
+2. Once the wave crashes, immediately path toward the dragon pit through your jungle (avoiding unwarded river brushes).
+3. Establish vision in the river or enemy jungle entrance to spot rotations.
+4. Position yourself to either collapse on the enemy jungler or assist your team in starting/zoning the objective.
 
-Evidence used: General macro principles for mid-lane objective setup; the necessity of wave priority to enable map movement."
-plain,multi_hop_synthesis,multi_hop_001,stay_mid,,"Recommended action: catch_wave
+Evidence used: General mid-lane macro principles regarding ""tempo"" and ""wave priority"" prior to neutral objectives. No specific screenshot was provided, so this advice assumes a standard laning phase state."
+plain,multi_hop_synthesis,multi_hop_001,stay_mid,,"Recommended action: recall
 
-Why: Since your spells are on cooldown, you are vulnerable to an all-in from Zed if he engages while you are trying to trade. Because the enemy jungler is missing and your health advantage is only slight, playing aggressively to look for a pick is too risky. Catching the wave allows you to maintain gold parity and lane pressure while waiting for your cooldowns to return.
+Why: You are currently level 2 with your spells on cooldown against a Zed who is positioned aggressively. Since the jungler is missing and you lack the ability to trade or defend yourself effectively without your cooldowns, staying in lane is a high-risk situation that could lead to an early death or a forced summoner spell usage. Recalling now allows you to reset your health/resources and return to lane with an item advantage or parity before the level 3 power spike.
 
-Next 30-60 seconds: Focus on last-hitting minions safely under or near your tower. Avoid extending past the river midpoint until you have vision of the enemy jungler or your cooldowns are back up. Once the wave is cleared, look to ward the river pixel brush to prepare for the upcoming dragon spawn.
+Next 30-60 seconds: Immediately path toward your tower to clear the current wave if it is safe, or simply back if the wave state allows. Once in base, purchase your starting items or components, then path directly back to mid lane to ensure you are present for the level 3 transition. Avoid overstaying to prevent a potential gank from the missing jungler.
 
-Evidence used: Wave is even, spells are on cooldown, enemy jungler is missing, and dragon is not spawning for 3 minutes."
+Evidence used: The screenshot confirms you are level 2, spells are on cooldown, and the enemy Zed is positioned aggressively. The risk notes highlight the high potential for a level 3 all-in and the danger of the missing jungler."
 plain,multi_hop_synthesis,multi_hop_002,look_for_pick,,"Recommended action: look_for_pick
 
-Why: You have a significant window of opportunity because your opponent (Zed) is at a disadvantage in both health and ability availability. Since your abilities are up and your summoner spells are equal, you have the agency to trade aggressively or force him off the wave to gain a tempo advantage.
+Why: You have a significant advantage: Lux is at half health, has no Flash, and just missed her primary ability. With Heimerdinger teleporting in, you have a guaranteed numbers advantage and the kill pressure to punish her lack of mobility. Since you are healthy and have your Flash, you can safely commit to an all-in.
 
-Next 30-60 seconds: Use your ability advantage to zone Zed away from the minion wave. If he oversteps to farm, look to land your primary poke or engage combo. If he plays defensively, prioritize crashing the wave into his tower to force him to miss CS while you look for a roam or a safe recall. If you successfully force him to base or kill him, transition to vision control in the river or assist your jungler.
+Next 30-60 seconds: Engage on Lux immediately as Heimerdinger arrives to secure the kill. Once she is dead or forced to retreat, shove the wave into her tower to deny her gold and experience. After crashing the wave, look to reset or rotate to a nearby scuttle crab or river skirmish if the enemy jungler appears.
 
-Evidence used: The wave is even, your abilities are up, Zed's abilities are down, and you have a health advantage."
+Evidence used: Lux's missed spell, Lux's lack of Flash, your healthy state, and the incoming Heimerdinger teleport."
 plain,multi_hop_synthesis,multi_hop_003,catch_wave,,"Recommended action: catch_wave
 
-Why: Since the wave is currently under your tower, you must prioritize clearing it to prevent gold and experience loss, as well as to stop the enemy from getting chip damage on your turret. Because Zed is missing in the fog of war and you have already died to a gank once, you are at high risk of being dove or collapsed on if you overextend.
+Why: Although you are healthy, Zed is missing in the fog of war and you have already died to a gank once. Pushing further into the enemy turret while the enemy mid-laner is unaccounted for is high-risk. By catching the wave as it crashes into your tower, you secure the gold and experience safely under your own turret protection, forcing Zed to show himself to clear the wave or lose the farm.
 
-Next 30-60 seconds: Clear the wave quickly while staying positioned toward the side of the lane with vision or closer to your own jungle. Once the wave is cleared, do not push past the river; instead, look to ward the river pixel brush or your own jungle entrances to track Zed’s movement. If Zed remains missing, retreat to a safe distance or recall if you have enough gold for a meaningful item component.
+Next 30-60 seconds: Clear the incoming wave under your tower. Once the wave is cleared, place a ward in the river or pixel brush to track Zed’s movement. Do not cross the river midpoint until you have vision of Zed or the enemy jungler. If Zed remains missing, look to ping his absence to your side lanes and prepare to follow his roam only if you have vision coverage.
 
-Evidence used: The wave is under your tower; you have a history of being ganked; Zed is missing in the fog of war."
+Evidence used: The active screenshot shows you are currently pushing into the enemy turret, which contradicts the safety required given that the enemy jungler's location is unknown and you are vulnerable to ganks. The ""risk_notes"" confirm you are overextended; therefore, pulling back to catch the wave at your own tower is the safest macro play to stabilize your lane."
 plain,multi_hop_synthesis,multi_hop_004,move_objective,,"Recommended action: move_objective
 
-Why: Since the wave has not arrived yet, you have a window of priority to assist your jungler. Contesting the dragon is a high-impact play, and since you are already near the river, you can reach the objective before the wave crashes into your tower. Leaving now prevents your jungler from being outnumbered in a 1v1 or 2v1 scenario against the enemy jungler.
+Why: Even though the objective timer is not explicitly stated as active, your team has a significant numbers advantage (3 enemies dead) and your jungler/ADC are already positioned at the dragon pit. Moving to assist ensures the objective is secured quickly and safely, preventing the remaining enemies from contesting or stalling.
 
-Next 30-60 seconds: Move immediately toward the dragon pit to support your jungler. If the fight breaks out, prioritize positioning to collapse on the enemy jungler or peel for your teammate. If the enemy jungler secures the dragon or retreats, rotate back to mid lane immediately to catch the incoming wave before it hits your tower.
+Next 30-60 seconds: Path through the river toward the dragon pit to provide backup. If the dragon is already taken or not present, transition into the enemy jungle to place deep vision or clear camps to capitalize on the enemy's death timers. Avoid lingering mid against Heimerdinger’s turrets, as the gold deficit makes a 1v1 trade unfavorable.
 
-Evidence used: The wave is even and has not arrived yet (providing a roam window), the enemy jungler is on dragon, and your jungler is looking to contest."
-plain,multi_hop_synthesis,multi_hop_005,stay_mid,,"Recommended action: recall
+Evidence used: The screenshot shows the wave is neutral and you are facing Heimerdinger's turrets. The context confirms 3 enemies are dead, your team is at the dragon, and you are healthy. The gold deficit (33.4k vs 24.9k) makes playing for team-based objectives safer than attempting a risky pick against a fortified Heimerdinger."
+plain,multi_hop_synthesis,multi_hop_005,stay_mid,,"Recommended action: **recall**
 
-Why: With both the enemy mid-laner (Zed) and the jungler missing and last seen moving toward your side of the map, you are at high risk of being collapsed upon. Attempting to crash the wave requires you to extend past the safety of your tower, which is dangerous given the lack of vision on the enemy threats. Recalling now allows you to spend your gold and reset your health/resources safely before the enemy can execute a dive or a gank.
+Why: You are currently overextended near the enemy turret with no vision of the enemy Zed or jungler. Since the wave is already pushing into the enemy turret, you have successfully created a ""bounce"" state. Attempting to stay and force a crash puts you at high risk of being collapsed upon by the missing Zed and jungler. Recalling now allows you to spend your gold and reset your health/resources before the wave inevitably pushes back toward your side of the lane.
 
-Next 30-60 seconds: Recall immediately. Once back at base, purchase items and path back to mid-lane. Use your trinket ward to gain vision in the river or pixel brush to track the enemy mid-laner's return. If the wave has pushed into your tower by the time you return, focus on farming safely under turret.
+Next 30-60 seconds: Immediately path toward your own jungle (avoiding the river) to recall. Once you have purchased items, return to mid lane to catch the wave as it pushes back toward your turret, which will be a much safer position to farm.
 
-Evidence used: The user reports Zed and the jungler are missing and were last seen moving toward the top-side river/your side of the map. No specific health or wave state is provided, so playing conservatively is the optimal macro choice to avoid giving up a kill."
-caption_only,conversational_follow_up,follow_up_001,crash_wave,,"Recommended action: crash_wave
+Evidence used: The active screenshot confirms you are currently overextended near the enemy turret, and the risk notes explicitly state that Zed is missing and there is a lack of vision in the river bushes."
+caption_only,conversational_follow_up,follow_up_001,catch_wave,,"**Recommended action:** catch_wave
 
-Why: Given your recent history of overstaying and roaming away from safe farm, you need to prioritize gold consistency and tempo. Catching the wave ensures you don't lose the gold and experience pushing into your turret, and resetting immediately afterward allows you to spend that gold and return to lane with a fresh item advantage, preventing the ""overstay"" trap you mentioned.
+**Why:** Based on your recent history of roaming away from safe farm and falling behind, prioritizing this wave is essential for your gold and XP consistency. Since there is no immediate objective fight, there is no pressure to sacrifice this guaranteed income for a low-probability roam. Catching the wave under your turret prevents you from losing resources and stabilizes your lane state.
 
-Next 30-60 seconds: Clear the incoming wave quickly under your turret to prevent it from crashing and damaging your tower. Once the wave is cleared, immediately path to safety and recall. Use the shop time to buy items, then return to mid lane to stabilize your position.
+**Next 30-60 seconds:** 
+1. Clear the incoming wave efficiently under your turret to prevent tower damage. 
+2. Once the wave is cleared, assess your gold total. If you have enough for a significant item component, look to recall immediately after the wave is pushed out. 
+3. If you do not need to reset, maintain mid-lane priority by positioning to contest the next wave or warding the river pixel brush to track the enemy jungler.
 
-Evidence used: Macro note [1] (Mid Catch Wave), Case [3] (crash_wave), and your recent conversation memory regarding the need to stop overstaying and falling behind in gold."
+**Evidence used:** 
+*   `note_mid_catch_wave`: Confirms that catching waves near your turret is the most reliable way to maintain gold/XP and avoid falling behind.
+*   `case_009` & `case_019`: Demonstrate that even for roaming-heavy champions, collecting safe farm under the turret is higher value than forcing uncertain plays.
+*   Recent conversation memory: Your stated goal is to stop roaming away from safe waves and avoid overstaying, making ""catch_wave"" the disciplined choice to correct these habits."
 caption_only,conversational_follow_up,follow_up_002,recall,,"Recommended action: **recall**
 
-**Why:** You have already handled the mid wave and possess enough gold for an important item component. Staying on the map with unspent gold creates a ""gold deficit"" where you are effectively weaker than your potential strength. Recalling now allows you to convert your current tempo into a tangible item spike, ensuring you are at peak power for the next skirmish or objective fight.
+**Why:** You have already handled the mid wave and possess enough gold for an important component. Staying on the map with unspent gold creates a ""gold deficit"" where you are effectively weaker than your potential item spike. Since the wave is cleared, you have a clean tempo window to reset without losing farm, ensuring you are at full strength for the next skirmish or objective fight.
 
 **Next 30-60 seconds:**
-1. Immediately path to a safe location (ideally behind your tier-1 turret or in a warded brush) to begin your recall.
-2. Purchase your item component as soon as you reach the shop.
-3. Once back on the map, assess the state of the side lanes and objectives; with your new item spike, you will be better equipped to clear waves faster or win a trade if you decide to roam.
+1. Immediately path to a safe spot (behind your turret or in a warded brush) to recall.
+2. Purchase your item component to maximize your combat stats.
+3. Upon spawning, check the map for the next objective or lane priority and path directly toward the most impactful area (e.g., a side lane to catch a wave or toward an upcoming dragon/herald).
+
+**Evidence used:** 
+*   `note_mid_recall_timing`: Confirms that recalling after crashing/clearing a wave is the best way to convert gold into item strength without losing tempo.
+*   `case_003`: Illustrates that when the lane is clear and you have significant unspent gold, resetting is the optimal macro choice to avoid idling.
+*   `Recent conversation memory`: You specifically requested a reminder to convert tempo into items before the next fight to avoid the habit of staying on the map with unspent gold."
+caption_only,conversational_follow_up,follow_up_003,stay_mid,,"Recommended action: **catch_wave**
+
+**Why:** Following a roam when the enemy mid has already moved, the jungler is missing, and your wave is at your own tower is a high-risk, low-reward play. You are likely to arrive late to a fight that is already decided, while simultaneously losing gold and experience from the minions crashing into your tower. Prioritizing the wave ensures you maintain your own economy and levels, which is the most consistent way to carry.
+
+**Next 30-60 seconds:**
+1. **Clear the wave:** Focus on last-hitting the minions under your tower to secure the gold and XP.
+2. **Ping danger:** Use ""Missing"" pings on your lane and ""Danger"" pings on the side lane the enemy mid is heading toward to alert your teammates.
+3. **Establish vision/Pressure:** Once the wave is cleared, if you have the health and mana, push the next wave to force the enemy mid to choose between staying in the side lane or returning to defend their tower. If you are low on resources, use this window to recall and spend your gold.
+
+**Evidence used:** 
+*   [1] **Mid Stay Mid:** Explicitly advises against following roams blindly when the wave is under your turret and the enemy jungler's position is unknown. It highlights that ""a late follow can turn one enemy roam into two losing plays: missed mid wave and a bad fight."""
+caption_only,conversational_follow_up,follow_up_004,look_for_pick,,"Recommended action: **recall**
+
+**Why:** Since you are playing Katarina and have a history of forcing risky dives, you must prioritize controlled play. Because the enemy is near their turret and you have no information on the enemy jungler, a dive is a high-risk, low-reward play that could result in a shutdown. Recalling allows you to spend your gold and return to lane with a power spike, maintaining your tempo without gambling on a blind all-in.
+
+**Next 30-60 seconds:**
+1. Immediately clear the current wave to ensure it crashes into the enemy turret, denying the enemy mid-laner farm while they are low.
+2. Path toward your own jungle or a safe brush to recall.
+3. Spend your gold, reset your health/mana, and prepare to return to lane to pressure the map with your new items.
 
 **Evidence used:**
-*   **Macro Note [1] (Mid Recall Timing):** Emphasizes that a good recall converts unspent gold into item strength and that staying with unspent gold can turn a won lane state into a weaker next skirmish.
-*   **Screenshot Case [2] (Case_003):** Confirms that when the lane is clear and you have significant unspent gold, recalling is the cleanest macro choice to maintain tempo.
-*   **Recent Conversation Memory:** You specifically requested to be reminded to convert tempo into items before the next fight, which aligns with this decision."
-caption_only,conversational_follow_up,follow_up_003,stay_mid,,"Recommended action: catch_wave
-
-Why: Following a roam into the river when the enemy jungler's position is unknown and your wave is at your own tower is a high-risk, low-reward play. You would likely arrive late to a fight that is already unfolding, while simultaneously losing gold and experience from the minions crashing into your tower. Staying mid allows you to secure the farm, deny the enemy mid laner a free roam advantage, and maintain your own gold/XP parity.
-
-Next 30-60 seconds: Focus on clearing the wave safely under your tower. Once the wave is cleared, look to place a ward in the river or jungle entrance to track the enemy jungler. If the enemy mid laner does not return quickly, use the tempo to damage their tower or reset if you have significant unspent gold. Do not chase into the fog of war.
-
-Evidence used: Macro note [1] (Mid Stay Mid) explicitly advises against following roams blindly when the wave is under your turret and the enemy jungler's position is unknown, noting that a late follow often results in both missed farm and a lost fight."
-caption_only,conversational_follow_up,follow_up_004,look_for_pick,,"Recommended action: recall
-
-Why: Since you are playing Katarina and have expressed a need to avoid blind all-ins, the combination of the enemy being under turret protection and the unknown location of the enemy jungler makes a dive high-risk. Overcommitting here violates the principle of taking controlled punish windows. Recalling allows you to spend your gold and reset your tempo safely.
-
-Next 30-60 seconds: Back off immediately to a safe distance to prevent the enemy from turning the fight or the jungler from collapsing on you. Complete your recall, purchase items, and prepare to return to lane with a power spike.
-
-Evidence used: Case_016 (emphasizes backing off when the enemy is near turret to avoid punish windows), Note_mid_look_for_pick (confirms that the pick window is weak when the enemy is under turret and jungle pressure is unknown), and your recent conversation memory regarding the need for controlled punish windows rather than blind all-ins."
+*   **Macro Note (id=note_mid_look_for_pick):** Explicitly states that the pick window is weak when the enemy is under turret and jungle pressure is unknown; in these cases, avoid overcommitting.
+*   **Case_016:** Highlights that when the wave is pushed and the enemy is near their turret, the cleaner play is to back off and reset rather than overstaying.
+*   **Conversation Memory:** You specifically requested reminders to take controlled punish windows rather than blind all-ins, which aligns with choosing a reset over a risky dive."
 caption_only,conversational_follow_up,follow_up_005,move_objective,,"**Recommended action:** move_objective
 
-**Why:** Since your mid wave is already handled and your jungler is actively moving toward the river, you have established ""lane priority."" Staying in mid lane would waste the tempo window you created. By moving toward the dragon pit now, you can assist your jungler in establishing vision control or securing a favorable position before the enemy team arrives, which directly addresses your goal of arriving earlier to objective setups.
+**Why:** Since your mid wave is already handled and your jungler is actively moving toward the river, you have established ""lane priority."" Staying mid would waste this tempo window. By moving toward the dragon pit now, you can assist your jungler in securing vision control or establishing a defensive position before the enemy team arrives, which directly addresses your goal of arriving earlier to objective setups.
 
-**Next 30-60 seconds:** 
+**Next 30-60 seconds:**
 1. Path through the river toward the dragon pit, prioritizing the side where your jungler is positioned.
-2. Use your trinket or control wards to clear enemy vision or secure a bush near the objective.
-3. Position yourself to threaten the enemy mid-laner if they attempt to rotate, or prepare to collapse on the dragon if the jungler initiates.
+2. Use your trinket or control wards to clear enemy vision or establish deep vision in the river/jungle entrance.
+3. Position yourself to threaten the enemy mid-laner if they attempt to rotate, or prepare to collapse on the objective if the enemy jungler shows elsewhere.
 
 **Evidence used:** 
-*   **Macro Note [1]:** Emphasizes that lane priority allows for safer objective setup and that moving with your jungler is key to controlling the river.
-*   **Screenshot Case [2]:** Confirms that when the mid wave is handled and the river is accessible, the optimal play is to convert that tempo into map impact by moving toward the objective rather than idling."
-caption_only,cross_modal_retrieval,cross_modal_001,stay_mid,,"Recommended action: Unable to recommend.
+*   **Macro Note [1]:** Emphasizes that lane priority allows you to enter the river with teammates to place/deny vision.
+*   **Screenshot Case [2]:** Confirms that when the mid wave is handled and the river is accessible, the correct macro play is to convert that priority into map impact by moving toward the objective.
+*   **Conversation Memory:** Aligns with your stated goal of resetting/moving earlier to improve objective setup."
+caption_only,cross_modal_retrieval,cross_modal_001,stay_mid,,"Recommended action: stay_mid
 
-Why: The provided screenshot facts contain no information regarding your current health, the state of the minion wave, the location of enemy champions, or the current game time. Without visual data on the lane state or your champion's status, it is impossible to determine whether you should crash, recall, or roam.
+Why: At level 2 against a Zed, you are in a high-risk window. The wave is neutral/slightly pushing toward the enemy, meaning you do not have the wave clear to safely crash it without overextending. Zed is positioned aggressively, and with unknown jungler locations, pushing forward to crash would expose you to a lethal level 3 all-in. Staying mid allows you to maintain parity, farm safely, and react to Zed’s movements while keeping your distance.
 
-Next 30-60 seconds: Please provide a screenshot or specific details regarding your current lane state (e.g., ""wave is pushing toward me,"" ""enemy mid is missing,"" or ""I am low health"") so I can provide an accurate macro recommendation.
+Next 30-60 seconds: Focus on last-hitting minions to keep the wave from pushing too far into Zed’s side. Maintain spacing to avoid Zed’s Q (Razor Shuriken) and E (Shadow Slash). If Zed uses his W (Living Shadow) aggressively, look to trade or ping your jungler if they are nearby, but prioritize health preservation until you hit level 3.
 
-Evidence used: None (insufficient data provided in the current screenshot facts)."
-caption_only,cross_modal_retrieval,cross_modal_002,look_for_pick,,"Recommended action: Unable to recommend.
+Evidence used: The current state is level 2 laning against Zed with unknown jungler locations and an aggressive enemy position. Unlike the provided cases where the wave is already at the enemy turret (cases 010, 007) or large enough to crash (case 004), attempting to crash here would be a high-risk overextension. Staying mid is the safest way to manage the early game pressure."
+caption_only,cross_modal_retrieval,cross_modal_002,look_for_pick,,"Recommended action: catch_wave
 
-Why: The provided screenshot facts contain no information regarding your current health, the state of the minion wave, the location of enemy champions, or the current game time. Without visual data on the lane state or your champion's status, it is impossible to determine whether you should crash, recall, or roam.
+Why: You are currently extended past the center of the lane at level 4 with the enemy jungler's location unknown and Lux Bot visible in the river. Attempting to crash the wave now would require further overextending, making you highly vulnerable to a collapse. Prioritizing the safety of your current position and securing the gold/XP from the incoming minions is the safer play until you have more information on the enemy jungler.
 
-Next 30-60 seconds: Please provide a screenshot or specific details regarding your current lane state (e.g., ""wave is pushing toward me,"" ""enemy mid is missing,"" or ""I am low health"") so I can provide an accurate macro recommendation.
+Next 30-60 seconds: Focus on last-hitting the current wave safely within the lane. Keep an eye on Lux's movement; if she rotates toward you, back off toward your turret. Once the wave is cleared, look to place a ward in the river brush to gain vision of the jungler before committing to a push or a roam.
 
-Evidence used: None (insufficient data provided in the current screenshot facts)."
-caption_only,cross_modal_retrieval,cross_modal_003,catch_wave,,"Recommended action: Unable to recommend.
+Evidence used: The risk notes indicate the enemy jungler is unknown and Lux is in the river, creating a high-risk environment for overextending. Case_001 supports the ""catch_wave"" decision when the priority is to secure farm safely before making a tempo decision, especially in the early game."
+caption_only,cross_modal_retrieval,cross_modal_003,catch_wave,,"**Recommended action:** Recall
 
-Why: The provided screenshot facts contain no information regarding your current health, the state of the minion wave, the location of enemy champions, or the current game time. Without visual data on the lane state or your champion's status, it is impossible to determine whether you should crash, recall, or roam.
+**Why:** Although you are currently pushing the wave, the risk notes indicate that the enemy jungler's location is unknown and you are overextended near the enemy turret. At 04:42, staying to finish the crash makes you highly vulnerable to a gank. Since you are already high health and have pushed the wave into the turret, you have created a sufficient tempo window to reset safely rather than risking a death for a marginal gain in minion denial.
 
-Next 30-60 seconds: Please provide a screenshot or specific details regarding your current lane state (e.g., ""wave is pushing toward me,"" ""enemy mid is missing,"" or ""I am low health"") so I can provide an accurate macro recommendation.
+**Next 30-60 seconds:** Immediately retreat from the enemy turret toward your own jungle or a warded path to recall. Once back at base, spend your gold on core items and path back to mid lane or look for a potential roam opportunity if the lane state allows upon your return.
 
-Evidence used: None (insufficient data provided in the current screenshot facts)."
-caption_only,cross_modal_retrieval,cross_modal_004,move_objective,,"Recommended action: Unable to recommend.
+**Evidence used:** The active screenshot confirms you are overextended with an unknown enemy jungler location. While cases [010], [007], and [011] suggest crashing waves, those scenarios involve confirmed enemy deaths or safer conditions. Given your high-risk positioning and lack of vision, prioritizing your safety via a recall is the most prudent macro decision to maintain your lead."
+caption_only,cross_modal_retrieval,cross_modal_004,move_objective,,"**Recommended action:** Recall
 
-Why: The provided screenshot facts contain no information regarding your current health, the state of the minion wave, the location of enemy champions, or the current game time. Without visual data on the lane state or your champion's status, it is impossible to determine whether you should crash, recall, or roam.
+**Why:** You are currently in a high-risk situation: you are overextended against a Heimerdinger who controls the lane with his turrets, and your team is significantly behind in gold (nearly 9k deficit). Attempting to crash the wave against a Heimerdinger while the fog of war is active and your team is trailing is extremely dangerous and likely to result in a death. A recall allows you to spend your gold, reset your health/resources, and safely return to the map.
 
-Next 30-60 seconds: Please provide a screenshot or specific details regarding your current lane state (e.g., ""wave is pushing toward me,"" ""enemy mid is missing,"" or ""I am low health"") so I can provide an accurate macro recommendation.
+**Next 30-60 seconds:** Immediately retreat from the wave toward your own jungle or turret to recall safely. Once back at base, purchase items to help mitigate the gold deficit. Upon returning to lane, prioritize playing defensively near your turret to farm safely, avoiding extended trades against Heimerdinger’s turrets until your team can stabilize or you have vision support.
 
-Evidence used: None (insufficient data provided in the current screenshot facts)."
-caption_only,cross_modal_retrieval,cross_modal_005,stay_mid,,"Recommended action: Unable to recommend.
+**Evidence used:** 
+*   **Risk notes:** The significant gold deficit (33.4k vs 24.9k) and the presence of Heimerdinger’s turrets make aggressive laning high-risk.
+*   **Fog of war:** Lack of vision in river/jungle entrances makes overextending to ""crash"" the wave a liability.
+*   **Comparison to cases:** Unlike cases 010, 004, and 015 where crashing is recommended, those scenarios assume lane priority or a missing enemy. Here, the enemy is present and you are at a significant disadvantage, making a reset the safest macro choice to prevent further feeding."
+caption_only,cross_modal_retrieval,cross_modal_005,stay_mid,,"**Recommended action:** crash_wave
 
-Why: The provided screenshot facts contain no information regarding your current health, the state of the minion wave, the location of enemy champions, or the current game time. Without visual data on the lane state or your champion's status, it is impossible to determine whether you should crash, recall, or roam.
+**Why:** You are already in the process of pushing the wave into the enemy turret. Completing this crash forces the enemy Zed to either lose gold and experience to his tower or remain missing from the lane, effectively neutralizing his ability to roam without consequence. Since you are high health, you have the safety to finish the shove quickly.
 
-Next 30-60 seconds: Please provide a screenshot or specific details regarding your current lane state (e.g., ""wave is pushing toward me,"" ""enemy mid is missing,"" or ""I am low health"") so I can provide an accurate macro recommendation.
+**Next 30-60 seconds:** 
+1. Immediately clear the remaining minions to ensure the wave hits the turret. 
+2. Once the wave is crashed, do not linger in the river or enemy jungle without vision. 
+3. Immediately retreat toward your own side of the map or recall to spend gold. If you choose to roam, path through your own jungle to avoid potential ambushes from the missing Zed.
 
-Evidence used: None (insufficient data provided in the current screenshot facts)."
+**Evidence used:** 
+*   **Case_004:** Establishes that when the enemy mid is missing, the priority is to finish pushing to create tempo.
+*   **Case_011:** Highlights that even when there is risk, finishing the crash is the priority to deny farm and create a clean reset window.
+*   **Risk Notes:** Acknowledges Zed is missing and vision is lacking; therefore, the ""crash and retreat"" strategy is safer than attempting to follow Zed into unwarded territory."
 caption_only,factual_retrieval,factual_001,catch_wave,,"**Recommended action:** catch_wave
 
-**Why:** When a minion wave is pushing toward your own turret and there is no immediate pressure to contest an objective, catching the wave is the most reliable way to secure gold and experience. Failing to catch this wave results in lost resources and can leave the lane in a disadvantageous state, making it harder to control the wave's position in the future.
+**Why:** When a minion wave is pushing toward your turret and there are no immediate objective fights, catching the wave is the most reliable way to secure guaranteed gold and experience. Failing to catch this wave results in lost resources and can cause the lane to freeze in an unfavorable position or allow the enemy to gain a tempo advantage.
 
 **Next 30-60 seconds:** 
-1. Move to the wave as it arrives at your turret.
-2. Last-hit the minions carefully to maximize gold income.
-3. Once the wave is cleared, assess your health, mana, and unspent gold. If you have a significant item breakpoint available, look to recall immediately after clearing; otherwise, maintain mid-lane priority or look to ward nearby river brushes to gain vision control.
+1. Clear the incoming wave safely under or near your turret to maximize gold/XP.
+2. Once the wave is cleared, assess the map state: if you have enough gold for a significant item component, look to recall. 
+3. If you are healthy and the lane is reset, look to ward the river or hover toward a side lane to apply pressure, provided you have established lane priority.
 
 **Evidence used:** 
-*   [1] Mid Catch Wave: Confirms that catching a wave pushing toward your turret is the safest and most reliable decision to ensure gold and XP, especially when no urgent objective fight is occurring."
-caption_only,factual_retrieval,factual_002,crash_wave,,"Recommended action: crash_wave
+*   [1] Mid Catch Wave: Confirms that catching the wave is the safest and most reliable decision when the wave is pushing toward your turret and no urgent objective fight is occurring. It emphasizes that leaving the wave results in lost gold and XP."
+caption_only,factual_retrieval,factual_002,crash_wave,,"Recommended action: **crash_wave**
 
-Why: Crashing the wave into the enemy turret is the optimal play after securing a kill. It denies the enemy mid laner gold and experience while they are on their death timer, prevents the wave from freezing in a disadvantageous position, and creates a ""tempo window."" This window allows you to safely recall to spend your gold or roam to another lane without sacrificing your own minion farm.
-
-Next 30-60 seconds: Quickly clear the remaining minions to push them into the enemy tower. Once the wave hits the turret, assess your health and mana; if you are low or have significant gold, recall immediately to buy items. If you are healthy and have high pressure, use the tempo gained from the crash to look for a roam to a side lane or assist your jungler with an objective.
-
-Evidence used: Macro note [1] (Mid Crash Wave) explicitly states that crashing is correct when the enemy is dead to deny minions and create tempo. Screenshot cases [2] and [3] reinforce that even with a kill, the priority is to clear and crash the wave before attempting other map movements to ensure you do not lose farm or lane priority."
-caption_only,factual_retrieval,factual_003,look_for_pick,,"Recommended action: look_for_pick
-
-Why: For assassins like Katarina or Zed, looking for a pick is optimal when the enemy mid laner is low on health, overextended, or missing key defensive cooldowns. This is a high-value play because it creates a numbers advantage or forces the enemy to lose significant resources, provided you do not sacrifice your own wave state or dive into unnecessary turret risk.
-
-Next 30-60 seconds: 
-1. Assess the enemy's health and positioning; if they are low and isolated, look for an all-in window. 
-2. Ensure your own minion wave is stable so you aren't losing significant gold/XP if the play takes time. 
-3. If the enemy retreats under turret or jungle pressure is spotted, transition into a ""threaten"" stance—deny them farm and plates without overcommitting—then look to crash the wave once they are forced to recall or rotate.
-
-Evidence used: 
-- [1] Mid Look For Pick: Defines the criteria for a pick (low health, isolation, stable wave) and warns against blind dives.
-- [4] Case_008: Illustrates that even when an enemy is low, the play must be a ""controlled pick"" rather than a blind dive, especially near turret range."
-caption_only,factual_retrieval,factual_004,recall,,"Recommended action: recall
-
-Why: Recalling after clearing a wave converts your unspent gold into immediate item strength (item spikes). Staying in lane with significant gold puts you at a combat disadvantage compared to an opponent who has already reset. By crashing or catching the wave first, you minimize the amount of farm and experience lost to your tower, ensuring you maintain tempo while you are away.
-
-Next 30-60 seconds: Immediately recall to base to purchase items. Once you have your power spike, return to mid lane to catch the next incoming wave or look for a roam/objective play, depending on the state of the map and your new item strength.
-
-Evidence used: 
-- Mid Recall Timing (note_mid_recall_timing): Highlights that a recall converts gold into strength and is best timed after crashing or catching a wave to minimize tempo loss.
-- Mid Crash Wave (note_mid_crash_wave): Explains that crashing creates a safe window for a recall without losing farm.
-- Screenshot Case (case_003): Demonstrates that having high unspent gold in a quiet lane state makes recalling the optimal choice to maintain tempo."
-caption_only,factual_retrieval,factual_005,move_objective,,"Recommended action: **recall**
-
-**Why:** Before a neutral objective like dragon, your priority is to ensure you have your item power spikes and full resources (health/mana). Recalling early allows you to spend gold and return to the map with a tempo advantage, ensuring you aren't forced to back while your team is trying to set up vision or contest the objective.
+**Why:** Crashing the wave is the priority because it denies the enemy mid laner gold and experience while they are on their death timer. If you roam immediately without crashing, the wave will likely freeze or slow-push back toward the enemy, allowing them to recover the lost tempo for free. Crashing ensures you have a clean window to roam or recall without losing farm or map pressure.
 
 **Next 30-60 seconds:**
-1. Recall immediately to spend gold and restore resources.
-2. Purchase items and head toward the dragon pit.
-3. As you arrive, coordinate with your jungler and support to clear enemy vision and establish control in the river before the objective spawns.
+1. Quickly clear the remaining minion wave to push it into the enemy turret.
+2. Once the wave is under their turret, assess the map: if your health/mana is low or you have significant gold, recall to buy items.
+3. If you are healthy and have resources, use the tempo created by the crash to roam to a side lane or assist your jungler with an objective.
 
 **Evidence used:**
-*   **[1] Objective Setup:** States that the safest pattern before an objective is to reset early, spend gold, and push waves to gain tempo. It explicitly notes that if you are low on resources or need to spend gold, recalling is better than walking into fog.
-*   **[4] Case_003:** Reinforces that when there is no immediate wave to catch and you have unspent gold, a recall is the optimal macro choice to prepare for the next play."
-caption_only,multi_hop_synthesis,multi_hop_001,stay_mid,,"Recommended action: recall
+*   **Mid Crash Wave (macro_note):** Explicitly states that crashing is correct when the enemy is dead to deny minions and create a tempo window. It notes that roaming without crashing can cost too much farm and allow the enemy to recover.
+*   **Screenshot Case 005:** Confirms that when the enemy mid is on a death timer, the correct play is to clear and crash the wave to unlock time for subsequent map movements."
+caption_only,factual_retrieval,factual_003,look_for_pick,,"**Recommended action:** look_for_pick
 
-Why: You are currently vulnerable because your spells are on cooldown and the enemy jungler is missing. Since the wave is even, you do not have immediate lane priority to crash it safely. Recalling now allows you to reset your health and cooldowns, ensuring you are prepared to contest the dragon in 3 minutes.
+**Why:** As an assassin (Katarina/Zed), your primary win condition is snowballing through kills. You should look for a controlled pick when the enemy mid laner is low on health, overextended, or missing key defensive cooldowns (like Zhonya’s, Flash, or specific CC abilities). This is most effective when your own wave is stable, ensuring you don't sacrifice significant gold or experience if the play doesn't result in an immediate kill.
 
-Next 30-60 seconds: Back to base immediately to spend gold and refresh your cooldowns. Once you return to lane, focus on managing the wave to ensure you have priority as the dragon spawn timer approaches. Avoid overextending while your spells are down, as Zed can punish you if the enemy jungler appears.
+**Next 30-60 seconds:**
+1. **Assess the state:** Check the minimap for missing enemy junglers or supports. If they are visible elsewhere, your window to commit is much safer.
+2. **Threaten, don't dive:** If the enemy is near their turret, use your mobility to zone them off the wave or force them to burn resources (potions/cooldowns) rather than diving blindly.
+3. **Transition:** If you secure the kill or force a recall, immediately shove the wave into their turret to deny them farm and reset your own tempo. If the pick isn't there, return to farming to maintain your gold lead.
 
-Evidence used: The macro note on ""Mid Look For Pick"" suggests that the pick window is weak when enemy jungle pressure is unknown and your own spells are on cooldown. Since you cannot safely crash the wave without spells and risk being ganked, a recall is the safest way to reset your tempo for the upcoming objective."
+**Evidence used:** 
+*   *note_mid_look_for_pick*: Highlights that the play is strongest when the enemy is low, isolated, or missing cooldowns, provided your wave state is stable.
+*   *case_008*: Demonstrates that even when an enemy is low, you must treat it as a ""controlled pick"" to avoid unnecessary risks like turret shots or collapsing enemies."
+caption_only,factual_retrieval,factual_004,recall,,"Recommended action: **recall**
+
+**Why:**
+Recalling after crashing a wave is superior to staying in lane because it converts your gold advantage into immediate item power (item spikes) while the enemy is occupied clearing the minions under their turret. Staying in lane with significant unspent gold creates a ""power deficit""—you are effectively playing with fewer stats than you have earned, which makes you weaker in potential skirmishes or objective fights. By crashing the wave first, you ensure the lane resets or pushes back toward you, minimizing the amount of farm and experience you lose while you are away.
+
+**Next 30-60 seconds:**
+1. **Recall immediately:** Do not linger in the river or hover near the lane, as this wastes the tempo window you created by crashing.
+2. **Shop efficiently:** Spend your gold on core components to maximize your combat stats.
+3. **Return to lane:** Path back to mid lane (or toward an objective if a fight is imminent) with your new items, ready to contest the next wave or skirmish with your power spike.
+
+**Evidence used:**
+*   **Mid Recall Timing (note_mid_recall_timing):** Highlights that a good recall converts gold into strength while losing minimal tempo. Staying with unspent gold can turn a won lane into a weaker skirmish.
+*   **Mid Crash Wave (note_mid_crash_wave):** Explains that crashing the wave creates a ""tempo window"" specifically for recalling, preventing the enemy from punishing your absence.
+*   **Case 003 (case_003):** Demonstrates that when the lane is clear and you have high unspent gold, recalling is a cleaner macro choice than wandering, as it secures your item spike before the next play."
+caption_only,factual_retrieval,factual_005,move_objective,,"Recommended action: **crash_wave**
+
+**Why:** To secure river control for an upcoming objective, you must first establish ""lane priority."" By crashing your wave into the enemy turret, you force the enemy mid laner to choose between losing gold/XP to their tower or following you to the objective. This creates a window of time where you are free to move into the river first to establish vision or join your team without being punished for missing minions.
+
+**Next 30-60 seconds:**
+1. Quickly clear the current minion wave to push it into the enemy tower.
+2. Immediately path toward the dragon pit (or the side of the river your team is setting up on).
+3. Use your tempo advantage to place deep wards or clear enemy vision in the river/jungle entrance before the objective spawns.
+4. If you are low on health or have significant unspent gold, recall immediately after crashing the wave to reset and return with items before the fight begins.
+
+**Evidence used:**
+*   **Objective Setup (note_objective_setup):** Highlights that lane priority is essential for contesting vision and that you should push nearby waves before entering the river.
+*   **Mid Crash Wave (case_005):** Demonstrates that crashing a wave is the correct move to unlock tempo for map movement."
+caption_only,multi_hop_synthesis,multi_hop_001,stay_mid,,"**Recommended action:** Recall
+
+**Why:** You are currently level 2 with your spells on cooldown. Because your primary damage tools are unavailable and the enemy jungler is missing, you are highly vulnerable to a gank or a level 3 all-in from Zed. Attempting to crash the wave or look for a pick while your spells are down would be dangerous. Recalling now allows you to reset your health/mana and return to lane with your cooldowns ready, ensuring you are prepared for the level 3 power spike and the upcoming dragon objective.
+
+**Next 30-60 seconds:** Immediately retreat to a safe distance and recall. Once you return to lane, focus on managing the wave to ensure you hit level 3 safely and maintain lane priority as the dragon timer approaches. Avoid overextending until you have vision of the enemy jungler.
+
+**Evidence used:** 
+*   **Active screenshot facts:** You are level 2, spells are on cooldown, and the enemy jungler is missing.
+*   **Risk notes:** High potential for a level 3 all-in; Zed is positioned aggressively.
+*   **Macro notes:** ""Mid Look For Pick"" notes that the window is weak when enemy jungle pressure is unknown and your own wave state is neutral/unstable. ""Mid Crash Wave"" notes that crashing is for when you have tempo or the enemy is unable to contest; since your spells are down, you currently lack the ability to safely contest or shove."
 caption_only,multi_hop_synthesis,multi_hop_002,look_for_pick,,"Recommended action: look_for_pick
 
-Why: You have a significant window of opportunity because Zed is lower health and missing his primary abilities. Since the wave is even, you are not sacrificing gold or experience to exert pressure. You can use your ability advantage to zone him off the wave or force a favorable trade, provided you do not overextend into turret range or unknown jungle territory.
+Why: You have a significant advantage: Lux is below half health, has no Flash, and just missed her primary spell. With your Heimerdinger teleporting in to assist, you have a high-probability window to secure a kill or force Lux out of the lane entirely. Since you are healthy and have your Flash available, you can play aggressively to capitalize on her vulnerability.
 
-Next 30-60 seconds: Use your ability advantage to aggressively zone Zed. If he retreats, look to crash the wave into his turret to force him to miss CS or recall. If he stays, look for a short trade to capitalize on his cooldowns, then immediately pivot to clearing the wave to maintain lane priority.
+Next 30-60 seconds: Engage on Lux immediately as Heimerdinger arrives to secure the kill. Once the kill is secured or Lux is forced to recall, quickly shove the current wave into the enemy turret to deny her gold and experience. After crashing the wave, look to reset for items or assist your jungler if they are nearby.
 
-Evidence used: Macro note [1] (Mid Look For Pick) states that looking for a pick is appropriate when the enemy is low health and missing defensive cooldowns, provided the wave is stable. Since the wave is even, you are in a position to punish him without losing resources."
+Evidence used: The active screenshot confirms you are healthy and level 4, while the prompt establishes that Lux is low health, has no Flash, and has missed her cooldowns. The arrival of your teammate (Heimerdinger) provides the necessary backup to turn this into a winning trade or kill."
 caption_only,multi_hop_synthesis,multi_hop_003,catch_wave,,"Recommended action: catch_wave
 
-Why: You are currently at risk because Zed is missing in the fog of war and you have already died once. Attempting to look for a pick while Zed is unaccounted for is dangerous, as he could be baiting you or waiting to counter-engage. Prioritizing the wave under your tower secures your gold and experience while keeping you in a safe position near your turret.
+Why: The wave is currently under your tower, meaning you are guaranteed gold and experience by staying to farm it. Because the enemy jungler's location is unknown and Zed is missing in the fog of war, attempting to ""look for a pick"" is high-risk and likely to result in another death. You must prioritize stabilizing your economy and safety before looking for aggressive plays.
 
-Next 30-60 seconds: Clear the minion wave under your tower quickly but safely. Once the wave is cleared, ward the river or the side of the jungle where you suspect Zed might be. If Zed remains missing, stay near your tower and look to ping his location to your teammates rather than overextending to find him.
+Next 30-60 seconds: Focus on clearing the wave under your tower efficiently. Once the wave is cleared, place a ward in a nearby river bush to gain vision of Zed or the jungler. If Zed remains missing, play toward the side of the lane where you have vision or retreat toward your own jungle to reset safely.
 
-Evidence used: Macro note [1] states that looking for a pick is weak when enemy jungle pressure is unknown and you should respect missing enemies. Screenshot case [3] confirms that when a wave is under your turret, the immediate safe value is to collect the incoming gold and experience to avoid losing resources."
-caption_only,multi_hop_synthesis,multi_hop_004,move_objective,,"Recommended action: move_objective
+Evidence used: The provided caption states the wave is under your tower and the enemy jungler's location is unknown. Macro note [1] specifies that looking for a pick is weak when the enemy is missing and jungle pressure is unknown. Case [4] supports the priority of collecting waves under your own turret to avoid losing gold and experience."
+caption_only,multi_hop_synthesis,multi_hop_004,move_objective,,"Recommended action: crash_wave
 
-Why: Your jungler is actively contesting the dragon. Since the wave has not arrived yet, you have a brief window of ""tempo"" where you are not losing gold or experience by leaving the lane immediately. Moving to the objective creates a numbers advantage (a 2v1 or 3v2 scenario) that is more valuable than staying mid to catch a neutral wave.
+Why: Even though your team is at the dragon, the wave is currently neutral in the center of the lane. If you leave now, the wave will likely freeze or slow-push against you, causing you to lose gold and experience. Since you are healthy and the enemy team is down three members, you have the safety to quickly shove the wave into the enemy turret. This creates a ""tempo window"" where you can then rotate to the dragon or recall with a gold advantage, rather than leaving the lane in a disadvantageous state.
 
-Next 30-60 seconds: Move immediately toward the dragon pit to assist your jungler. If the fight breaks out, prioritize focusing the enemy jungler or peeling for your team. If the enemy team retreats or the dragon is secured, return to mid lane to catch the incoming wave before it crashes into your turret.
+Next 30-60 seconds: Quickly clear the current minion wave to force it into the enemy turret. Once the wave hits the tower, immediately path toward the dragon pit to assist your jungler and ADC, or recall if you have significant gold to spend and the dragon is already secured.
 
-Evidence used: The wave is even and has not arrived yet, meaning you have no immediate farm to lose. Your jungler is already looking to contest, and the enemy jungler is occupied at the objective, making this the optimal window to rotate without sacrificing lane state."
-caption_only,multi_hop_synthesis,multi_hop_005,stay_mid,,"Recommended action: stay_mid
+Evidence used: The active screenshot facts indicate the wave is neutral and you are overextended; the macro note ""Mid Crash Wave"" confirms that crashing is the priority to create tempo and prevent the enemy from recovering farm while you are away."
+caption_only,multi_hop_synthesis,multi_hop_005,stay_mid,,"Recommended action: **recall**
 
-Why: Because the enemy mid-laner (Zed) and the jungler are both missing, you are currently at high risk of being collapsed upon if you overextend to crash the wave. Since you do not have vision of them, pushing deep into the lane to crash the wave makes you a prime target for a gank. Staying mid allows you to maintain defensive positioning while keeping an eye on the river.
+**Why:** You are currently overextended near the enemy turret while both the enemy mid-laner (Zed) and the jungler are missing. Attempting to crash the wave further puts you at high risk of being collapsed upon in an unwarded area. Since the wave is already pushed into the enemy turret, you have successfully created a window to reset safely.
 
-Next 30-60 seconds: Play safely near your own turret or the center of the lane. Focus on clearing minions only if they are in a safe position. Do not cross the river midpoint. Use this time to ward the river pixel brush or your side of the jungle to track the missing enemies. If they reappear elsewhere on the map, you can then look to crash the wave to reset your tempo.
+**Next 30-60 seconds:** Immediately retreat from the enemy turret toward your own side of the map. Use the fog of war to your advantage by pathing through your own jungle to recall. Once back in base, spend your gold and return to lane to catch the next incoming wave, ensuring you don't get caught out by the missing Zed or jungler.
 
-Evidence used: Macro note [3] (Mid Look For Pick) emphasizes that the pick window is weaker when enemy jungle pressure is unknown and you should respect missing enemies. Macro note [1] (Mid Crash Wave) suggests crashing is correct when the enemy is missing, but this assumes you have the safety to do so; given the jungler is also missing, the risk of a collapse outweighs the benefit of the crash."
-caption+image_embeddings,conversational_follow_up,follow_up_001,crash_wave,,"**Recommended action:** crash_wave
+**Evidence used:** The screenshot confirms you are currently overextended near the enemy turret with Zed missing. Macro notes indicate that when enemy jungle pressure is unknown and you are overextended, you should avoid overcommitting. Since the wave is already pushed, you have achieved the primary goal of a ""crash"" (creating tempo) and should now prioritize safety over greed."
+caption+image_embeddings,conversational_follow_up,follow_up_001,catch_wave,,"**Recommended action:** catch_wave
 
-**Why:** Given your recent history of overstaying and roaming away from safe farm, prioritizing this wave ensures you secure the gold and experience you need to stay relevant. Since there is no immediate objective fight, you have the tempo to clear the incoming wave and reset to spend your gold, which prevents the common mistake of lingering on the map without a clear purpose.
+**Why:** Based on your recent history of falling behind due to unnecessary roams and overstaying, prioritizing this wave is the most disciplined choice. Since the wave is pushing toward your turret and there is no immediate objective fight, you have a guaranteed source of gold and experience. Securing this farm prevents you from losing tempo and ensures you hit your next item or level breakpoint, which is essential for your mid-game scaling.
 
 **Next 30-60 seconds:** 
-1. Move to your mid turret to safely clear the incoming minion wave. 
-2. Once the wave is cleared, immediately path to your fountain to reset. 
-3. Spend your gold on items to hit your next power spike, then path back to mid or toward the next objective spawn.
+1. Clear the incoming wave efficiently under your turret. 
+2. Once the wave is cleared, assess your current gold total. If you have enough for a significant item component, immediately recall to spend your gold. 
+3. If you do not need to reset, look to establish vision in the river or hover toward a side lane to apply pressure, but do not commit to a roam until the next wave is pushed out.
 
 **Evidence used:** 
-*   **Macro Note [1]:** Emphasizes that catching waves is the most reliable way to gain gold/XP and that leaving before the wave arrives is a common error.
-*   **Screenshot Case [3]:** Demonstrates that catching a wave followed by a recall is the optimal ""tempo play"" to convert farm into power.
-*   **Recent Conversation Memory:** Directly addresses your stated struggle with roaming away from safe waves and the tendency to overstay after farming."
+*   **Macro Note [1]:** Confirms that catching a wave pushing toward your turret is the safest and most reliable decision to maintain gold/XP parity.
+*   **Screenshot Case [2] & [4]:** Both cases emphasize that when a wave is arriving near your turret and no objective is contested, collecting the farm is higher value than forcing a low-probability roam.
+*   **Recent Conversation Memory:** Directly addresses your stated struggle with falling behind in gold by roaming away from safe waves and failing to reset after collecting farm."
 caption+image_embeddings,conversational_follow_up,follow_up_002,recall,,"Recommended action: **recall**
 
-**Why:** You have already handled the mid wave and possess enough gold for an important component. Staying on the map with unspent gold creates a ""gold deficit"" where you are effectively weaker than your opponent despite your lead. Recalling now allows you to convert that gold into item strength, ensuring you are at your maximum power level for the next skirmish or objective fight.
+**Why:** You have already handled the mid wave and possess enough gold for an important component. Per our recent conversation, you need to convert your tempo into item strength to avoid being at a disadvantage in the next skirmish. Since the wave is cleared, you have a safe window to reset without losing farm or map pressure.
 
 **Next 30-60 seconds:**
-1. Immediately path to a safe location (your fountain or a brush out of vision) to recall.
+1. Immediately path to a safe spot (out of vision) to recall.
 2. Purchase your item component to secure your power spike.
-3. Assess the map state upon spawning; look for the next objective or lane priority to influence, now equipped with your new stats.
+3. Return to lane or move toward the next objective with your new stats, ensuring you don't linger on the map with unspent gold.
 
-**Evidence used:**
-*   **Mid Recall Timing (Note [1]):** Confirms that a recall is the strongest choice when you have enough gold for an important component and need to reset before the next fight to avoid being at a disadvantage.
-*   **Screenshot Case 003 (Case [2]):** Illustrates that when the lane is clear and you have significant unspent gold, recalling is the optimal macro choice to maintain tempo.
-*   **Recent Conversation Memory:** You specifically requested to be reminded to convert tempo into items before the next fight, reinforcing that this is the correct priority."
+**Evidence used:** 
+*   `note_mid_recall_timing`: Confirms that recalling after clearing a wave is the optimal way to convert gold into item strength while minimizing tempo loss.
+*   `case_003`: Illustrates that when the lane is clear and you have significant unspent gold, recalling is the most effective macro choice to prepare for the next play.
+*   Recent conversation memory: Explicitly highlights your tendency to hold gold too long and the need to prioritize item spikes before upcoming fights."
 caption+image_embeddings,conversational_follow_up,follow_up_003,stay_mid,,"**Recommended action:** catch_wave
 
-**Why:** Following a roam when the enemy jungler is missing and your wave is under your own tower is a high-risk, low-reward play. You would likely arrive late to the fight, potentially walking into an ambush in the dark river, while simultaneously losing guaranteed gold and experience from the minions crashing into your turret. Prioritizing the wave ensures you maintain your own gold/XP curve and prevents the enemy from gaining a lead through your own missed farm.
+**Why:** Following a roam when the enemy has a head start, the jungler's position is unknown, and your wave is crashing into your own tower is a high-risk, low-reward play. You are likely to arrive late to the fight (resulting in a ""double loss"" of missed farm and a lost skirmish) or walk into a trap in the dark river. Prioritizing the guaranteed gold and experience under your tower keeps you relevant in items and levels, which is essential for your mid-to-late game impact.
 
-**Next 30-60 seconds:** 
-1. Secure the minions under your tower to maximize gold and XP. 
-2. Once the wave is cleared, look to ping ""missing"" to alert your side lanes of the enemy's movement. 
-3. If the wave is now in a neutral position, look to ward the river entrance to gain vision of the enemy jungler or the roaming mid laner's return path. 
-4. If you have enough gold for a significant item component, use the tempo gained from clearing the wave to recall safely.
+**Next 30-60 seconds:**
+1. **Clear the wave:** Focus on efficiently farming the minions under your tower to maximize gold and XP.
+2. **Ping danger:** Use ""Missing"" pings on your lane and ""Danger"" pings on the side lanes where the enemy mid is heading to alert your teammates.
+3. **Establish vision/Pressure:** Once the wave is cleared, if you have the health and mana, look to place a ward in the river or pixel brush to track the enemy jungler, or push the next wave to force the enemy mid to choose between their roam and their tower plates.
 
-**Evidence used:** 
-*   **[1] Mid Stay Mid:** Explicitly advises against following roams blindly when the wave is under your turret and the enemy jungler's position is unknown. It highlights that a late follow often results in two losing plays: missed farm and a lost fight.
-*   **[3] Mid Catch Wave:** Confirms that catching a wave pushing toward your turret is the safest and most reliable decision to maintain your own power level."
+**Evidence used:**
+*   **[1] Mid Stay Mid:** Explicitly advises against following roams blindly when the wave is under your turret and the enemy jungler's position is unknown.
+*   **[3] Mid Catch Wave:** Confirms that catching a wave pushing toward your turret is the safest and most reliable decision to avoid losing gold/XP and to maintain lane control."
 caption+image_embeddings,conversational_follow_up,follow_up_004,look_for_pick,,"**Recommended action:** stay_mid
 
-**Why:** Given that the enemy mid is low but under turret protection and the enemy jungler's location is unknown, a dive is too high-risk. As a Katarina player, your goal is to avoid ""blind all-ins."" By staying mid, you maintain pressure and zone the enemy from farm without overcommitting your resources or risking a collapse from the missing jungler.
-
-**Next 30-60 seconds:** 
-1. Maintain a safe distance from the enemy turret to avoid taking unnecessary tower shots or being baited into a gank.
-2. Focus on last-hitting minions to keep your gold income steady.
-3. If the enemy mid is forced to recall due to their low health, use the priority to shove the wave into their tower (crash_wave) and then look to roam or reset. If they stay, continue to threaten them with your presence to deny them CS.
-
-**Evidence used:** 
-*   **Macro Note [1]:** Explicitly states that the pick window is weaker when the enemy is under turret and jungle pressure is unknown; advises to ""threaten the enemy without overcommitting.""
-*   **Screenshot Case [4]:** Confirms that for Katarina, even when an enemy is low, proximity to turret and missing-map risk requires a ""controlled pick attempt"" rather than a blind dive.
-*   **Recent Conversation Memory:** Reinforces your specific need to avoid blind all-ins and focus on controlled punish windows."
-caption+image_embeddings,conversational_follow_up,follow_up_005,move_objective,,"**Recommended action:** recall
-
-**Why:** Since you mentioned you often arrive late to dragon because you clear waves without thinking ahead, and your mid wave is already handled, this is your optimal window to reset. Recalling now allows you to spend your gold for an item spike and return to the map with full resources, ensuring you are ready to contest the dragon with your jungler rather than arriving late or low on health/mana.
+**Why:** Given that you are playing Katarina and have a history of forcing risky dives, you must prioritize a ""controlled punish"" over a blind all-in. Because the enemy is under their turret and you have no vision of their jungler, a dive is high-risk and likely to result in a trade-for-one or a death. Staying mid allows you to maintain pressure, deny the enemy CS, and force them to burn resources (like potions or summoner spells) just to survive, without putting yourself in a position to be collapsed upon.
 
 **Next 30-60 seconds:**
-1. Immediately recall to base.
-2. Purchase your item components to maximize your combat strength for the upcoming fight.
-3. Path directly toward the dragon pit, using the time saved by resetting early to place vision or secure a favorable position before the enemy team arrives.
+1. **Zone, don't dive:** Position yourself between the enemy and the minion wave. Use your presence to zone them off the gold and XP.
+2. **Maintain vision:** If you have a ward available, place it in a nearby pixel brush or jungle entrance to mitigate the risk of the unknown jungler.
+3. **Evaluate the reset:** If the enemy is forced to recall due to your pressure, use that window to crash your wave into their turret and reset for your own item spike. If they stay, continue to freeze or slow-push to build a larger advantage.
 
 **Evidence used:**
-*   **Macro Note [1] (Objective Setup):** Emphasizes that the safest pattern before a neutral objective is to reset early and spend gold.
-*   **Macro Note [4] (Mid Recall Timing):** Highlights that recalling after a wave is handled is the best way to convert gold into item strength without losing tempo.
-*   **Recent Conversation Memory:** You specifically requested to reset and move earlier to improve your objective setup, which this action directly addresses."
-caption+image_embeddings,cross_modal_retrieval,cross_modal_001,stay_mid,,"Recommended action: crash_wave
+*   **Macro Note [1]:** Explicitly warns that the ""pick window is weaker when the enemy is under turret [and] nearby enemy jungle pressure is unknown."" It advises to ""threaten the enemy without overcommitting.""
+*   **Screenshot Case [4]:** Reinforces that for Katarina, even when an enemy is low, the presence of a turret and missing-map risk requires a ""controlled pick attempt rather than a blind dive.""
+*   **Conversation Memory:** You specifically requested reminders to take ""controlled punish windows rather than blind all-ins,"" which aligns with choosing to stay mid and pressure rather than forcing the dive."
+caption+image_embeddings,conversational_follow_up,follow_up_005,move_objective,,"**Recommended action:** Recall
 
-Why: Based on the provided cases (Case_010, Case_015, Case_007), when a mid-laner has lane priority or the enemy is absent, the optimal macro play is to finish pushing the wave into the enemy turret. This denies the opponent gold and experience while generating a tempo window for you to reset or roam.
+**Why:** Since your mid wave is already handled and your jungler is moving toward the river, you have a window of ""tempo"" to reset. Based on your recent goals, you want to avoid arriving late to the dragon. By recalling now, you can spend your gold to reach an item spike, restore your resources (HP/Mana), and arrive at the dragon pit with full combat strength, rather than arriving late or under-equipped.
 
-Next 30-60 seconds: Focus on clearing the remaining minions quickly to ensure the wave hits the enemy turret. Once the wave has crashed, immediately path toward your fountain to recall or move toward the nearest objective/side lane if you have sufficient health and vision. Avoid lingering near the enemy turret after the crash to prevent being caught by rotating enemies.
+**Next 30-60 seconds:**
+1. **Recall immediately:** Spend your gold on your next item component.
+2. **Path to Dragon:** As soon as you spawn, move directly toward the dragon pit.
+3. **Setup:** Use your restored resources to help your jungler clear vision or establish a defensive position in the river before the dragon spawns.
 
-Evidence used: Case_010 (crashing wave after enemy death), Case_015 (using lane priority to crash), and Case_007 (crashing to deny farm and create tempo)."
-caption+image_embeddings,cross_modal_retrieval,cross_modal_002,look_for_pick,,"Recommended action: crash_wave
+**Evidence used:**
+*   **Macro Note [1] (Objective Setup):** Emphasizes that the safest pattern before an objective is to reset early and spend gold.
+*   **Macro Note [4] (Mid Recall Timing):** Confirms that recalling after handling a wave is the best way to convert gold into item strength without losing tempo.
+*   **Recent Conversation Memory:** You specifically requested to reset and move earlier to improve your objective setup timing."
+caption+image_embeddings,cross_modal_retrieval,cross_modal_001,stay_mid,,"Recommended action: stay_mid
 
-Why: Based on the provided cases (Case_010, Case_015, Case_007), when a mid-laner has lane priority or the enemy is absent, the optimal macro play is to finish pushing the wave into the enemy turret. This denies the opponent gold and experience while generating the necessary tempo to safely recall or roam.
+Why: At level 2, Katarina is extremely vulnerable to a Zed all-in at level 3. Because the wave is neutral and slightly pushing toward the enemy, attempting to crash it now would require overextending into Zed’s threat range without vision of the enemy jungler. Staying mid allows you to maintain parity, prioritize safety, and prepare to farm the next wave once it reaches a safer position.
 
-Next 30-60 seconds: Focus on clearing the remaining minions to ensure the wave hits the enemy turret. Once the wave has crashed, immediately retreat to a safe position (out of vision) to recall and spend your gold, or move toward a side lane or objective if your health and mana allow for a play.
+Next 30-60 seconds: Focus on last-hitting minions while maintaining maximum distance from Zed to avoid his shuriken poke. Do not commit your E (Shunpo) aggressively; save it as a defensive tool to dodge Zed’s Q or to escape if the enemy jungler appears. Prepare to farm the incoming wave safely as it reaches the center of the lane.
 
-Evidence used: Case_010 (crashing wave after enemy death), Case_015 (using lane priority to crash before resetting), and Case_007 (crashing to deny farm and create tempo)."
-caption+image_embeddings,cross_modal_retrieval,cross_modal_003,catch_wave,,"Recommended action: crash_wave
+Evidence used: The current state is early game (level 2) with an aggressive Zed opponent. Unlike the ""crash_wave"" examples (which involve having a lead or enemy absence) or ""catch_wave"" examples (which involve farming under your own turret), the current neutral state combined with unknown jungler locations makes overextending for a crash too risky."
+caption+image_embeddings,cross_modal_retrieval,cross_modal_002,look_for_pick,,"**Recommended action:** catch_wave
 
-Why: Based on the provided cases (specifically case_010, case_015, and case_007), when a mid-laner has lane priority and the wave is already pushed toward the enemy turret, the optimal macro play is to finish the shove. Crashing the wave denies the opponent gold and experience while creating a tempo window for you to reset or roam safely.
+**Why:** You are currently extended past the center of the lane at level 4. With Lux visible in the river and the enemy jungler's location unknown, pushing further to crash the wave puts you at high risk of a collapse or gank. Prioritizing safety by pulling back slightly to catch the wave in a more neutral or defensive position allows you to maintain farm while minimizing your exposure to the river threat.
 
-Next 30-60 seconds: Focus on clearing the remaining minions quickly to ensure the wave hits the enemy turret. Once the wave has crashed, assess your health and mana; if you are low or have significant gold, immediately recall to spend your resources. If you are healthy and have vision, look to move toward a side lane or objective to leverage the tempo gained from the crash.
+**Next 30-60 seconds:** Focus on last-hitting the current wave safely. Keep an eye on Lux’s movement; if she rotates toward your lane, back off toward your turret. Once the wave is cleared, look to place a ward in the river brush to track the enemy jungler or Lux before committing to any further aggression or roams.
 
-Evidence used: Case_010 (crashing wave after enemy death), Case_015 (using lane priority to crash wave for tempo), and Case_007 (crashing large waves into turrets to deny farm). Note: As no specific screenshot was provided for the current state, this recommendation assumes you currently have lane priority and a wave pushed toward the enemy side."
-caption+image_embeddings,cross_modal_retrieval,cross_modal_004,move_objective,,"Recommended action: Unable to recommend.
+**Evidence used:** The active screenshot facts indicate you are extended and the enemy jungler is missing, while Lux is actively positioned in the river. This contrasts with the ""crash_wave"" examples (cases 010, 004, 015, 011), which all involve having lane priority or an enemy disadvantage. Case 001 supports the ""catch_wave"" approach when you are in the early game and need to prioritize safe gold collection over risky lane pressure."
+caption+image_embeddings,cross_modal_retrieval,cross_modal_003,catch_wave,,"**Recommended action:** Recall
 
-Why: The provided screenshot facts contain no information regarding the current game state, lane position, health, or objective status. Without visual data or context on the minion wave and enemy positioning, it is impossible to determine whether you should crash, recall, or roam.
+**Why:** Although you are currently pushing the wave, the risk notes indicate you are overextended near the enemy turret with the enemy jungler's location unknown. At 04:42, staying to finish the crash makes you highly vulnerable to a gank. Prioritizing your safety over the marginal gain of a full wave crash is the correct macro decision to avoid giving up a kill and tempo.
 
-Next 30-60 seconds: Please provide a screenshot or specific details regarding your current health, mana, the location of the minion wave, and the status of nearby enemy champions. Once this information is available, I can provide a specific macro recommendation based on your current tempo.
+**Next 30-60 seconds:** Immediately retreat from the enemy turret toward your own side of the map. Once you are in a safe position (near your own turret or in the jungle), recall to base to spend your gold and reset your health/resources. After spawning, look to path toward a side lane or return to mid to catch the incoming wave.
 
-Evidence used: The current ""Active screenshot facts"" are empty/unknown, preventing an analysis of the game state."
+**Evidence used:** The active screenshot facts highlight that you are ""overextended near enemy turret"" and ""vulnerable to ganks,"" with the ""enemy jungler location unknown."" While cases [010], [004], [007], and [011] suggest crashing the wave, those scenarios involve either a dead enemy laner or a safer lane state. Given the high risk of a gank at 04:42, a safe recall is the most prudent macro choice to maintain your lead."
+caption+image_embeddings,cross_modal_retrieval,cross_modal_004,move_objective,,"Recommended action: **recall**
+
+**Why:** You are currently in a high-risk situation: you are overextended against a Heimerdinger who controls the lane with his turrets, and your team is significantly behind in gold (approx. 8.5k deficit). Attempting to crash the wave against a Heimerdinger while the fog of war is active and your team is trailing is extremely dangerous and likely to result in a death or a collapse from the enemy team.
+
+**Next 30-60 seconds:** Immediately retreat from the mid-lane center to a safe distance, then recall to base. Use this time to spend your gold to mitigate the item disadvantage. After spawning, look to group with your team or defend a side lane, avoiding isolated skirmishes against Heimerdinger until your team can neutralize his turret setup.
+
+**Evidence used:** 
+*   **Risk notes:** The combination of the significant gold deficit and the fog of war makes overextending for a ""crash_wave"" play high-risk.
+*   **Heimerdinger matchup:** The presence of turrets creates a zone of control that makes pushing the wave forward (as suggested in cases 010, 004, and 015) unsafe for a melee champion like Katarina.
+*   **Game state:** At 16:36 with no active objectives, there is no immediate pressure to force a shove; resetting to spend gold is the most efficient way to stabilize your position in a losing game."
 caption+image_embeddings,cross_modal_retrieval,cross_modal_005,stay_mid,,"Recommended action: crash_wave
 
-Why: Based on the provided cases (010, 015, 016), when a mid-laner has lane priority or the wave is already pushed toward the enemy turret, the optimal macro play is to finish the shove. Crashing the wave denies the opponent gold and experience while creating a tempo window for you to reset or roam safely.
+Why: You have already successfully pushed the wave into the enemy turret. Completing the crash forces the enemy Zed to either return to lane to collect the farm or lose significant gold and experience to the tower. Since you are high health, finishing this shove is the most efficient way to reset your tempo.
 
-Next 30-60 seconds: Clear the remaining enemy minions quickly to ensure the wave hits the enemy turret. Once the wave is crashed, assess your health and mana; if you are low or have significant gold, immediately recall. If you are healthy and have vision, look to move into the river or enemy jungle to assist your team or secure vision.
+Next 30-60 seconds: Quickly clear the remaining minions under the enemy turret to ensure the wave resets. Once the wave is crashed, immediately retreat toward your own side of the map or into the fog of war to recall or look for a roam. Do not linger in the river, as Zed is missing and could be waiting in an unwarded bush to ambush you.
 
-Evidence used: Cases 010, 015, and 007 consistently demonstrate that crashing the wave is the priority when the lane is pushed. Cases 012 and 016 indicate that if you are low on health after the crash, you should transition immediately into a recall to avoid being punished."
+Evidence used: The current state shows the wave is already at the enemy turret (similar to case_004 and case_007). Despite the risk of Zed being missing, the priority is to finalize the crash to deny resources and create a safe window to leave the lane."
 caption+image_embeddings,factual_retrieval,factual_001,catch_wave,,"**Recommended action:** catch_wave
 
-**Why:** When a minion wave is pushing toward your turret and there is no immediate objective pressure, catching the wave is the most reliable way to secure gold and experience. Leaving the lane to roam or force a play while a wave is crashing into your turret results in a net loss of resources and can leave you behind in item breakpoints.
+**Why:** When a minion wave is pushing toward your turret and there is no immediate objective pressure, your priority must be securing the guaranteed gold and experience. Leaving this wave would result in a loss of resources and potentially allow the enemy to freeze the lane or gain a tempo advantage. Catching the wave ensures you stay on track for your item and level breakpoints.
 
-**Next 30-60 seconds:**
-1. Clear the incoming minion wave efficiently under or near your turret to prevent tower damage and maximize gold income.
-2. Once the wave is cleared, assess the map state: if the enemy mid laner is missing, look to ward the river or enemy jungle entrances to track their movement.
-3. If you have sufficient health and mana after clearing, look to push the next wave to establish lane priority, which will create a tempo window for a recall or a roam.
+**Next 30-60 seconds:** 
+1. Clear the incoming wave efficiently under or near your turret to prevent the enemy from gaining a plate advantage.
+2. Once the wave is cleared, assess the map: if the enemy mid laner is missing, look to ward the river or pixel brush to track their movement.
+3. If you have sufficient health and mana after clearing, look to shove the next wave to create a tempo window for a recall or a roam, provided you have vision of the enemy jungler.
 
-**Evidence used:**
-*   **note_mid_catch_wave:** Explicitly states that catching a wave pushing toward your turret is the safest and most reliable decision to ensure gold/XP and maintain lane control.
-*   **note_mid_stay_mid:** Supports the logic that staying to clear waves is often better than following roams or forcing plays when it would result in significant farm loss."
+**Evidence used:** 
+* [1] Mid Catch Wave: Confirms that catching the wave is the safest and most reliable decision when the wave is pushing toward your turret and no urgent objective fight is occurring."
 caption+image_embeddings,factual_retrieval,factual_002,crash_wave,,"**Recommended action:** crash_wave
 
-**Why:** Crashing the wave is the most effective way to capitalize on a kill. It denies the enemy mid laner gold and experience while they are on their death timer, prevents the wave from freezing in a disadvantageous position, and creates a ""tempo window."" This window allows you to roam or recall with the assurance that you aren't losing farm or tower plates while away. Roaming immediately without crashing often allows the enemy to return to a stable lane state, effectively neutralizing the advantage you just gained.
+**Why:** Crashing the wave is the priority because it denies the enemy mid laner gold and experience while they are on their death timer. If you roam immediately, the enemy minions will likely freeze or slow-push back toward your tower, allowing your opponent to recover for free and potentially putting you behind in farm. Crashing ensures you maintain lane priority and creates a clean ""tempo window"" to either recall for an item spike or roam with a guaranteed advantage.
 
 **Next 30-60 seconds:**
-1. Quickly clear the remaining minion wave to ensure it hits the enemy turret.
-2. Assess your current health, mana, and unspent gold. If you have enough for a significant item component, recall immediately after the crash.
-3. If you are healthy and have resources, use the tempo gained from the crash to look for a deep ward in the enemy jungle, assist your jungler with an objective, or execute a roam to a side lane while the enemy mid is still respawning or walking back to lane.
+1. Quickly clear the remaining minion wave to force it into the enemy turret.
+2. If you have significant unspent gold, recall immediately to purchase items.
+3. If you are healthy and have enough mana/energy, use the tempo gained from the crash to look for a deep ward in the enemy jungle, assist your jungler with an objective, or execute a roam to a side lane while the enemy mid is still respawning or walking back to lane.
 
-**Evidence used:**
-*   **[1] Mid Crash Wave:** Explicitly states that crashing is correct when the enemy is dead to deny minions and create a tempo window. It notes that roaming without crashing can let the enemy recover for free.
-*   **[5] Case_005:** Confirms that with the enemy mid dead, pushing to crash is the recommended action to unlock map movement."
-caption+image_embeddings,factual_retrieval,factual_003,look_for_pick,,"**Recommended action:** look_for_pick
+**Evidence used:** 
+*   **[1] Mid Crash Wave:** Explicitly states that crashing is correct when the enemy is dead to deny minions and create a tempo window. It notes that roaming without crashing can cost too much farm and let the enemy recover.
+*   **[5] Case_005:** Confirms that even for high-mobility champions like Katarina, clearing a stacked wave after a kill is the optimal play to unlock map movement."
+caption+image_embeddings,factual_retrieval,factual_003,look_for_pick,,"Recommended action: look_for_pick
 
-**Why:** As an assassin (Katarina/Zed), you should look for a controlled pick when the enemy mid laner is low on health, isolated from their team, or has burned key defensive cooldowns. This is most effective when your own wave state is stable, meaning you won't lose significant gold or experience by stepping up to threaten or execute the kill.
+Why: As an assassin, your primary win condition is creating gold leads through kills. You should look for a pick when the enemy mid laner is low health, overextended, or isolated from their team. This is the most efficient way to snowball your lead, provided you do not sacrifice a large minion wave or dive into unnecessary turret risk.
+
+Next 30-60 seconds: 
+1. Assess the enemy's defensive cooldowns and the location of the enemy jungler. 
+2. If the enemy is isolated and low, execute a controlled trade or all-in to secure the kill. 
+3. If the enemy retreats safely under their turret, do not force a dive; instead, transition immediately into crashing the wave to deny them farm and reset your own tempo.
+
+Evidence used: [1] Mid Look For Pick (macro note), [4] Screenshot case 008 (Katarina vs. Fizz)."
+caption+image_embeddings,factual_retrieval,factual_004,recall,,"**Recommended action:** recall
+
+**Why:** Recalling after crashing a wave is superior to staying because it converts your gold lead into tangible combat stats (item spikes) while the enemy is occupied clearing the minions you just pushed into their turret. Staying in lane with significant unspent gold creates a ""power deficit""—you are playing with the stats of your current items while your opponent may return with a completed component, making you vulnerable in the next skirmish or trade. Crashing the wave creates a ""tempo window"" where you can reset without losing minions to your own tower.
 
 **Next 30-60 seconds:**
-1. **Assess the state:** Ensure your wave is not crashing into your own tower and that you have vision of the enemy jungler/support.
-2. **Pressure:** If the enemy is low, position aggressively to zone them off the wave. If they overextend, commit to the kill.
-3. **Disengage/Reset:** If the enemy plays safe under their turret, do not dive blindly. Instead, use your pressure to crash the wave into their tower, then look to roam or recall to spend your gold.
+1. **Immediate Recall:** Complete your recall while the enemy mid laner is forced to clear the wave under their turret.
+2. **Shop:** Purchase your item components to maximize your power spike.
+3. **Return to Lane:** Path back to mid lane. If you have enough tempo, look to ward the river or assist your jungler if an objective (Dragon/Grub) is spawning, but prioritize catching the next incoming wave to maintain your gold and XP lead.
 
 **Evidence used:**
-*   **[1] Mid Look For Pick:** Confirms that low health, isolation, and missing cooldowns are the primary triggers for a pick, provided you don't sacrifice your own wave state.
-*   **[4] Case_008:** Illustrates that even when an enemy is low, the play must be a ""controlled pick"" rather than a blind dive, specifically respecting turret range and missing-map risks."
-caption+image_embeddings,factual_retrieval,factual_004,recall,,"Recommended action: recall
+*   **Mid Recall Timing [1]:** Highlights that a good recall converts unspent gold into strength while losing minimal tempo. Staying with too much gold turns a won lane into a weaker next skirmish.
+*   **Mid Crash Wave [4]:** Explains that crashing the wave denies enemy minions and creates the necessary tempo window to reset safely.
+*   **Screenshot Case 003 [2]:** Confirms that when the lane is clear and you have high unspent gold, recalling is the optimal macro choice to maintain tempo."
+caption+image_embeddings,factual_retrieval,factual_005,move_objective,,"Recommended action: **crash_wave**
 
-Why: Recalling converts your unspent gold into immediate item strength, which is essential for maintaining your power spike relative to your opponent. Staying in lane with significant unspent gold leaves you at a combat disadvantage; you are effectively playing with fewer stats than you have earned. By resetting after catching or crashing a wave, you maximize your ""tempo""—the ability to return to lane with new items before the next critical skirmish or objective fight occurs.
+**Why:** To secure river control for an upcoming objective, you must first establish ""lane priority."" By crashing your wave into the enemy tower, you force the enemy mid-laner to choose between losing gold/XP to their turret or following you to the objective. This creates a window of time where you are free to move into the river first to set up vision or join your team without being punished for missing minions.
 
-Next 30-60 seconds: 
-1. Immediately clear or secure the current wave to ensure you don't lose gold/XP to your tower.
-2. Recall to base to spend your gold on core item components.
-3. Purchase items and path back to mid lane (or toward an objective if a fight is imminent) to arrive with your new power spike ready to exert pressure.
+**Next 30-60 seconds:**
+1. Quickly clear the current minion wave to push it into the enemy tower.
+2. Immediately path toward the dragon pit (or the side of the river your team is playing toward).
+3. Use your tempo advantage to place deep wards or clear enemy vision in the river brush before the objective spawns.
+4. If you have significant unspent gold and the objective is still 45+ seconds away, consider a quick recall after crashing the wave to buy items before heading to the river.
 
-Evidence used: 
-- Mid Recall Timing note [1]: Highlights that unspent gold turns a won lane state into a weaker skirmish and that recall is strongest after crashing or catching a wave.
-- Screenshot case 003 [3]: Confirms that when the lane is clear and gold is high, recalling is a cleaner macro choice than wandering, as it secures your item advantage.
-- Mid Crash Wave note [4]: Explains that crashing creates the necessary tempo window to recall without losing farm or map pressure."
-caption+image_embeddings,factual_retrieval,factual_005,move_objective,,"Recommended action: recall
+**Evidence used:** 
+*   **Objective Setup (note_objective_setup):** Emphasizes that lane priority is essential for contesting vision and that pushing waves is a prerequisite for safe objective setup.
+*   **Crash Wave (case_005):** Demonstrates that crashing a wave is the correct macro move to unlock tempo for map movement."
+caption+image_embeddings,multi_hop_synthesis,multi_hop_001,stay_mid,,"Recommended action: **recall**
 
-Why: Before a neutral objective like dragon, your priority is to reset, spend gold, and arrive at the objective with full resources. Attempting to establish river control while low on health, mana, or gold is risky and often leads to being forced off the objective prematurely.
+Why: You are currently level 2 with your spells on cooldown against a Zed who is positioned aggressively. Because your primary trading tools are unavailable and the enemy jungler is missing, you are highly vulnerable to an all-in. Attempting to stay and fight or push the wave further puts you at significant risk of dying. Recalling now allows you to reset your health/resources and return to lane with an item advantage before the dragon spawns.
 
-Next 30-60 seconds: 
-1. Clear the current mid-lane wave quickly if it is safe to do so.
-2. Recall immediately to spend your gold and restore health/mana.
-3. Path directly toward the dragon pit upon spawning, ideally grouping with your jungler or support to establish vision control before the enemy team arrives.
+Next 30-60 seconds: Back to base immediately to spend your gold. Purchase your next item component and walk back to lane. Focus on stabilizing the wave near your side of the map upon your return to ensure you are safe while your spells are back up.
 
-Evidence used: Macro note [1] (Objective Setup) emphasizes that the safest pattern is to reset early and spend gold before entering the river. Screenshot case [3] reinforces that when there is no immediate wave to catch and you have unspent gold, recalling is the optimal macro choice to maintain tempo for the next play."
-caption+image_embeddings,multi_hop_synthesis,multi_hop_001,stay_mid,,"Recommended action: recall
-
-Why: Your spells are on cooldown, making you vulnerable to an all-in from Zed or a gank from the missing jungler. Since the wave is even and you have no ability to trade or clear effectively, staying in lane is high-risk. Recalling now allows you to reset your cooldowns and itemize, ensuring you are at full strength for the upcoming dragon spawn in 3 minutes.
-
-Next 30-60 seconds: Immediately retreat to a safe distance and recall. After purchasing items and restoring resources, return to mid lane to catch the incoming wave and establish priority before the dragon timer becomes critical.
-
-Evidence used: The decision is based on the risk of being caught by the missing jungler while your spells are on cooldown. While the provided cases (004, 007, 010, 011) emphasize crashing waves to create tempo, those scenarios assume you have the ability to push or an advantage (enemy dead/large wave). Without spells, you cannot safely crash the wave, making a recall the most prudent macro choice to reset your combat readiness."
+Evidence used: The active screenshot confirms you are level 2 against an aggressive Zed with unknown jungler location. Since your spells are on cooldown, you lack the defensive or offensive capability to contest the lane safely. Unlike the provided cases (which focus on crashing or catching waves when safe), your current state necessitates a reset to avoid a potential level 3 kill for the enemy."
 caption+image_embeddings,multi_hop_synthesis,multi_hop_002,look_for_pick,,"Recommended action: look_for_pick
 
-Why: You have a significant window of opportunity because your abilities are up while Zed's are on cooldown. Since you have a health advantage and summoner spells are equal, you can force a trade or zone him off the wave. Because the wave is even, you are not under immediate pressure to catch or crash, allowing you to prioritize lane dominance and potentially force Zed to recall or miss experience.
+Why: You have a significant advantage: Lux has missed her primary defensive/crowd control spell, she has no Flash, and she is below half health. With your teammate Heimerdinger teleporting in, you have the numerical and health advantage to force a kill or burn her remaining resources before she can retreat to safety.
 
-Next 30-60 seconds: Aggressively position to threaten Zed while his abilities are down. If he retreats, use the space to establish lane priority. If he stays, look to land your full rotation to secure a kill or force him out of lane. Once you have pressured him, look to crash the wave into his turret to maximize your tempo advantage.
+Next 30-60 seconds: Immediately engage on Lux with your full combo while Heimerdinger arrives to provide follow-up damage or zone her off. If the kill is secured, quickly shove the wave into her tower to deny her experience and gold, then look to reset or assist your jungler in the river. If she escapes, prioritize crashing the wave to maintain lane priority.
 
-Evidence used: The provided scenario states the wave is even, your abilities are up, Zed's are down, and you have a health advantage. This creates a high-percentage window for an aggressive play (look_for_pick) rather than passive farming."
+Evidence used: The active screenshot confirms Lux is positioned in the river (vulnerable), and your health state is high. The context provided states Lux has no Flash and missed her spell, creating a high-percentage window for an aggressive play with your incoming teammate."
 caption+image_embeddings,multi_hop_synthesis,multi_hop_003,catch_wave,,"Recommended action: catch_wave
 
-Why: Since the wave is currently under your tower and Zed is missing in the fog of war, you are at high risk of a collapse if you overextend to look for a pick. Collecting the gold and experience under your tower is the safest and most efficient play to stabilize your lane after a death.
+Why: The wave is currently under your tower, meaning you are guaranteed safe gold and experience. Because Zed is missing in the fog of war and you have already died once, overextending to look for a pick or attempting to push out into the river is high-risk. Collecting the wave under your turret allows you to stabilize your economy while staying in a safe position.
 
-Next 30-60 seconds: Focus on clearing the minions under your tower safely. Once the wave is cleared, ward the river or pixel brush to track Zed’s movement. If Zed remains missing, do not push past the river; instead, look to recall if you have significant gold or move to assist your jungler if they are nearby and safe.
+Next 30-60 seconds: Focus on clearing the wave efficiently under your tower. Once the wave is cleared, place a ward in the nearest river bush or jungle entrance to track Zed’s movement. Do not cross the midline until you have vision of Zed or the jungler, as you are currently vulnerable to a repeat gank.
 
-Evidence used: Case_018 (emphasizes collecting incoming waves under turret to avoid losing gold/XP) and the risk factor of Zed being in the fog of war (making ""look for a pick"" dangerous)."
-caption+image_embeddings,multi_hop_synthesis,multi_hop_004,move_objective,,"Recommended action: crash_wave
+Evidence used: Case_018 and Case_001 both emphasize that when a wave is under your own turret, the immediate priority is to collect the gold and experience safely before attempting any other macro moves. The active screenshot facts confirm you are in the early game and the enemy jungler's location is unknown, reinforcing the need for a defensive posture."
+caption+image_embeddings,multi_hop_synthesis,multi_hop_004,move_objective,,"**Recommended action:** crash_wave
 
-Why: Since the wave has not arrived yet, you have a brief window to establish lane priority. By quickly shoving the incoming wave into the enemy turret, you force Zed to choose between contesting the dragon or losing gold and experience to his tower. This creates the necessary tempo to move toward the dragon safely if your jungler needs assistance.
+**Why:** Even though your jungler and ADC are at the dragon, there is no major objective currently active (per game time 16:36). Since the wave is already pushed, crashing it into the enemy turret forces the minions to die to the tower, denying the enemy gold and experience while they are respawning. This creates a ""tempo window"" where you can safely reset or rotate without losing lane pressure.
 
-Next 30-60 seconds: Immediately clear the incoming minion wave as fast as possible. Once the wave hits the enemy turret, check the status of the dragon fight. If your jungler is still fighting and you have enough health, rotate to the dragon pit to assist. If the fight is already lost or the dragon is secured, look to reset or ward the enemy jungle.
+**Next 30-60 seconds:** 
+1. Quickly clear the remaining minions to ensure the wave hits the enemy turret. 
+2. Once the wave is crashed, check the river/jungle entrances for vision or potential picks, but prioritize a recall if you have gold to spend, as the enemy team has a significant gold lead (33.4k vs 24.9k) and you need to match their item power. 
+3. Avoid overextending into the fog of war, as Heimerdinger’s turrets and the enemy gold lead make you vulnerable to a collapse.
 
-Evidence used: Case_004 and Case_010 both emphasize that establishing lane priority by crashing the wave is the prerequisite for roaming or influencing objectives. Since the wave is even and you are near the river, pushing creates the tempo needed to support your jungler without sacrificing your own lane state."
-caption+image_embeddings,multi_hop_synthesis,multi_hop_005,stay_mid,,"Recommended action: stay_mid
+**Evidence used:** 
+*   **Case_007 & Case_010:** Both cases emphasize that when enemies are on death timers and the wave is pushed, the priority is to crash the wave to deny farm and create tempo.
+*   **Risk Notes:** The significant gold deficit and the presence of Heimerdinger’s turrets indicate that aggressive roaming into the fog of war is high-risk; crashing the wave provides a safer, more controlled way to gain an advantage.
+*   **Objective Context:** Confirmed no major objectives are active, making a move to the dragon pit less urgent than securing lane state."
+caption+image_embeddings,multi_hop_synthesis,multi_hop_005,stay_mid,,"Recommended action: catch_wave
 
-Why: Since Zed and the enemy jungler are both missing and potentially roaming toward your lane or the river, overextending to crash the wave puts you at high risk of being collapsed upon. Staying mid allows you to maintain vision control and react to their movement while remaining in a safe position.
+Why: You are currently overextended near the enemy turret while both the enemy mid-laner (Zed) and the jungler are missing. Attempting to crash the wave now puts you at high risk of being collapsed upon in an unwarded area. By pulling back to catch the wave closer to your side of the lane, you maintain safety, secure gold/XP, and force the enemy to show themselves or lose the wave to their own turret.
 
-Next 30-60 seconds: Hold your position near the center of the lane. Use your abilities to clear minions from a safe distance if they reach your side, but do not push past the river midpoint. Keep an eye on the river entrances for Zed’s reappearance and ping your side lanes to warn them of the missing enemies.
+Next 30-60 seconds: Clear the incoming wave safely near your side of the lane. Once the wave is cleared, use the tempo to place a ward in the river or pixel brush to track Zed’s movement. If Zed remains missing, ping ""missing"" for your side lanes and look to reset if your health or mana is low.
 
-Evidence used: The provided context indicates that Zed and the jungler are missing. Standard macro principles dictate that when multiple high-threat enemies are unaccounted for, prioritizing safety over aggressive wave manipulation (crashing) is necessary to avoid giving up a kill."
-final,conversational_follow_up,follow_up_001,crash_wave,,"Recommended action: crash_wave
+Evidence used: The active screenshot facts confirm you are currently overextended near the enemy turret with Zed and the jungler missing, creating a high-risk environment. Case_001 and Case_018 support the strategy of prioritizing safe collection of waves when the lane state is dangerous or the enemy is unaccounted for."
+final,conversational_follow_up,follow_up_001,catch_wave,,"Recommended action: **catch_wave**
 
-Why: Given your recent history of overstaying after farming and roaming away from safe waves, you need to prioritize tempo. Catching the wave ensures you don't lose gold and experience, while the immediate recall allows you to spend that gold and reset your map pressure, preventing the ""overstay"" trap you mentioned in your recent conversation.
+**Why:** Based on your recent history of over-roaming and falling behind, prioritizing the guaranteed gold and experience from the incoming wave is the most reliable way to stabilize your economy. Since there is no immediate objective fight, roaming would likely result in lost resources and missed item breakpoints without a guaranteed payoff.
 
-Next 30-60 seconds: 
-1. Secure the incoming minion wave under your turret to maximize gold and XP. 
-2. Immediately clear the wave to push it out slightly or reset the lane state. 
-3. Once the wave is cleared, walk back to a safe position (or out of vision) and recall to base to spend your gold and refresh your resources.
+**Next 30-60 seconds:** 
+1. Clear the incoming wave efficiently under your turret to prevent it from crashing and damaging your tower. 
+2. Once the wave is cleared, check your gold total; if you have enough for a significant item component, immediately recall to reset. 
+3. If you do not need to reset, look to establish vision in the river or hover toward a side lane only *after* the wave is pushed out to the midline.
 
-Evidence used: [1] Mid Catch Wave macro note (emphasizing gold/XP reliability), [3] Case_006 (demonstrating the ""crash_wave"" pattern to convert farm into tempo), and your recent conversation memory regarding the need to avoid overstaying.
+**Evidence used:** 
+- Macro note [1] (Mid Catch Wave) emphasizes that catching waves is the safest decision to avoid falling behind in gold/XP.
+- Conversation memory confirms a pattern of overstaying and roaming away from safe farm, which this action directly corrects.
+- Screenshot cases [2] and [4] reinforce that when a wave is pushing toward your turret and no objective is active, collecting the farm is higher value than forcing a roam.
 
 Verifier notes:
-- * The answer relies on ""your recent conversation memory"" and ""your recent history of overstaying,"" which are not provided in the retrieved evidence or screenshot facts."
-final,conversational_follow_up,follow_up_002,recall,,"Recommended action: **recall**
+- * The answer references ""your recent history of over-roaming"" and ""conversation memory,"" which are not provided in the evidence or screenshot facts."
+final,conversational_follow_up,follow_up_002,recall,,"Recommended action: recall
 
-**Why:** You have already handled the mid wave and possess enough gold for an important component. Staying on the map with unspent gold creates a ""gold deficit"" where you are effectively weaker than your opponent despite your lead. Recalling now allows you to convert that gold into an item spike, ensuring you are at your maximum combat strength for the next skirmish or objective fight.
+Why: You have already handled the wave and possess enough gold for an important component. Staying on the map with unspent gold creates a ""gold deficit"" where you are effectively playing weaker than your current potential. Resetting now allows you to convert that tempo into an item spike, ensuring you are at your strongest for the next skirmish or objective fight.
 
-**Next 30-60 seconds:**
-1. Immediately path to a safe location (your fountain or a warded brush) to recall.
-2. Purchase your item component to secure your power spike.
-3. Assess the map state upon respawning; look to move toward the next objective or return to mid lane to catch the incoming wave, depending on where your team needs pressure.
+Next 30-60 seconds: Immediately path to your fountain to purchase your item component. Once purchased, check the map for the next objective or lane priority. If no immediate fight is occurring, path back to mid lane to catch the next incoming wave or look for a roam opportunity with your new power spike.
 
-**Evidence used:**
-*   **Mid Recall Timing (note_mid_recall_timing):** Explicitly states that a recall is strongest after the wave has been crashed and is essential when you have enough gold for an important component to avoid entering the next fight at a disadvantage.
-*   **Screenshot case (case_003):** Confirms that when the lane is clear and you have significant unspent gold, recalling is the cleanest macro choice to maintain tempo.
-*   **Recent conversation memory:** You specifically requested a reminder to convert tempo into items before the next fight, which aligns with this recall timing."
+Evidence used: Macro note `note_mid_recall_timing` emphasizes that a recall is the strongest choice after clearing a wave when you have enough gold for a component, specifically to avoid entering the next fight with unspent gold. Screenshot case `case_003` reinforces that when the lane is clear and you have significant gold, resetting is the optimal macro choice to maintain tempo."
 final,conversational_follow_up,follow_up_003,stay_mid,,"**Recommended action:** catch_wave
 
-**Why:** Following a roam when the enemy jungler is missing and your wave is crashing into your own tower is a high-risk, low-reward play. By staying to catch the wave, you secure guaranteed gold and experience, prevent tower damage, and avoid walking into a potential trap in the dark river. You punish the enemy mid by forcing them to miss their own wave while you stabilize your lane state.
-
-**Next 30-60 seconds:** 
-1. Clear the incoming minion wave under your tower to maximize gold/XP.
-2. Once the wave is cleared, ping ""Missing"" on the enemy mid laner's path to alert your teammates.
-3. If the wave is cleared and the enemy mid is still missing, look to ward the river pixel brush or deep jungle entrance to gain vision for the next play, then reset or look to push the next wave to create your own tempo.
-
-**Evidence used:** 
-* [1] ""Mid Stay Mid"": Explicitly advises not to follow blindly if the wave is under your turret and the enemy jungler is unknown, as a late follow often results in losing both the wave and the fight.
-* [3] ""Mid Catch Wave"": Confirms that catching the wave is the safest and most reliable decision when the wave is near your turret and the enemy roam cannot be matched safely."
-final,conversational_follow_up,follow_up_004,look_for_pick,,"**Recommended action:** stay_mid
-
-**Why:** You are playing an assassin (Katarina) and have expressed a tendency to force blind dives. Because the enemy is under their turret and their jungler’s location is unknown, a dive is high-risk and likely to result in a trade or death. Staying mid allows you to maintain pressure and zone the enemy off gold/XP without overcommitting to a dangerous play.
-
-**Next 30-60 seconds:** 
-1. Position yourself just outside of turret range to deny the enemy mid-laner farm or experience. 
-2. Use your abilities to clear the incoming minion wave efficiently to keep the lane state neutral or slightly pushing toward them. 
-3. Keep your eyes on the minimap for the enemy jungler; if they appear elsewhere, you can then look to transition into a more aggressive trade or a roam. If they remain missing, prioritize your own farm and safety.
-
-**Evidence used:** 
-*   **Macro Note [1]:** Explicitly states that the ""pick window is weaker when the enemy is under turret [and] nearby enemy jungle pressure is unknown."" It advises to ""threaten the enemy without overcommitting"" rather than forcing a blind dive.
-*   **Recent Conversation Memory:** You specifically requested reminders to take ""controlled punish windows rather than blind all-ins.""
-*   **Screenshot Case [4]:** Confirms that even for Katarina, a low-health enemy under turret should be treated as a ""controlled pick attempt"" rather than a blind dive, emphasizing the need to avoid overcommitting into tower range."
-final,conversational_follow_up,follow_up_005,move_objective,,"**Recommended action:** recall
-
-**Why:** Since your mid wave is already handled and your jungler is moving toward the river, you have a window of ""tempo"" to reset. Based on your recent conversation, you struggle with arriving late to objectives because you linger in lane; recalling now allows you to spend gold for an item spike and return to the map with full resources, ensuring you are ready to contest the dragon with your jungler rather than arriving late or low on health/mana.
+**Why:** Following a roam when the enemy mid has a head start, your wave is at your tower, and the enemy jungler’s position is unknown is a high-risk, low-reward play. You are likely to arrive late to a fight that may already be lost, while simultaneously sacrificing guaranteed gold and experience. Staying to catch the wave ensures you maintain your own economy and prevents the enemy from gaining a lead through your missed farm.
 
 **Next 30-60 seconds:**
-1. Immediately recall to base to spend your gold.
-2. Purchase your item components to maximize your combat strength for the upcoming fight.
-3. Path directly from base toward the dragon pit, using the time saved by resetting early to place vision or join your jungler before the enemy team establishes control.
+1. **Clear the wave:** Focus on last-hitting efficiently under your tower to maximize gold and XP.
+2. **Ping danger:** Use ""Missing"" pings on your lane and ""Danger"" pings toward the river/side lane the enemy mid is heading toward to alert your teammates.
+3. **Establish vision/tempo:** Once the wave is cleared, if you are healthy, move toward the river to place a ward or gain vision control, but do not overextend into the fog of war. If you are low on health or mana, use this window to recall and reset your items.
 
 **Evidence used:**
-*   **[1] Objective Setup:** Confirms that resetting early to spend gold and prepare for an objective is the safest and most effective pattern.
-*   **[4] Mid Recall Timing:** Highlights that recall is strongest when the wave is handled and you have unspent gold, preventing you from being underpowered during the next skirmish.
-*   **Recent Conversation:** You explicitly stated a desire to reset earlier to avoid being late to dragon timers, which this action directly addresses."
+*   **[1] Mid Stay Mid:** Explicitly advises against following roams blindly when the wave is under your turret and the enemy jungler is unknown, noting that a late follow often results in two losing plays (missed wave + lost fight).
+*   **[3] Mid Catch Wave:** Confirms that catching a wave pushing toward your turret is the safest and most reliable decision to maintain gold/XP parity and prevent the enemy from gaining a tempo advantage."
+final,conversational_follow_up,follow_up_004,look_for_pick,,"**Recommended action:** crash_wave
+
+**Why:** Since you are playing Katarina and have a history of forcing risky dives, you must prioritize controlled play over blind aggression. Because the enemy is under their turret and you have no information on the enemy jungler, a dive is high-risk and low-reward. By crashing the wave into their turret, you force the enemy to choose between losing gold/XP to the tower or staying in a vulnerable state while you gain a tempo advantage to reset or roam safely.
+
+**Next 30-60 seconds:** 
+1. Quickly clear the current minion wave to push it into the enemy turret. 
+2. Once the wave crashes, immediately back off to a safe distance (warding your flank if possible). 
+3. Use the tempo gained from the crash to recall for items or look for a roam to a side lane where you have vision, rather than lingering in the mid lane waiting for a dive that may result in a counter-gank.
+
+**Evidence used:** 
+*   *Macro Note [1]:* Explicitly states that the ""pick window is weaker when the enemy is under turret [and] nearby enemy jungle pressure is unknown."" It advises to ""threaten the enemy without overcommitting"" and emphasizes ""controlled punish, not a blind dive.""
+*   *Recent Conversation Memory:* You specifically requested reminders to take ""controlled punish windows rather than blind all-ins.""
+*   *Screenshot Case [4]:* Reinforces that even for Katarina, low health enemies under turret should be treated as a ""controlled pick attempt"" rather than a blind dive, especially when map information is missing.
+
+Verifier notes:
+- * The answer assumes the user is playing Katarina and has a history of risky dives, which is not supported by the provided screenshot facts or evidence."
+final,conversational_follow_up,follow_up_005,move_objective,,"**Recommended action:** Recall
+
+**Why:** Since your mid wave is already handled and your jungler is moving toward the river, you have a perfect ""tempo window."" Recalling now allows you to spend your gold for an item spike, ensuring you are at your strongest for the upcoming dragon fight. If you stay mid without a wave to farm, you risk being caught out of position or arriving at the dragon with less combat power than your opponent.
+
+**Next 30-60 seconds:**
+1. **Recall immediately:** Spend your gold to maximize your combat stats.
+2. **Path to Dragon:** As soon as you spawn, move directly toward the dragon pit.
+3. **Setup:** Use your item advantage to help your jungler secure vision control or contest the objective as the fight breaks out.
+
+**Evidence used:** 
+*   **[1] Objective Setup:** Highlights that the safest pattern before an objective is to reset early and spend gold.
+*   **[4] Mid Recall Timing:** Confirms that recalling after a wave is handled is the best way to convert gold into item strength without losing tempo.
+*   **Recent Conversation Memory:** You specifically requested to ""reset and move earlier"" to improve your objective participation."
 final,cross_modal_retrieval,cross_modal_001,stay_mid,,"Recommended action: stay_mid
 
-Why: You are level 2 in the early game against a Zed who is playing aggressively. Because the wave is neutral/slightly pushing toward the enemy side and jungler locations are unknown, overextending to crash the wave is high-risk. Staying mid allows you to maintain lane presence, secure last hits, and react to Zed’s aggression without committing to a deep push that would leave you vulnerable to a gank.
+Why: At level 2, Katarina is at her weakest point against a Zed. Because the wave is neutral and slightly pushing toward the enemy, you lack the wave clear to safely ""crash"" it without overextending into Zed’s kill range. Staying mid allows you to maintain proximity to the wave to secure XP and gold while keeping your distance to avoid a level 3 all-in.
 
-Next 30-60 seconds: Focus on last-hitting minions to keep the wave stable. Maintain spacing to avoid Zed’s early-game burst combos. Keep an eye on the river for potential jungler movement, and do not push past the midpoint of the lane until you have vision or information on the enemy jungler.
+Next 30-60 seconds: Focus on last-hitting minions to keep the wave from pushing too far into Zed’s side. Maintain a safe distance to avoid Zed’s Q and E poke. If Zed uses his abilities on the wave, look to trade only if his cooldowns are down; otherwise, prioritize survival until you reach level 3 and have your full basic ability kit. Keep an eye on the river for potential jungler ganks, as your position is currently vulnerable.
 
-Evidence used: The current state is early game (level 2) with unknown jungler locations and an aggressive Zed. Unlike the provided cases where crashing is recommended (which usually involve having lane priority or enemy deaths), your current situation requires caution to avoid early-game ganks. Staying mid balances farm collection with safety."
-final,cross_modal_retrieval,cross_modal_002,look_for_pick,,"Recommended action: stay_mid
+Evidence used: The active screenshot facts indicate the lane is neutral/slightly pushing toward the enemy and Zed is positioned aggressively. Unlike the ""crash_wave"" cases (010, 004, 007) where the player has a clear advantage or the enemy is dead, you are in a high-risk early-game state where overextending to shove would likely result in a lost trade or death. Staying mid is the safest way to manage the lane state until you have more agency."
+final,cross_modal_retrieval,cross_modal_002,look_for_pick,,"Recommended action: catch_wave
 
-Why: At level 3, Katarina is vulnerable to Zed’s early kill pressure. Because the wave is neutral/slightly pushing toward the enemy side and jungler locations are unknown, overextending to crash the wave is high-risk. Staying mid allows you to maintain proximity to your turret, farm safely, and react to Zed’s aggressive positioning without committing to a deep push that could lead to a gank.
+Why: You are currently extended past the center of the lane at level 4. With Lux Bot visible in the river and the enemy jungler's location unknown, pushing further to crash the wave is high-risk and leaves you vulnerable to a collapse. Prioritizing the safety of your current position while securing the gold and experience from the incoming minions is the most stable play.
 
-Next 30-60 seconds: Focus on last-hitting minions while maintaining a safe distance from Zed. Keep your movement unpredictable to dodge potential skill shots. If Zed uses his abilities to clear the wave, look to trade only if his cooldowns are down; otherwise, prioritize wave management and vision safety until you have more information on the enemy jungler.
+Next 30-60 seconds: Focus on last-hitting the current wave safely within the lane. Maintain vision toward the river brush where Lux was spotted. Once the wave is cleared, look to recall if your health or mana is low, or move toward your own jungle/side lanes if you have priority, but avoid overextending until the enemy jungler is spotted elsewhere.
 
-Evidence used: Screenshot facts (Level 3, Zed aggressive, unknown jungler, neutral wave state), Case_001 (prioritizing safety and wave collection in early game)."
+Evidence used: The risk notes indicate Lux is in the river and the enemy jungler is missing, making an aggressive push dangerous. Case_001 supports the ""catch_wave"" approach when the priority is to secure farm safely before committing to a tempo-heavy move."
 final,cross_modal_retrieval,cross_modal_003,catch_wave,,"Recommended action: crash_wave
 
-Why: You are already deep under the enemy turret at 04:42. Since you are already committed to the turret range, finishing the crash is the most efficient way to reset the lane state. This forces the enemy mid-laner (Zed) to choose between losing gold/XP to the turret or staying to farm, which creates a tempo window for you to safely recall or roam.
+Why: You have already committed to pushing the wave into the enemy turret. Completing the crash forces the enemy mid-laner to deal with the minions under their tower, denying them gold and experience while preventing the wave from freezing in a disadvantageous position for you.
 
-Next 30-60 seconds: Quickly clear the remaining minions to ensure the wave hits the turret. Once the wave is crashed, immediately retreat toward your side of the map through a warded path to avoid a potential collapse from the missing Zed or the unknown enemy jungler. Use this tempo to recall and spend your gold.
+Next 30-60 seconds: Immediately after the wave hits the turret, retreat toward your side of the map. Since the enemy jungler's location is unknown and you are currently overextended, do not linger to poke the turret. Use the tempo gained from the crash to recall for an item buy or move toward a side lane/river if you have vision support.
 
-Evidence used: The current state matches the logic in case_004 and case_011, where pushing a wave into the enemy turret is prioritized to create a reset window. While the risk notes indicate Zed is missing and the jungler is unknown, you are already deep; attempting to leave now without crashing would result in lost resources and a frozen lane state that favors the enemy.
+Evidence used: The current state matches the logic in cases [010], [004], and [007], where pushing a wave into the enemy turret is the priority to create a tempo window. While the risk notes mention the enemy jungler is unknown, the wave is already at the turret, making ""crashing"" the safest way to conclude the play before retreating to safety."
+final,cross_modal_retrieval,cross_modal_004,move_objective,,"**Recommended action:** Recall
 
-Verifier notes:
-- * The answer ignores the high-risk factors identified in the screenshot (missing Zed, unknown jungler, deep positioning) by recommending a play that requires staying in a vulnerable position, whereas the provided evidence cases (010, 007, 011) all involve scenarios where the enemy is dead or the player is safe, which is not the case here."
-final,cross_modal_retrieval,cross_modal_004,move_objective,,"**Recommended action:** look_for_pick
+**Why:** You are currently in a high-risk situation against a Heimerdinger with a significant gold deficit (8.5k gold lead for the enemy). Because the wave is neutral and you are overextended, attempting to crash the wave into Heimerdinger’s turrets is dangerous and likely to result in a trade or death. Given the fog of war and the gold gap, you lack the agency to force a shove safely. Recalling now allows you to spend gold to mitigate the deficit and reset your tempo before the enemy team can capitalize on your overextension.
 
-**Why:** Zed is overextended past the river midpoint while you are positioned in the river brush. Because you are currently in the fog of war, you have the element of surprise. Engaging now punishes his overextension before he can finish pushing the wave into your turret.
-
-**Next 30-60 seconds:** Execute a quick trade or all-in on Zed. If the kill is secured or he is forced to retreat, immediately shove the wave into his turret to deny him gold and experience. If the enemy jungler appears or the trade goes poorly, disengage immediately toward your turret to reset.
+**Next 30-60 seconds:** Immediately retreat from the mid-lane center to a safe location (your own jungle or behind your turret) to recall. After purchasing items, look to clear the next wave safely under your own turret or rotate to assist a side lane if the enemy mid-laner roams. Avoid overextending into the river until you have vision or item parity.
 
 **Evidence used:** 
-*   **Screenshot facts:** Katarina is in the river brush (fog of war), Zed is overextended past the river midpoint.
-*   **Risk notes:** Zed is overextended; enemy jungler location is unknown (caution advised).
-*   **Macro notes:** Unlike the ""crash_wave"" or ""catch_wave"" cases (which focus on lane state), this situation presents a unique tactical opportunity to capitalize on an opponent's positioning error while you are hidden."
+*   **Risk Notes:** The enemy gold lead (33.4k vs 24.9k) and Heimerdinger’s turret zone control make aggressive laning high-risk.
+*   **Positioning:** You are currently overextended in a neutral wave state, making you vulnerable to rotations from the fog of war.
+*   **Comparison:** Unlike cases 010, 004, and 015 where the player has lane priority or an advantage to crash, your current state lacks the safety and gold parity required to safely push into a Heimerdinger setup."
 final,cross_modal_retrieval,cross_modal_005,stay_mid,,"Recommended action: crash_wave
 
-Why: You are already in the process of pushing the wave into the enemy turret. Completing this action forces the enemy minions to die to the tower, denying Zed gold and experience while resetting the lane state. This creates a tempo window for you to safely recall or roam while Zed is missing.
+Why: You are already in the process of pushing the wave into the enemy turret. Completing this crash forces the enemy Zed to either lose gold and experience to his turret or remain missing from the lane, effectively neutralizing his ability to roam without consequence.
 
-Next 30-60 seconds: Quickly finish clearing the remaining minions under the enemy turret. Once the wave is crashed, immediately retreat toward your side of the map or into the fog of war to recall. Do not linger in the river to look for a roam, as Zed’s location is unknown and the lack of vision makes you vulnerable to an ambush.
+Next 30-60 seconds: Quickly clear the remaining minions to ensure the wave hits the turret. Once the wave is crashed, immediately retreat toward your own side of the map or into the fog of war to reset or look for a roam. Do not linger in the river or near the enemy turret, as Zed’s location is unknown and you are currently overextended.
 
-Evidence used: Screenshot facts (Katarina is mid-lane pushing a wave into the enemy turret), Case_004 (crashing creates tempo for reset/roam), and Case_007 (finishing the crash denies farm and creates tempo). Note: The risk of Zed being missing is acknowledged; therefore, the priority is to finish the crash quickly and exit rather than overstaying."
-final,factual_retrieval,factual_001,catch_wave,,"**Recommended action:** catch_wave
+Evidence used: The current state shows the wave is already at the enemy turret (similar to case_004 and case_007). While Zed is missing, finishing the crash is the standard macro priority to deny farm and create a tempo window for a safe recall or rotation."
+final,factual_retrieval,factual_001,catch_wave,,"Recommended action: catch_wave
 
-**Why:** When a minion wave is pushing toward your turret and there is no immediate objective pressure, catching the wave is the most reliable way to secure guaranteed gold and experience. Leaving the lane to roam or force a play while the wave is crashing into your turret results in lost resources and can leave you behind in item or level breakpoints.
+Why: When a minion wave is pushing toward your turret and there is no immediate objective pressure, catching the wave is the most reliable way to secure gold and experience. Leaving this farm behind results in a direct deficit and can cause the wave to bounce or freeze in a disadvantageous position, making it harder to control the lane state afterward.
 
-**Next 30-60 seconds:**
-1. Clear the incoming minion wave safely under or near your turret to maximize gold and XP.
-2. Once the wave is cleared, assess the map state: if the enemy mid laner is missing, look to ward the river or enemy jungle to track their movement.
-3. If you have sufficient health and mana after clearing, look to push the next wave to establish lane priority, which will grant you the tempo to recall or roam safely.
+Next 30-60 seconds: Focus on last-hitting the minions safely under or near your turret. Once the wave is cleared, assess the map state: if the enemy mid laner is missing, look to ward the river or jungle entrances to track them, or prepare to shove the next wave to regain lane priority. Avoid roaming while the wave is crashing into your tower, as you would lose significant resources.
 
-**Evidence used:**
-*   [1] Mid Catch Wave: Confirms that catching a wave pushing toward your turret is the safest and most reliable decision to ensure gold/XP and maintain lane control."
-final,factual_retrieval,factual_002,crash_wave,,"Recommended action: crash_wave
+Evidence used: [1] Mid Catch Wave macro note."
+final,factual_retrieval,factual_002,crash_wave,,"**Recommended action:** crash_wave
 
-Why: Crashing the wave into the enemy turret is the priority after securing a kill. This denies the enemy mid laner gold and experience, prevents the wave from freezing in a disadvantageous position, and creates a clean tempo window for you to either recall for an item spike or roam with the assurance that you aren't losing farm.
-
-Next 30-60 seconds: Quickly clear the remaining minion wave to force it into the enemy tower. Once the wave is crashed, assess your current gold and health; if you have enough gold for a significant item component, recall immediately. If you are healthy and have high kill pressure, use the remaining time on the enemy's death timer to look for a roam or deep vision in the enemy jungle.
-
-Evidence used: Macro note [1] (Mid Crash Wave) explicitly states that crashing is the correct move when the enemy is dead to deny minions and create a tempo window. Screenshot case [5] reinforces this, showing that even for roaming-heavy champions like Katarina, clearing the wave first is superior to roaming immediately."
-final,factual_retrieval,factual_003,look_for_pick,,"Recommended action: look_for_pick
-
-Why: As an assassin, you should look for a controlled pick when the enemy mid laner is low health, overextended, missing key defensive cooldowns, or isolated from their team. This is most effective when your own wave state is stable, ensuring you don't sacrifice significant gold or experience if the play doesn't result in an immediate kill.
-
-Next 30-60 seconds: 
-1. Assess the enemy's positioning and health. If they are vulnerable, threaten an all-in while keeping an eye on the minimap for enemy jungler/support presence.
-2. If the enemy plays safe or retreats under their turret, do not overcommit to a dive. Instead, transition into crashing the wave to deny them resources and gain tempo.
-3. If the pick window closes (e.g., the enemy recalls or reinforcements arrive), prioritize clearing the current wave to maintain lane pressure or look for a roam if the wave is pushed.
-
-Evidence used: 
-- [1] Mid Look For Pick: Defines the criteria for a pick (low health, overextended, isolated) and emphasizes that the play must be a ""controlled punish"" rather than a blind dive.
-- [4] Screenshot case 008: Illustrates that even when an enemy is low, turret risk and missing map information require a controlled approach rather than an aggressive dive."
-final,factual_retrieval,factual_004,recall,,"Recommended action: **recall**
-
-**Why:** Recalling after clearing a wave converts your gold into item strength, which is essential for maintaining your power spike. Staying in lane with significant unspent gold creates a ""power deficit"" where you are effectively playing weaker than your current items allow. By resetting after a wave is caught or crashed, you maximize your tempo, ensuring you return to lane with upgraded stats before the next major skirmish or objective fight.
+**Why:** Crashing the wave is the priority because it denies the enemy mid laner gold and experience while they are on their death timer. If you roam immediately, the enemy minions will likely freeze or slow-push toward your tower, allowing the enemy to recover the lost tempo for free. Crashing ensures you reset the lane state in your favor, giving you a clean window to roam or recall without losing farm.
 
 **Next 30-60 seconds:**
-1. Immediately execute your recall once the wave is cleared to avoid being caught in the open.
-2. Spend your gold on core item components to maximize your combat effectiveness.
-3. Path back to mid lane (or toward an objective if a fight is imminent) with your new power spike, ready to contest the next wave or skirmish with a statistical advantage.
+1. Quickly clear the remaining minion wave to force it into the enemy turret.
+2. Once the wave is crashed, assess your health, mana, and gold. If you have enough gold for a significant item component, recall immediately.
+3. If you are healthy and have high kill pressure, use the tempo gained from the crash to look for a roam to a side lane or to secure vision in the enemy jungle.
+
+**Evidence used:** 
+*   `note_mid_crash_wave`: Explicitly states that crashing is correct when the enemy is dead to deny minions and create a tempo window.
+*   `case_005`: Confirms that even for high-mobility champions like Katarina, crashing a stacked wave is superior to roaming immediately after a kill."
+final,factual_retrieval,factual_003,look_for_pick,,"**Recommended action:** look_for_pick
+
+**Why:** As an assassin like Katarina or Zed, you should look for a controlled pick when the enemy mid laner is low on health, overextended, or missing key defensive cooldowns. This is most effective when your own wave state is stable, meaning you won't lose significant gold or experience by stepping up to threaten or execute the kill. The goal is to punish the opponent's positioning without overcommitting to a dangerous dive under their turret.
+
+**Next 30-60 seconds:**
+1. **Assess the environment:** Check the minimap for missing enemy junglers or supports. If the area is warded and the enemy is isolated, commit to the trade or all-in.
+2. **Execute or Pressure:** If the enemy is killable, execute the combo. If they play safe under turret, use your pressure to zone them off the wave, forcing them to miss CS while you maintain lane priority.
+3. **Transition:** Once the pick is secured or the enemy is forced to recall, immediately crash your wave into their turret to maximize your tempo advantage before roaming or resetting.
+
+**Evidence used:** 
+*   [1] Mid Look For Pick: Defines the criteria for a pick (low health, overextended, isolated) and emphasizes that the play must be a ""controlled punish"" rather than a blind dive.
+*   [4] Case_008: Illustrates that even when an enemy is low, the presence of a turret requires a calculated approach rather than an reckless dive."
+final,factual_retrieval,factual_004,recall,,"**Recommended action:** recall
+
+**Why:** Recalling after crashing a wave is the most efficient way to convert your gold lead into combat stats (item spikes) without sacrificing lane state. If you stay in lane with significant unspent gold, you are effectively playing with a handicap; you are weaker than your potential strength, which makes you vulnerable to trades, ganks, or objective skirmishes. Crashing the wave creates a ""tempo window""—a period where the enemy is occupied clearing minions under their tower, allowing you to reset safely without losing minions or tower plates.
+
+**Next 30-60 seconds:**
+1. **Immediate Recall:** Once the wave hits the enemy tower, back immediately to minimize the time you are off the map.
+2. **Shop:** Spend your gold on your most impactful item components to maximize your power spike.
+3. **Return to Lane:** Path back to mid lane. If you have extra time, consider pathing through your jungle to place a ward or check for an invade before returning to catch the next incoming wave.
 
 **Evidence used:**
-*   **Mid Recall Timing [1]:** Highlights that a good recall converts gold into strength while minimizing tempo loss; staying with unspent gold can turn a won lane into a losing skirmish.
-*   **Screenshot case_003 [3]:** Demonstrates that when the lane is clear and gold is high, recalling is a cleaner macro choice than wandering, as it secures your item spike.
-*   **Mid Crash Wave [4]:** Explains that crashing the wave creates the necessary tempo window to recall safely without losing farm or map pressure."
-final,factual_retrieval,factual_005,move_objective,,"Recommended action: recall
+*   **Mid Recall Timing [1]:** Confirms that a recall converts unspent gold into item strength while minimizing tempo loss. Staying with unspent gold turns a won lane state into a weaker next skirmish.
+*   **Mid Crash Wave [4]:** Explains that crashing the wave creates the necessary tempo window to recall safely, preventing the enemy from punishing your absence.
+*   **Screenshot Case 003 [2]:** Illustrates that when the lane is clear and you have high unspent gold, recalling is a cleaner macro choice than staying or aimlessly roaming."
+final,factual_retrieval,factual_005,move_objective,,"Recommended action: **recall**
 
-Why: To secure river control for an upcoming objective, you must arrive with full resources (health/mana) and item power spikes. Recalling before the objective spawns ensures you aren't forced to back while your team is fighting or setting up vision.
+**Why:** Before a neutral objective like dragon, your primary goal is to ensure you have full resources (health/mana) and item power spikes. Recalling early allows you to spend gold and return to the map with a tempo advantage, ensuring you aren't forced to back while your team is trying to establish vision or contest the objective.
 
-Next 30-60 seconds: 
-1. Clear the current mid-lane wave quickly to establish lane priority.
-2. Recall immediately to spend gold and restore resources.
-3. Path directly toward the dragon pit upon spawning to help your team clear enemy vision and establish your own before the objective starts.
+**Next 30-60 seconds:**
+1. **Recall:** Immediately reset to spend gold and restore resources.
+2. **Push/Crash:** Upon returning, quickly clear the mid-lane wave to establish lane priority.
+3. **Move to Objective:** Once the wave is pushed, move toward the dragon pit with your team to help clear enemy vision and secure your own, ensuring you arrive before the objective spawns.
 
-Evidence used: Macro note [1] (Objective Setup) emphasizes that the safest pattern is to reset early, spend gold, and push waves before entering the river. It explicitly states that if you are low on resources or need to prepare for an objective, recalling is superior to walking into fog unprepared."
+**Evidence used:**
+*   **Objective Setup (note_objective_setup):** Emphasizes that the safest pattern is to reset early, spend gold, and push waves before entering the river. It explicitly warns that if you are low on resources, recalling is better than walking into fog for risky vision.
+*   **Screenshot Case (case_003):** Reinforces that when there is no immediate wave to catch and you have unspent gold, recalling is the optimal macro choice to maintain tempo for upcoming plays."
 final,multi_hop_synthesis,multi_hop_001,stay_mid,,"Recommended action: recall
 
-Why: You are currently level 2 with your spells on cooldown against a Zed who is positioned aggressively. Because your primary tools for trading or wave-clearing are unavailable, you cannot effectively crash the wave or contest Zed. Staying in lane with no spells against an aggressive Zed is high-risk, and since the wave is neutral/slightly pushing away, you are vulnerable to a gank from the missing jungler. Recalling now allows you to reset your cooldowns and itemize, ensuring you return to lane with full resources for the level 3 power spike.
+Why: You are currently level 2 with your spells on cooldown against a Zed who is positioned aggressively. Because your primary tools for trading or wave-clearing are unavailable and the enemy jungler is missing, you are highly vulnerable to a level 3 all-in or a gank. Staying in lane to fight for the wave without spells is a high-risk play that could result in an early death.
 
-Next 30-60 seconds: Immediately path toward your fountain to reset. Purchase your next item component or potions. Return to the mid lane quickly to ensure you do not miss significant experience or allow Zed to crash a large wave into your turret while you are absent.
+Next 30-60 seconds: Immediately retreat to a safe distance or back to your turret to recall. Use this window to purchase items and restore your health/mana. By resetting now, you ensure you return to lane with full resources, allowing you to contest the wave safely once you are back, rather than being forced out of lane by a potential Zed kill pressure.
 
-Evidence used: The active screenshot facts confirm you are level 2, your spells are on cooldown, and the enemy jungler is missing. The risk notes highlight that Zed is positioned aggressively and there is a high potential for a level 3 all-in. Given these constraints, attempting to ""catch"" or ""crash"" the wave without spells is dangerous, making a reset the safest and most efficient macro choice.
+Evidence used: The active screenshot facts confirm you are level 2, your spells are on cooldown, and the enemy jungler is missing. The risk notes explicitly highlight the ""high potential for level 3 all-in"" and Zed's aggressive positioning. Since you cannot trade back or clear the wave efficiently, resetting is the safest macro choice to avoid falling behind.
 
 Verifier notes:
-- * The answer recommends recalling, which is not supported by the provided evidence; the evidence cases only discuss ""crash_wave"" or ""catch_wave"" strategies, and the provided screenshot facts indicate the lane is in an early-game state where staying to manage the wave is standard."
-final,multi_hop_synthesis,multi_hop_002,look_for_pick,,"Recommended action: crash_wave
+- * The answer recommends recalling, which is not supported by the provided evidence or screenshot facts; the evidence cases focus on ""crash_wave"" or ""catch_wave"" scenarios, and the current state (level 2, neutral wave) suggests prioritizing safe wave management rather than an immediate recall."
+final,multi_hop_synthesis,multi_hop_002,look_for_pick,,"Recommended action: look_for_pick
 
-Why: Although Zed is lower health and his abilities are down, the jungler's location is unknown. Attempting to ""look for a pick"" at level 3 carries a high risk of being collapsed on. By crashing the wave, you force Zed to choose between missing farm under his turret or taking unfavorable trades while his abilities are on cooldown, while simultaneously securing lane priority for yourself.
+Why: You have a significant window of opportunity. Lux has missed her primary defensive/zoning tool, she is below half health, and she has no flash. With your health advantage and Heimerdinger teleporting in to provide immediate backup, you have the numbers and cooldown advantage to force a kill or burn her remaining resources before she can retreat.
 
-Next 30-60 seconds: Use your abilities to clear the current wave quickly to force it into Zed's turret. Once the wave is crashed, maintain vision in the river or pixel brush to track the enemy jungler. If Zed remains low and overextends to farm under his tower, you may look for a poke opportunity, but prioritize the wave crash to maintain your tempo advantage.
+Next 30-60 seconds: Engage on Lux immediately as Heimerdinger lands. If you secure the kill, shove the wave into her tower to deny her gold and experience, then look to reset or assist your jungler in the river. If she manages to escape, use the pressure created by Heimerdinger’s arrival to crash the wave into her tower, forcing her to miss minions while she recalls.
 
-Evidence used: Active screenshot facts (level 3, high risk of ganks, unknown jungler location), and macro principles from case_004/case_010 (crashing waves creates tempo and denies farm)."
+Evidence used: The active screenshot confirms you are healthy and in the mid-lane. The user-provided context confirms Lux is below half health, has no flash, and has missed her abilities, while Heimerdinger is actively teleporting in to assist."
 final,multi_hop_synthesis,multi_hop_003,catch_wave,,"Recommended action: catch_wave
 
-Why: The wave is currently under your tower. Leaving it to look for a pick or roam would result in a significant loss of gold and experience, and the enemy minions would damage your turret. Since Zed is missing and the jungler's location is unknown, playing safely under your own tower to secure the farm is the highest-value play.
+Why: The wave is currently under your tower, meaning you are guaranteed safe gold and experience. Because Zed is missing in the fog of war and you have already died once to a gank, overextending to look for a pick or attempting to push out (crash) is high-risk. Collecting the wave under your turret allows you to stabilize your economy safely while waiting for Zed to reappear on the map.
 
-Next 30-60 seconds: Focus on last-hitting the minions under your tower to maximize your gold income. Once the wave is cleared, look to place a ward in a nearby river bush to track Zed or the jungler. If Zed remains missing, ping ""missing"" to your side lanes and prepare to recall if you are low on resources or need to spend gold.
+Next 30-60 seconds: Focus on last-hitting the minions under your tower. Once the wave is cleared, ward the river or a jungle entrance to track Zed’s movement. If Zed remains missing, play defensively and do not cross the river midpoint until you have vision of him or the enemy jungler.
 
-Evidence used: Screenshot case [3] and [5] both emphasize that when a wave is pushing toward or is under your own turret, the immediate priority is to catch the wave to avoid losing resources. The risk notes confirm that the enemy jungler is unknown and you are vulnerable, making a safe, defensive clear the correct choice over aggressive roaming."
-final,multi_hop_synthesis,multi_hop_004,move_objective,,"Recommended action: look_for_pick
+Evidence used: Case_018 and Case_001 both emphasize that when a wave is pushing into your own turret, the priority is to collect the gold and experience safely before attempting any other macro moves. Given the risk of an unknown Zed and jungler location, playing safe is the optimal choice."
+final,multi_hop_synthesis,multi_hop_004,move_objective,,"Recommended action: move_objective
 
-Why: Zed is currently overextended past the river midpoint and is visible to you while you are hidden in the river brush. Since your jungler is already contesting the dragon, moving to the objective immediately would leave you vulnerable to Zed’s follow-up or rotation. By utilizing your position in the fog of war to ambush the overextended Zed, you can secure a kill or force him to burn summoner spells, which creates a 5v4 advantage for your team at the dragon.
+Why: While your previous lane state was neutral, the current game state (3 enemies dead, your team already at the dragon) dictates that you must prioritize the objective. Even though you are facing a Heimerdinger, the numerical advantage (4v2) outweighs the need to crash the wave. Moving now ensures you can assist your jungler and ADC in securing the dragon or collapsing on the remaining enemies before they can contest.
 
-Next 30-60 seconds: Attempt to collapse on Zed from the brush as he pushes the wave. If you secure the kill or force him to retreat, immediately shove the mid-wave to create pressure, then rotate toward the dragon pit to assist your jungler in the objective fight or clean up the remaining enemies.
+Next 30-60 seconds: Immediately rotate toward the dragon pit to assist your team. If the dragon is secured quickly, look to clear the mid wave on your return or assist in a deep jungle invade if the enemy team remains scattered. Avoid lingering in the mid lane to fight Heimerdinger, as his turrets provide him a defensive advantage that could stall your rotation.
 
-Evidence used: The active screenshot facts confirm you are in the river brush (invisible) while Zed is overextended past the river midpoint. The risk notes explicitly identify this as a potential ambush opportunity. While the jungler is at dragon, the immediate threat of an overextended enemy mid-laner provides a higher-value play than a blind rotation to the objective."
-final,multi_hop_synthesis,multi_hop_005,stay_mid,,"Recommended action: recall
+Evidence used: The system facts confirm 3 enemies are dead and your team is already at the dragon. While the retrieved cases (004, 007, 010, 005) emphasize crashing waves when enemies are dead, those cases assume no active major objective. Given the ""move_objective"" priority in your prompt and the current game state, securing the dragon is the higher-value macro play.
 
-Why: While crashing the wave is generally ideal for tempo, you are currently overextended near the enemy turret with both the enemy mid-laner (Zed) and the jungler missing. Because you lack vision in the river bushes, you are highly vulnerable to an ambush. The risk of dying outweighs the benefit of the extra minion gold. You should retreat immediately to safety and recall to reset your items and health.
+Verifier notes:
+- * The answer contradicts the provided screenshot facts, which explicitly state ""No major objectives currently active"" at 16:36, rendering the advice to move to a dragon objective factually incorrect based on the provided context."
+final,multi_hop_synthesis,multi_hop_005,stay_mid,,"Recommended action: **catch_wave**
 
-Next 30-60 seconds: Immediately path toward your own turret or through your jungle to a safe location. Do not linger to finish the wave if it puts you in range of a potential Zed/Jungler collapse. Once you reach a safe spot, recall to base. After resetting, look to return to lane or assist a side lane if the enemy mid-laner reveals themselves elsewhere.
+**Why:** You are currently overextended near the enemy turret while both the enemy mid-laner (Zed) and the jungler are missing. Attempting to crash the wave now puts you at high risk of being collapsed upon in an unwarded area. By pulling back to catch the wave closer to your side of the lane, you minimize your exposure to ganks while still securing gold and experience.
 
-Evidence used: The active screenshot facts confirm you are in an ""overextended position near enemy turret"" with ""lack of vision in river bushes"" and that Zed is missing. Unlike the retrieved cases (e.g., case_004, case_010) where the enemy is confirmed dead or absent, the current situation involves two missing enemies, making the risk of staying to crash the wave too high."
+**Next 30-60 seconds:** 
+1. Immediately retreat from the enemy turret toward your side of the river. 
+2. Clear the incoming wave safely near your own turret or the center of the lane. 
+3. Once the wave is cleared, use the safety of your turret to recall or place a deep ward in the river to track Zed’s movement before attempting to roam or push further.
 
-
+**Evidence used:** The active screenshot confirms you are currently overextended near the enemy turret with no vision of the enemy mid or jungler. This creates a high-risk environment where pushing further (crashing) is dangerous. This aligns with the logic in *case_001* and *case_018*, which emphasize that when the lane state is uncertain or you are vulnerable, prioritizing the safety of catching the wave on your side is the correct macro decision to avoid unnecessary deaths."
