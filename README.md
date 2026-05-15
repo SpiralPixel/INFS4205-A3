@@ -2,30 +2,9 @@
 
 A personalised multimodal agent scaffold for INFS4205 A3.
 
-## Project Layout
-
-```text
-data/
-  macro_notes/           Curated text strategy notes.
-  screenshot_cases/      Labelled screenshot case metadata.
-  screenshots/           Place your screenshot images here.
-eval/
-  benchmark.jsonl        Structured evaluation questions.
-scripts/
-  run_eval.py            Runs baseline/final variants over benchmark.
-  run_ablation_tests.py  Runs the full ablation suite.
-src/macro_coach/
-  graph.py               LangGraph workflow.
-  llm.py                 Gemini LLM setup.
-  retrieval.py           Text/case retrieval and caption+image_embeddings scoring.
-  tools.py               Agent tool functions.
-  schemas.py             Typed state and data models.
-app.py                   Flask web app entry point.
-```
-
 ## Setup
 
-Install the requirements.
+Install the requirements. (You can make a .venv environment if you want, but I got issues when trying to run the app)
 
 ```powershell
 pip install -r requirements.txt
@@ -40,6 +19,11 @@ Copy-Item .env.example .env
 ```text
 GEMINI_API_KEY=your_key_here
 MACRO_COACH_GEMINI_MODEL=gemini-3.1-flash-lite-preview
+```
+
+Finally, build the image indexes
+```powershell
+python scripts\build_image_index.py
 ```
 
 ## Run The App
