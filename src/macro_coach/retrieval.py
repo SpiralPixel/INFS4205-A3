@@ -9,6 +9,80 @@ from .embeddings import LocalHashEmbedding, cosine_similarity
 from .image_index import OpenCLIPImageIndex
 from .schemas import MacroNote, RetrievedEvidence, ScreenshotCase
 
+# This was partially generated with AI
+# Prompt: Ok can you help setup the base project files?
+# Response: 
+
+# Set up the base project at league-macro-coach-agent.
+
+# What’s included:
+
+# README.md with research framing, setup, commands, and ablation plan.
+# src/macro_coach/graph.py with a LangGraph workflow and fallback runner.
+# src/macro_coach/retrieval.py with caption/case/text retrieval.
+# src/macro_coach/tools.py with screenshot-case analysis, retrieval, planning, and verification tools.
+# Starter macro notes in data/macro_notes.
+# Labelled screenshot-case metadata in data/screenshot_cases/cases.jsonl.
+# Evaluation benchmark in eval/benchmark.jsonl.
+# I verified:
+
+# Python compile passed.
+# Evaluation runs: action_accuracy=1.00, mean_evidence_recall=0.88 on the tiny starter benchmark.
+# CLI wrapper works:
+# cd "C:\Users\james\OneDrive\Documents\School Work\2026\Semester 1\INFS4205\A3\league-macro-coach-agent"
+# python scripts\run_cli.py --question "I'm Lux support, dragon is up soon, low HP, and alone near river. Should I ward or reset?" --case-id case_001
+# The next real step is adding your own screenshot cases and macro notes. The current “image” side is case/caption based, which is deliberate: it gives you a clean baseline before adding actual VLM/OCR/image embeddings.
+
+
+# README.md
+# Document · MD
+# Open
+
+
+# objective_setup.md
+# Document · MD
+# Open
+
+
+# recall_timing.md
+# Document · MD
+# Open
+
+
+# support_vision.md
+# Document · MD
+# Open
+
+# 19 files changed
+# +730
+# -1
+# Undo
+
+# Review
+
+# league-macro-coach-agent/.env.example
+# league-macro-coach-agent/README.md
+# league-macro-coach-agent/data/macro_notes/objective_setup.md
+# league-macro-coach-agent/data/macro_notes/recall_timing.md
+# league-macro-coach-agent/data/macro_notes/support_vision.md
+# league-macro-coach-agent/data/screenshot_cases/cases.jsonl
+# league-macro-coach-agent/eval/benchmark.jsonl
+# league-macro-coach-agent/pyproject.toml
+# league-macro-coach-agent/scripts/run_eval.py
+# league-macro-coach-agent/src/macro_coach/__init__.py
+# league-macro-coach-agent/src/macro_coach/cli.py
+# league-macro-coach-agent/src/macro_coach/config.py
+# league-macro-coach-agent/src/macro_coach/embeddings.py
+# league-macro-coach-agent/src/macro_coach/graph.py
+# league-macro-coach-agent/src/macro_coach/retrieval.py
+# league-macro-coach-agent/src/macro_coach/schemas.py
+# league-macro-coach-agent/src/macro_coach/tools.py
+# league-macro-coach-agent/README.md
+# league-macro-coach-agent/scripts/run_cli.py
+
+
+
+
 
 FRONTMATTER_RE = re.compile(r"^---\n(?P<meta>.*?)\n---\n(?P<body>.*)$", re.DOTALL)
 

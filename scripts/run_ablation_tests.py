@@ -1,3 +1,101 @@
+# This file was generated using AI
+# Prompt: Yes that is quite similar to the ablations I plan to do. Currently, the ablation is
+# 4 variants (plain LLM, caption_only, captions+image embeddings, final agent)
+# Each variant will test 4 query families with varying inputs, each with 5 examples:
+# - Factual retrieval: text only
+# - Cross-modal retrieval: screenshots + basic text (Use similar examples and macro notes to determine the safest macro action.)
+# - Multi-hop synthesis: screenshots + text describing the screenshot
+# - Conversational follow-up: text only (with some past queries in the memory)
+
+# In the ablation_test folder, I have included the screenshot examples + query for cross_modal and multi-hop. I want you to include some examples for the remaining 2, factual retrieval and conversational follow-up. Recommend any changes to the current query families
+    
+# Could you rewrite the examples.json files into proper json and also write the code to perform the ablation tests?
+
+# Response: Done. I converted all four ablation examples.json files into proper JSON arrays and added a new runner:
+
+# scripts/run_ablation_tests.py
+
+# It discovers all ablation_tests/*/examples.json files and runs the full matrix:
+
+# python scripts\run_ablation_tests.py
+# That will run 4 variants x 20 examples and write:
+
+# ablation_tests/results/ablation_results.json
+# ablation_tests/results/ablation_summary.json
+# ablation_tests/results/ablation_summary.csv
+# I also added a cheap check mode:
+
+# python scripts\run_ablation_tests.py --dry-run
+# Verified successfully:
+
+# conversational_follow_up: 5
+# cross_modal_retrieval: 5
+# factual_retrieval: 5
+# multi_hop_synthesis: 5
+# The runner reports per-family/per-variant metrics: action accuracy, expected evidence recall, screenshot-case action retrieval rate, image evidence rate, latency, tool calls, and verifier notes. I also compile-checked the script successfully.
+
+# 6 files changed
+# +397
+# -0
+# Undo
+
+# Review
+
+# ablation_tests/conversational_follow-up/examples.json
+# ablation_tests/cross-modal_retrieval/examples.json
+# ablation_tests/factual_retrieval/examples.json
+# ablation_tests/multi-hop_synthesis/examples.json
+# scripts/run_ablation_tests.py
+# scripts/run_ablation_tests.py
+
+
+# Query: I forgot to mention, for the ablation tests, I would like you to evaluate the following metrics:
+# Retrieval-oriented metrics: Recall@k, Top-1 Retrieval accuracy
+# Answer quality metrics: Action Accuracy, Human Evaluation (let me be able to rate the explanations from 1-5)
+# Systems metric: Latency
+
+# Response:
+
+# Updated scripts/run_ablation_tests.py to use your requested metrics:
+
+# recall_at_k: fraction of expected evidence IDs retrieved in the top k
+# top_1_retrieval_accuracy: whether the first retrieved item is expected evidence, or a screenshot case with the expected action
+# action_accuracy: whether the final answer names the expected macro action
+# mean_human_explanation_rating: your 1-5 explanation rating
+# mean_latency_seconds: runtime per answer
+# Run the full ablation suite:
+
+# python scripts\run_ablation_tests.py
+# It writes:
+
+# ablation_tests/results/ablation_results.json
+# ablation_tests/results/ablation_summary.json
+# ablation_tests/results/ablation_summary.csv
+# ablation_tests/results/human_rating_template.csv
+# To rate explanations interactively after the run:
+
+# python scripts\run_ablation_tests.py --rate
+# That prompts you for a 1-5 rating per answer, writes human_ratings.json, and updates the results/summary files automatically.
+
+# Verified with:
+
+# python -m py_compile scripts\run_ablation_tests.py
+# python scripts\run_ablation_tests.py --dry-run
+# Dry run found all 20 examples across the 4 query families.
+
+# 1 file changed
+# Undo
+
+# Review
+
+# scripts/run_ablation_tests.py
+
+
+
+
+
+
+
 from __future__ import annotations
 
 import argparse
